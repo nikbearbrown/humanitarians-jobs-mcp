@@ -7,3 +7,9 @@ A read-only connector for finding tech and STEM jobs through your own AI assista
 - [Architecture and pilot acceptance checklist](docs/architecture.md)
 - [Tool contracts and example exchange](docs/tool-contracts.md)
 - [Jobs at Humanitarians AI](https://jobs.humanitarians.ai/) is the public front door. The interactive maps are for exploring the landscape; MCP is the main product for querying and taking data into your own workflow.
+
+## Optional companion: ai-jobs
+
+[ai-jobs](https://github.com/nikbearbrown/ai-jobs) is the downloadable toolkit for running a personal search with Codex, Claude Code, or Python. Use Jobs MCP as a read-only source of leads and evidence, or bring your own list. Use the companion to review employer boards, collect dated posting facts into your own private GitHub repo, and optionally send a count-only Slack, Discord, or email digest. The MCP never reads that private repo, collects on your behalf, or sends alerts.
+
+The first MCP pilot covers posting search and lookup. Employer discovery by organization type and role-specific H-1B filing evidence are follow-on capabilities, not live tools. See the [personal search guide](https://github.com/nikbearbrown/ai-jobs/blob/main/docs/personal-job-search.md) for the handoff and how to keep a past filing separate from the current posting's sponsorship language.
