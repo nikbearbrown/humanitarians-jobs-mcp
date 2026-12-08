@@ -49,7 +49,20 @@ Propose versioned JSON contracts, example request/response pairs, pagination and
 
 Prefer a small set of bounded tools. Compare extending the initial `list_facets`, `search_jobs`, and `get_job` with adding company discovery and detail (for example `search_companies` and `get_company`), category browsing, or an on-demand filing evidence lookup. Recommend what ships first and why. Propose indexed lookups and a small response budget for the stateless Cloudflare Worker with D1; no on-demand scraping, model, unbounded export, or free-tier claim without measurement. Separate exact, normalized and fuzzy matching. Each noteworthy field should say whether it is source-stated, independently verified, inferred, or unknown; return source URLs or IDs, snapshot/observation dates, and a short inspectable reason for matches. A successful zero-result query must not look like a failed source or a dataset coverage gap.
 
-## 4. Deliver the research
+## 4. Support a private, evidence-based career gap analysis
+
+The user's private canonical career JSON lives in the [ai-jobs companion](https://github.com/nikbearbrown/ai-jobs/blob/main/docs/career-evidence.md). The Jobs MCP returns only the public employer/job side of the comparison. It never accepts a résumé, profile, applicant identity, or gap report. The user's assistant converts the CV, flags extracted claims for owner review, then compares that factual record with the public requirements locally. A tailored résumé selects and rephrases confirmed facts; it never writes unsupported claims back to the evidence record.
+
+Add question-bank cases such as: “What knowledge, skills, abilities and experience does this exact opening require?”; “What's commonly requested across this employer's recent data engineering postings, and how many postings support that?”; “Do these requirements come from the posting or the occupation profile?”; and “What could I learn, build or document to close the gap for this role?” For the last question, specify that the assistant pulls requirements from MCP and compares them locally. Where possible include education, credentials, experience duration and acceptable equivalents. Capture AND/OR rules and alternatives as stated. Distinguish required, preferred and unspecified. Support typed items, canonical keys and taxonomy versions, original wording or permitted summaries, evidence location, snapshot/date, scope and stated vs inferred. Preserve unknown where text is missing or cannot be redistributed.
+
+Compare three evidence layers separately:
+- Exact posting: stated qualifications with provenance, time checked and whether it is still open.
+- Company/category pattern: across a defined employer, role family and time window, list prevalent requirements, with sample size, numerator, denominator, and coverage. Never promote a pattern to a requirement for an individual vacancy.
+- Occupational context: O*NET or other occupational signals for exploration only, not proof about what this employer wants.
+
+Provide a worked synthetic example of the public requirement JSON handed to the companion, including one required documented match, one unproven duration requirement, one preferred item the person might be able to substantiate, and one company or occupation signal that must not count as a posting-level gap. Do not ask the server to predict qualifications, immigration eligibility, or hiring outcomes.
+
+## 5. Deliver the research
 
 Write reviewable drafts under `docs/research/jobs-mcp-data/`:
 
