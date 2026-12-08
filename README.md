@@ -7,6 +7,7 @@ A read-only connector for finding tech and STEM jobs through your own AI assista
 - [Architecture and pilot acceptance checklist](docs/architecture.md)
 - [Tool contracts and example exchange](docs/tool-contracts.md)
 - [Claude Code research prompt: what the MCP should return](docs/prompts/claude-code-jobs-data-research.md)
+- [Cloudflare support after the MVP](docs/cloudflare-funding.md): programs that could cover hosting, and what to have ready
 - [Jobs at Humanitarians AI](https://jobs.humanitarians.ai/) is the public front door. The interactive maps are for exploring the landscape; MCP is the main product for querying and taking data into your own workflow.
 
 ## Optional companion: ai-jobs
