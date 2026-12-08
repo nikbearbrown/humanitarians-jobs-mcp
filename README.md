@@ -17,3 +17,7 @@ A read-only connector for finding tech and STEM jobs through your own AI assista
 The first MCP pilot covers posting search and lookup. Employer discovery by organization type and role-specific H-1B filing evidence are follow-on capabilities, not live tools. See the [personal search guide](https://github.com/nikbearbrown/ai-jobs/blob/main/docs/personal-job-search.md) for the handoff and how to keep a past filing separate from the current posting's sponsorship language.
 
 For résumé tailoring and gap analysis, the MCP supplies source-linked job and employer requirements. The [private résumé-to-JSON and gap workflow](https://github.com/nikbearbrown/ai-jobs/blob/main/docs/career-evidence.md) runs in the companion. The candidate record never goes to the Jobs MCP. Requirement contracts are planned, not live.
+
+## Data model prototype
+
+[Database Designer source trial](prototype/data-model/README.md): real jobs, employer rows, O*NET role traits and occupational AI exposure; SQLite only, not deployed.

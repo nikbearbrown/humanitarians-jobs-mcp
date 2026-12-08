@@ -1,0 +1,35 @@
+{
+  "counts": {
+    "board_checks": 718,
+    "companies": 2574,
+    "company_ai_observations": 0,
+    "data_analyst_alias_30_2_candidate_socs": 9,
+    "data_analyst_alias_31_candidate_socs": 8,
+    "directory_companies": 158,
+    "exposure_occupations": 911,
+    "exposure_occupations_with_ksa": 910,
+    "family_unassigned_open": 60308,
+    "financial_observations": 0,
+    "loaded": 154653,
+    "observed_open": 84660,
+    "occupation_knowledge_skill_ability_ratings": 199784,
+    "onet_suppressed_or_not_relevant": 18616,
+    "open_exact_data_engineer": 39,
+    "open_family_data_engineering": 484,
+    "open_multilocation": 5867,
+    "open_source": 85463,
+    "open_unverified": 803,
+    "posting_requirements": 0,
+    "role_exposure": 16398,
+    "role_families": 27,
+    "summary_open": 85463,
+    "taxonomy_titles": 1609
+  },
+  "date": "2026-11-22",
+  "revisions": {
+    "a-new-shape-for-work": "89e8228d89c0069a65c547fbb2e445482ab9264d",
+    "ai-jobs": "085e7544b933883b599e4ed2210273f6a4ae3e96",
+    "startup-jobs": "10277b848a951c7cf48cac1508a5b7435bfffdab"
+  },
+  "sqlite": "3.53.2"
+}
