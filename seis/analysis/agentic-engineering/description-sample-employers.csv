@@ -1,0 +1,15 @@
+company_id,title_candidates,description_only_explicit,description_only_duty_signal,total
+databricks,11,0,34,45
+anthropic,6,0,16,22
+klaviyo,13,0,8,21
+coreweave,2,0,15,17
+scale-ai,7,1,9,17
+cloudflare,5,1,9,15
+coinbase,4,0,10,14
+samsara,3,0,10,13
+roblox,1,0,10,11
+mongodb,7,0,2,9
+elastic,7,0,1,8
+datadog,0,0,5,5
+waymo,2,0,3,5
+toast,0,0,4,4

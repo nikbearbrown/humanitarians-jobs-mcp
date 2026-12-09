@@ -1,0 +1,86 @@
+{
+  "historical": {
+    "snapshot": "2026-10-24",
+    "input_source": "AI Jobs archive",
+    "input_jsonl_sha256": "080c47a414c5938234e8388dfdcf794d63bc83acd82e4fcbcd69cdba152eb5e0",
+    "open_rows": 84282,
+    "duplicates": 0,
+    "rows_with_description": 0,
+    "counts": {
+      "other_agent_related_technical_title": 321,
+      "explicit_agentic_engineering_title": 6
+    },
+    "distinct_company_ids": 97
+  },
+  "description_sample": {
+    "run_date": "2026-12-09",
+    "boards": [
+      {
+        "board": "anthropic",
+        "rows": 684
+      },
+      {
+        "board": "cloudflare",
+        "rows": 543
+      },
+      {
+        "board": "coinbase",
+        "rows": 253
+      },
+      {
+        "board": "coreweave",
+        "rows": 329
+      },
+      {
+        "board": "databricks",
+        "rows": 820
+      },
+      {
+        "board": "datadog",
+        "rows": 390
+      },
+      {
+        "board": "elastic",
+        "rows": 354
+      },
+      {
+        "board": "klaviyo",
+        "rows": 125
+      },
+      {
+        "board": "mongodb",
+        "rows": 441
+      },
+      {
+        "board": "roblox",
+        "rows": 257
+      },
+      {
+        "board": "samsara",
+        "rows": 313
+      },
+      {
+        "board": "scaleai",
+        "rows": 161
+      },
+      {
+        "board": "toast",
+        "rows": 276
+      },
+      {
+        "board": "waymo",
+        "rows": 330
+      }
+    ],
+    "rows": 5276,
+    "rows_with_description": 5276,
+    "normalized_input_sha256": "e89a291499b9fe2fa48b195ae553cbcf3bff59022b656c0eb617247415ccd10d",
+    "counts": {
+      "other_agent_related_technical_title": 67,
+      "description_build_or_eval_candidate": 136,
+      "description_explicit_phrase_candidate": 2,
+      "explicit_agentic_engineering_title": 1
+    },
+    "distinct_company_ids": 14
+  }
+}

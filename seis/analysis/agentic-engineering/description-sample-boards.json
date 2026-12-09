@@ -1,0 +1,72 @@
+[
+  {
+    "company_id": "anthropic",
+    "company": "Anthropic",
+    "board": "anthropic"
+  },
+  {
+    "company_id": "cloudflare",
+    "company": "Cloudflare",
+    "board": "cloudflare"
+  },
+  {
+    "company_id": "coinbase",
+    "company": "Coinbase",
+    "board": "coinbase"
+  },
+  {
+    "company_id": "coreweave",
+    "company": "CoreWeave",
+    "board": "coreweave"
+  },
+  {
+    "company_id": "databricks",
+    "company": "Databricks",
+    "board": "databricks"
+  },
+  {
+    "company_id": "datadog",
+    "company": "Datadog",
+    "board": "datadog"
+  },
+  {
+    "company_id": "elastic",
+    "company": "Elastic",
+    "board": "elastic"
+  },
+  {
+    "company_id": "klaviyo",
+    "company": "Klaviyo",
+    "board": "klaviyo"
+  },
+  {
+    "company_id": "mongodb",
+    "company": "MongoDB",
+    "board": "mongodb"
+  },
+  {
+    "company_id": "roblox",
+    "company": "Roblox",
+    "board": "roblox"
+  },
+  {
+    "company_id": "samsara",
+    "company": "Samsara",
+    "board": "samsara"
+  },
+  {
+    "company_id": "scale-ai",
+    "company": "Scale AI",
+    "board": "scaleai"
+  },
+  {
+    "company_id": "toast",
+    "company": "Toast",
+    "board": "toast"
+  },
+  {
+    "company_id": "waymo",
+    "company": "Waymo",
+    "board": "waymo"
+  }
+]

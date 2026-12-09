@@ -6,7 +6,14 @@
 
 ## Organizations and why
 
-- [Anthropic](https://job-boards.greenhouse.io/anthropic/jobs/5198255008): AI Agent Engineer: A multi-agent engineering example; staff seniority is explicitly not implied. AI Evals Engineer: Employer description gives an example of evaluation engineering work.
+The [posting analysis](../analysis/agentic-engineering/README.md) found **327 technical title candidates across 97 employers** in the October 24 snapshot, including **six explicitly named agentic-engineering titles across four employers**. A separate December 9 sample found **138 additional description-only candidates** among 5,276 listings on 14 selected boards.
+
+- **ServiceNow and Sierra:** Archived postings named agentic systems and agent runtimes, which match the course's tool-use and checkpoint practice.
+- **Databricks and Klaviyo:** Archived postings named agentic applications and customer agents, a fit for the course's agent application and tool integration work.
+- **Elastic:** The archive included both Agentic AI Engineer and an agentic engineering platform title. Seniority and exact responsibilities require separate checks.
+- **Anthropic:** Model-evaluation engineering is an example of where the course's eval harness and trace work can apply, alongside the broader employer results.
+
+See [all 97 employer IDs](../analysis/agentic-engineering/historical-employers.csv), source-linked examples and the [description-only counts](../analysis/agentic-engineering/description-sample-employers.csv). Historical titles and automated text matches are discovery evidence, not a claim of a current opening or an employer's relationship with Northeastern.
 
 ## Occupations and why
 
