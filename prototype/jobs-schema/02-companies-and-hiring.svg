@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 775" width="1200" height="775" role="img" aria-labelledby="title desc">
+<title id="title">Company, legal employer, and hiring evidence</title><desc id="desc">Company identity links to a legal employer through dated evidence, and to postings via boards. Filings are not hiring promises.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4 L0 8Z" fill="#40575A"/></marker></defs>
+<rect x="0" y="0" width="1200" height="775" rx="0" fill="#F7F8F3" stroke="none"/>
+<text x="32" y="36" font-family="Arial, sans-serif" font-size="15" fill="#136255" font-weight="700" text-anchor="start">HUMANITARIANS JOBS MCP  /  SCHEMA  /  02</text>
+<text x="32" y="82" font-family="Arial, sans-serif" font-size="39" fill="#182729" font-weight="700" text-anchor="start">Company, legal employer, and hiring evidence</text>
+<text x="32" y="113" font-family="Arial, sans-serif" font-size="19" fill="#40575A" font-weight="400" text-anchor="start">A company profile, a legal filing entity, and a live job ad answer different questions.</text>
+<path d="M32 131 H1168" stroke="#A4B4B1"/>
+<rect x="32" y="152" width="354" height="500" rx="10" fill="#E7F2EA" stroke="#A4B4B1"/>
+<text x="48" y="181" font-family="Arial, sans-serif" font-size="15" fill="#136255" font-weight="700" text-anchor="start">01  ORGANIZATION</text>
+<rect x="423" y="152" width="354" height="500" rx="10" fill="#FFF1E1" stroke="#A4B4B1"/>
+<text x="439" y="181" font-family="Arial, sans-serif" font-size="15" fill="#8A411E" font-weight="700" text-anchor="start">02  LEGAL ENTITY AND HISTORY</text>
+<rect x="814" y="152" width="354" height="500" rx="10" fill="#E9F1F9" stroke="#A4B4B1"/>
+<text x="830" y="181" font-family="Arial, sans-serif" font-size="15" fill="#2D557F" font-weight="700" text-anchor="start">03  LIVE BOARD AND ADS</text>
+<rect x="48" y="201" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
+<text x="60" y="225" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">companies</text>
+<text x="60" y="248" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">PK company_id</text>
+<text x="60" y="267" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">name</text>
+<text x="60" y="286" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">website_url</text>
+<rect x="48" y="342" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
+<text x="60" y="366" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">company_profiles</text>
+<text x="60" y="389" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">PK/FK company_id + PK as_of_date</text>
+<text x="60" y="408" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">industry · org_type</text>
+<text x="60" y="427" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">business_stage · employee_count</text>
+<rect x="48" y="483" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
+<text x="60" y="507" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">company_financials</text>
+<text x="60" y="530" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">FK company_id · metric_key</text>
+<text x="60" y="549" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">period_start · period_end</text>
+<text x="60" y="568" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">currency · amount_minor_units</text>
+<rect x="439" y="201" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
+<text x="451" y="225" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">employer_company_links</text>
+<text x="451" y="248" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">PK/FK company_id + employer_id</text>
+<text x="451" y="267" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">PK valid_from · valid_until</text>
+<text x="451" y="286" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">FK evidence_id</text>
+<rect x="439" y="342" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
+<text x="451" y="366" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">legal_employers</text>
+<text x="451" y="389" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">PK employer_id</text>
+<text x="451" y="408" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">legal_name</text>
+<text x="451" y="427" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">registry_namespace · registry_id</text>
+<rect x="439" y="483" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
+<text x="451" y="507" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">immigration_filings</text>
+<text x="451" y="530" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">PK filing_id · FK employer_id</text>
+<text x="451" y="549" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">case_number · visa_class</text>
+<text x="451" y="568" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">decision_date · case_status</text>
+<rect x="830" y="201" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
+<text x="842" y="225" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">boards</text>
+<text x="842" y="248" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">PK board_id · FK company_id</text>
+<text x="842" y="267" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">provider · provider_board_key</text>
+<text x="842" y="286" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">board_url</text>
+<rect x="830" y="342" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
+<text x="842" y="366" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">job_postings</text>
+<text x="842" y="389" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">PK posting_id · FK board_id</text>
+<text x="842" y="408" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">external_posting_id</text>
+<text x="842" y="427" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">canonical_url</text>
+<rect x="830" y="483" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
+<text x="842" y="507" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">job_posting_revisions</text>
+<text x="842" y="530" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">PK/FK posting_id + PK revision</text>
+<text x="842" y="549" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">FK employer_id · FK company_id</text>
+<text x="842" y="568" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">sponsorship_statement</text>
+<path d="M370 250 L439 250" fill="none" stroke="#40575A" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M209 310 L209 342" fill="none" stroke="#40575A" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M48 275 H40 V535 H48" fill="none" stroke="#40575A" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M209 201 V194 H991 V201" fill="none" stroke="#40575A" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M600 342 L600 310" fill="none" stroke="#40575A" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M600 451 L600 483" fill="none" stroke="#40575A" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M991 310 L991 342" fill="none" stroke="#40575A" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M991 451 L991 483" fill="none" stroke="#40575A" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="32" y="675" width="1136" height="68" rx="10" fill="#E7F2EA" stroke="none"/>
+<text x="48" y="702" font-family="Arial, sans-serif" font-size="18" fill="#136255" font-weight="700" text-anchor="start">Only exact legal employer plus a reviewed role match qualifies as historical role evidence.</text>
+<text x="48" y="726" font-family="Arial, sans-serif" font-size="16" fill="#40575A" font-weight="400" text-anchor="start">USCIS employer-year totals stay separate from DOL case rows and ads’ current sponsorship statements.</text>
+<text x="32" y="762" font-family="Arial, sans-serif" font-size="13" fill="#40575A" font-weight="400" text-anchor="start">PK = primary key   •   FK = foreign key   •   Selected columns shown; see schema.sql for all fields.</text>
+</svg>

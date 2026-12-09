@@ -1,0 +1,84 @@
+erDiagram
+ direction LR
+ companies["companies"] {
+  text company_id PK
+  text name
+  text website_url UK
+ }
+ profiles["company_profiles"] {
+  text company_id PK, FK
+  text as_of_date PK
+  text description
+  text industry
+  text org_type
+  text business_stage
+  int employee_count
+  int evidence_id FK
+ }
+ financials["company_financials"] {
+  text company_id PK, FK
+  text metric_key PK
+  text period_start PK
+  text period_end PK
+  text period_kind PK
+  int evidence_id PK, FK
+  text currency
+  int amount_minor_units
+ }
+ employers["legal_employers"] {
+  text employer_id PK
+  text legal_name
+  text registry_namespace
+  text registry_id
+ }
+ links["employer_company_links"] {
+  text employer_id PK, FK
+  text company_id PK, FK
+  text valid_from PK
+  text valid_until
+ }
+ boards["boards"] {
+  text board_id PK
+  text company_id FK
+  text provider
+  text provider_board_key
+ }
+ postings["job_postings"] {
+  text posting_id PK
+  text board_id FK
+  text external_posting_id
+  text canonical_url
+ }
+ revisions["job_posting_revisions"] {
+  text posting_id PK, FK
+  int revision PK
+  text advertised_title
+  text company_id FK
+  text employer_id FK
+  text sponsorship_statement
+ }
+ requirements["posting_requirement_groups"] {
+  text posting_id PK, FK
+  int revision PK, FK
+  int group_no PK
+  text priority
+  text logic
+ }
+ items["posting_requirement_items"] {
+  text posting_id PK, FK
+  int revision PK, FK
+  int group_no PK, FK
+  int item_no PK
+  text normalized_label
+  text skill_id FK
+ }
+ companies ||--o{ profiles : "has dated profiles"
+ companies ||--o{ financials : "reports period metrics"
+ companies ||--o{ links : "links legal entities"
+ employers ||--o{ links : "links company"
+ companies o|--o{ boards : "uses boards"
+ boards ||--o{ postings : "lists ads"
+ postings ||--o{ revisions : "versions ads"
+ employers o|--o{ revisions : "employs when verified"
+ revisions ||--o{ requirements : "states groups"
+ requirements ||--o{ items : "states exact items"

@@ -21,3 +21,9 @@ For résumé tailoring and gap analysis, the MCP supplies source-linked job and 
 ## Data model prototype
 
 [Database Designer source trial](prototype/data-model/README.md): real jobs, employer rows, O*NET role traits and occupational AI exposure; SQLite only, not deployed.
+
+## Jobs and companies schema
+
+![One archetypal job role can classify many individual ads.](prototype/jobs-schema/01-jobs-and-postings.svg)
+
+[See all three schema diagrams](prototype/jobs-schema/), including [companies and hiring evidence](prototype/jobs-schema/02-companies-and-hiring.svg) and [AI exposure](prototype/jobs-schema/03-ai-exposure.svg). [Read the SQL](prototype/jobs-schema/schema.sql). This is a tested SQLite design, not a live D1 deployment.

@@ -1,0 +1,61 @@
+erDiagram
+ direction LR
+ jobFamilies["job_families"] {
+  text family_id PK
+  text name UK
+ }
+ jobs["jobs · archetypal roles"] {
+  text job_id PK
+  text family_id FK
+  text slug UK
+ }
+ jobRevisions["job_revisions"] {
+  text job_id PK, FK
+  integer revision PK
+  text canonical_title
+  text typical_responsibilities
+  integer evidence_id FK
+ }
+ aliases["job_title_aliases"] {
+  text job_id PK, FK
+  integer revision PK, FK
+  text alias_key PK
+  text locale PK
+  text display_title
+  text alias_kind
+ }
+ jobSkills["job_skills"] {
+  text job_id PK, FK
+  integer revision PK, FK
+  text skill_id PK, FK
+  text importance
+  text proficiency
+ }
+ skills["skills"] {
+  text skill_id PK
+  text label
+  text kind
+  text vocabulary_version
+ }
+ postingMatch["posting_job_matches"] {
+  text posting_id PK, FK
+  integer posting_revision PK, FK
+  text job_id PK, FK
+  integer job_revision PK, FK
+  text match_method
+  text review_status
+ }
+ postingVersions["job_posting_revisions"] {
+  text posting_id PK, FK
+  integer revision PK
+  text advertised_title
+  text company_id FK
+  text employer_id FK
+ }
+ jobFamilies ||--o{ jobs : "groups"
+ jobs ||--o{ jobRevisions : "versions"
+ jobRevisions ||--o{ aliases : "has aliases"
+ jobRevisions ||--o{ jobSkills : "has typical skills"
+ skills ||--o{ jobSkills : "describes"
+ jobRevisions ||--o{ postingMatch : "classifies postings"
+ postingVersions ||--o{ postingMatch : "has candidates"

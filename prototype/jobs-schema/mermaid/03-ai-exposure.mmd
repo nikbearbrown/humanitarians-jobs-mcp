@@ -1,0 +1,94 @@
+erDiagram
+ direction LR
+ releases["ai_dataset_releases"] {
+  text release_id PK
+  text dataset_key
+  text version
+  text source_url
+  text rights_status
+ }
+ metrics["ai_release_metrics"] {
+  text release_id PK, FK
+  text metric_id PK, FK
+  text native_grain PK
+  text measure_concept
+ }
+ unitScores["work_unit_exposure"] {
+  text release_id PK, FK
+  text source_row_key PK
+  text metric_id PK, FK
+  text work_unit_id FK
+  text match_status
+  real score
+  text score_status
+ }
+ occ["occupation_ai_estimates"] {
+  text release_id PK, FK
+  text metric_id PK, FK
+  text taxonomy PK, FK
+  text taxonomy_version PK, FK
+  text occupation_code PK, FK
+  text weighting_model PK
+  text phase PK
+  real estimate
+  real unknown_weight_share
+ }
+ role["role_occupation_exposure · view"] {
+  text job_id
+  int job_revision
+  text mapping_relation
+  int mapping_evidence_id
+  text metric_id
+  text weighting_model
+  text phase
+  real estimate
+ }
+ firm["firm_ai_estimates"] {
+  text release_id PK, FK
+  text metric_id PK, FK
+  text identifier_namespace PK
+  text external_firm_id PK
+  text as_of_date PK
+  text employer_id FK
+  int match_evidence_id FK
+  real estimate
+ }
+ company["company_ai_observations"] {
+  text company_id PK, FK
+  text as_of_date PK
+  text measure_kind PK
+  text metric_id PK, FK
+  int evidence_id PK, FK
+  text observation_text
+ }
+ postingSignals["posting_ai_signals"] {
+  text posting_id PK, FK
+  int revision PK, FK
+  int signal_no PK
+  text signal_kind
+  text normalized_label
+  int evidence_id FK
+ }
+ roleJobs["job_revisions"] {
+  text job_id PK, FK
+  int revision PK
+ }
+ employers["legal_employers"] {
+  text employer_id PK
+ }
+ companies["companies"] {
+  text company_id PK
+ }
+ ads["job_posting_revisions"] {
+  text posting_id PK, FK
+  int revision PK
+ }
+ releases ||--o{ metrics : "defines native measurements"
+ metrics ||--o{ unitScores : "sources tasks and activities"
+ metrics ||--o{ occ : "sources occupation estimates"
+ metrics ||--o{ firm : "sources employer proxy"
+ occ ||..o{ role : "projects via occupation map"
+ roleJobs ||..o{ role : "retains role revision"
+ employers o|--o{ firm : "links when verified"
+ companies ||--o{ company : "has separate observations"
+ ads ||--o{ postingSignals : "states or suggests signals"
