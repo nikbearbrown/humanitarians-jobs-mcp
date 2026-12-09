@@ -2,10 +2,10 @@
 
 **Humanitarians Jobs MCP hands your AI a vetted slice of data so you can decide what work to pursue, where to look, and what to learn next.** It helps you:
 
-1. **Discover organizations.** Find companies, research labs, universities, nonprofits, and other potential employers you didn't know about. See what they do, why they match, what historical H‑1B evidence is available, and where they recruit.
-2. **Discover occupations and roles.** Start with a career such as Software Developer, then explore roles such as React Developer. See what people actually do, the skills involved, and the breakdown of work from [A New Shape for Work](https://github.com/nikbearbrown/a-new-shape-for-work/tree/main/research-data) where the evidence supports it.
-3. **Discover courses.** Find courses that teach or assess the skills you want, including options at your institution where coverage exists.
-4. **Run a private gap analysis.** Use the public work and skill evidence to compare a target role with your own history. Your AI does the comparison; the MCP never gets your résumé or gap report.
+1. **[Discover organizations](humanitarians-jobs-mcp.md#1-organization-discovery).** Find companies, research labs, universities, nonprofits, and other potential employers you didn't know about. See what they do, why they match, what historical H‑1B evidence is available, and where they recruit.
+2. **[Discover occupations and roles](humanitarians-jobs-mcp.md#2-occupation-and-role-discovery).** Start with a career such as Software Developer, then explore roles such as React Developer. See what people actually do, the skills involved, and the breakdown of work from [A New Shape for Work](https://github.com/nikbearbrown/a-new-shape-for-work/tree/main/research-data) where the evidence supports it.
+3. **[Discover courses](humanitarians-jobs-mcp.md#3-course-discovery).** Find courses that teach or assess the skills you want, including options at your institution where coverage exists.
+4. **[Run a private gap analysis](humanitarians-jobs-mcp.md#4-gap-analysis).** Use the public work and skill evidence to compare a target role with your own history. Your AI does the comparison; the MCP never gets your résumé or gap report.
 
 ### Occupation → role → job listing
 
