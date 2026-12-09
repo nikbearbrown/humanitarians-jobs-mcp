@@ -7,6 +7,25 @@
 3. **[Discover courses](humanitarians-jobs-mcp.md#3-course-discovery).** Find courses that teach or assess the skills you want, including options at your institution where coverage exists.
 4. **[Run a private gap analysis](humanitarians-jobs-mcp.md#4-gap-analysis).** Use the public work and skill evidence to compare a target role with your own history. Your AI does the comparison; the MCP never gets your résumé or gap report.
 
+<a name="what-skills-abilities-knowledge-experience-and-degrees-mean"></a>
+
+### What knowledge, abilities, skills, experience, and credentials mean
+
+These answer different questions. Here's how they might show up for a **React Developer**:
+
+| Kind | What it means | Example |
+| --- | --- | --- |
+| **Knowledge** | Facts, principles, or concepts you understand and can explain. | Explain how browser events propagate and why that matters to an interface. |
+| **Ability** | A broader capacity you can use across different tasks and tools. | Use deductive reasoning to trace a bug from symptoms to its cause, even in an unfamiliar framework. |
+| **Skill** | Something you have learned to do through instruction or practice. | Build and test a React component. |
+| **Experience** | Work you have actually done in a specific setting, with a record of your contribution. | Maintained an accessibility feature during a four-month co-op; a shipped change and its tests show what you did. |
+| **Credential** | A qualification or attainment formally awarded by an identifiable issuer. Degrees, professional certifications, licenses, and some certificates are different types of credentials. | A BS in Computer Science awarded by a university, or an industry certification with an issuer verification link. |
+| **Degree** | A formal academic qualification awarded after completing a program. | A BS in Computer Science. An individual course or an unfinished degree is a separate education record. |
+
+The first three distinctions follow the [O*NET Content Model](https://www.onetcenter.org/content.html). Check a credential against the issuer where possible. An awarded degree documents an academic qualification; it does not by itself establish any particular skill. A course can teach or assess a skill, but a catalog description does not prove that you took it or mastered it. A role profile describes the work generally; only a specific listing can tell you what that employer says is required, preferred, or unspecified.
+
+The **MCP supplies public context** about the role and relevant education. **AI Jobs Skills compares it privately** with your evidence and the requirements in live listings. If your portfolio shows React work but no accessibility testing, that means the testing skill is **not yet evidenced**, not necessarily absent. You could link a test you already wrote or choose a course or project that lets you demonstrate it.
+
 ### Occupation → role → job listing
 
 | Term | Example | Where you find it |
@@ -18,22 +37,6 @@
 One occupation can lead to many roles, and many employers can advertise openings for the same role. The MCP gives you the occupation and role profiles, common title variants, and sourced leads on where employers recruit. It does **not** list current openings. **AI Jobs Skills takes the occupations or roles you choose and searches live job boards for the actual listings.** For example, if you choose React Developer, it can look for titles such as React Developer and Frontend Engineer on your chosen boards; check the ad itself for React and the stated requirements before calling it a match.
 
 ![Jobs MCP lets you explore an occupation such as Software Developer and a role such as React Developer. AI Jobs Skills checks live boards for specific openings.](images/discovery-and-personal-search.svg)
-
-### What skills, abilities, knowledge, experience, and degrees mean
-
-These answer different questions. Here's how they might show up for a **React Developer**:
-
-| Kind | What it means | Example |
-| --- | --- | --- |
-| **Skill** | Something you have learned to do through instruction or practice. | Build and test a React component. |
-| **Ability** | A broader capacity you can use across different tasks and tools. | Use deductive reasoning to trace a bug from symptoms to its cause, even in an unfamiliar framework. |
-| **Knowledge** | Facts, principles, or concepts you understand and can explain. | Explain how browser events propagate and why that matters to an interface. |
-| **Experience** | Work you have actually done in a specific setting, with a record of your contribution. | Maintained an accessibility feature during a four-month co-op; a shipped change and its tests show what you did. |
-| **Degree** | A formal academic qualification awarded after completing a program. | A BS in Computer Science. An individual course or an unfinished degree is a separate education record. |
-
-The first three distinctions follow the [O*NET Content Model](https://www.onetcenter.org/content.html). A degree records an academic qualification, not proof of a specific skill. A course can teach or assess a skill, but a catalog description does not prove that you took it or mastered it. A role profile describes the work generally; only a specific listing can tell you what that employer says is required, preferred, or unspecified.
-
-The **MCP supplies public context** about the role and relevant education. **AI Jobs Skills compares it privately** with your evidence and the requirements in live listings. If your portfolio shows React work but no accessibility testing, that means the testing skill is **not yet evidenced**, not necessarily absent. You could link a test you already wrote or choose a course or project that lets you demonstrate it.
 
 **AI Jobs does the day-to-day search.** In your own Claude, Codex, or other AI workspace, turn approved recruiting links into a private watchlist. Fetch fresh listings from supported boards for the occupations or roles you picked, then narrow them by stated requirements and your preferences. Your AI can explain which postings look like a fit and why, or flag what it still can't verify. Save the shortlist in your workspace or private repository and opt into a digest to Slack, Discord, or email. Use your own assistant and compute; the MCP is not the collector and does not send alerts.
 
