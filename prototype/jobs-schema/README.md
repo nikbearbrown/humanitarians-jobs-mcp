@@ -2,6 +2,8 @@
 
 This archetype-first schema is a tested SQLite design. The [earlier source trial](../data-model/README.md) is a separate record of the data that was actually sampled. This revision is not loaded in D1 or wired to an MCP endpoint.
 
+**Terminology:** This prototype uses `jobs` and `job_occupations` for role archetypes and their occupation links. In user-facing documentation, these are **roles**, such as Backend Software Developer. A **job posting** is a specific employer's ad. The [career exploration data contract](../../docs/career-exploration.md) describes what the service should return. This terminology note does not rename SQL tables.
+
 ## 01 · Jobs and postings
 
 ![One archetypal job has versioned titles, aliases and typical skills. A separate match table links posting revisions to job revisions.](01-jobs-and-postings.svg)

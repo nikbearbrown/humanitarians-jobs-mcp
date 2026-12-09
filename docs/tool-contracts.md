@@ -1,5 +1,7 @@
 # Pilot tool contracts
 
+This pilot searches and retrieves individual **job postings**. See the [career exploration data contract](career-exploration.md) for the planned occupation and role data. The legacy `job_id` in this pilot means a posting ID, not a role or occupation ID.
+
 All tools return structured objects and are declared read-only. Tools operate only on the published projection; they never browse a caller-supplied URL. Expose snapshot ID and timestamp so answers can be independently checked.
 
 | Tool | Input | Output |
