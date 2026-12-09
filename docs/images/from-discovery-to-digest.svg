@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 405" width="1240" height="405" role="img" aria-labelledby="title desc">
+<title id="title">From a robotics interest to a personal shortlist</title><desc id="desc">An illustrative job search: discover a lab and role, check skills locally, collect today&#x27;s postings and send an optional digest.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 10 5 0 10z" fill="#405266"/></marker></defs>
+<rect x="0" y="0" width="1240" height="405" rx="23" fill="#F7F9F8" stroke="#CBD8D7"/>
+<text x="34" y="37" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#135E58">ILLUSTRATIVE SEARCH  /  02</text>
+<text x="34" y="79" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" fill="#162635">From a robotics interest to a personal shortlist</text>
+<rect x="34" y="105" width="1172" height="49" rx="10" fill="#E9F0FA" stroke="none"/>
+<text x="51" y="136" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#274A7B">“I want to work on mobile robots. Which labs do that, and what should I learn?”</text>
+<rect x="34" y="173" width="272" height="161" rx="15" fill="#E6F3EE" stroke="none"/>
+<text x="50" y="202" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#135E58">01  DISCOVER</text>
+<text x="50" y="231" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#162635">Jobs MCP</text>
+<text x="50" y="260" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#405266">Find a robotics lab and</text>
+<text x="50" y="282" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#405266">its recruiting route. See</text>
+<text x="50" y="304" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#405266">the role’s work and courses.</text>
+<rect x="334" y="173" width="272" height="161" rx="15" fill="#FFF2D9" stroke="none"/>
+<text x="350" y="202" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#855011">02  COMPARE</text>
+<text x="350" y="231" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#162635">Your AI Jobs skill</text>
+<text x="350" y="260" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#405266">Your projects show Python.</text>
+<text x="350" y="282" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#405266">Real-time C++ is not yet</text>
+<text x="350" y="304" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#405266">documented. Find a course.</text>
+<rect x="634" y="173" width="272" height="161" rx="15" fill="#F0EAF9" stroke="none"/>
+<text x="650" y="202" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#4B386F">03  COLLECT</text>
+<text x="650" y="231" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#162635">Your AI Jobs skill</text>
+<text x="650" y="260" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#405266">Check your approved boards.</text>
+<text x="650" y="282" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#405266">Narrow relevant openings and</text>
+<text x="650" y="304" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#405266">explain which ones fit.</text>
+<rect x="934" y="173" width="272" height="161" rx="15" fill="#E9F0FA" stroke="none"/>
+<text x="950" y="202" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#274A7B">04  KEEP OR SEND</text>
+<text x="950" y="231" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#162635">Your workspace</text>
+<text x="950" y="260" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#405266">Save your private shortlist.</text>
+<text x="950" y="282" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#405266">Opt into Slack, Discord</text>
+<text x="950" y="304" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#405266">or email updates.</text>
+<path d="M307 250 L330 250" fill="none" stroke="#405266" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M607 250 L630 250" fill="none" stroke="#405266" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M907 250 L930 250" fill="none" stroke="#405266" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="34" y="364" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#162635">The Map gives you leads and evidence. Your AI Jobs skill checks what is open now.</text>
+<text x="34" y="387" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#405266">Illustrative workflow. The MCP is not hosted; the local skill can start with manually chosen boards.</text>
+</svg>

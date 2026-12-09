@@ -51,14 +51,10 @@ def render_piece(src):
     return "\n".join(out)
 
 def render():
-    intro=(
-        "# Humanitarians Jobs MCP\n\n"
-        "One reference for the source audit, serving design, database, private workspace, diagrams, worked examples and independent review. "
-        "The first MCP feature is organization discovery, followed by occupation/role and course discovery. "
-        "The AI Jobs companion keeps gap analysis and fresh posting collection on the user's side.\n\n"
-        "**Status:** tested SQLite prototype and local comparison code. The richer geography, capability-first calculation and education graph are target designs. No hosted service or production data load is claimed.\n\n"
-        "_Generated from the individual files by `python3 docs/build_master.py`. Edit the source files, then regenerate this document._\n\n"
-        "## Contents\n\n")
+    executive=(ROOT/"docs/executive-summary.md").read_text().rstrip()
+    intro=("# Humanitarians Jobs MCP\n\n"+executive+"\n\n"
+           "_Generated from the individual files by `python3 docs/build_master.py`._\n\n"
+           "## Contents\n\n")
     features=render_piece(ROOT/"docs/product-priorities.md").replace("#### ", "## ", 4).replace("### Product priorities and boundaries", "## Product priorities and boundaries", 1)
     feature_links="\n".join(f"- [{label}](#{slug(label)})" for label in ("1. Organization discovery","2. Occupation and role discovery","3. Course discovery","4. Gap analysis"))
     toc=feature_links+"\n\n**Reference material**\n\n"+"\n".join(f"- [{title}](#{slug(title)})" for title,_ in SECTIONS)
@@ -82,7 +78,7 @@ def main():
             raise SystemExit("Master document out of date; run python3 docs/build_master.py")
     else:
         OUT.write_text(result)
-    print(f"{len(SECTIONS)} sections, {sum(len(rs) for _,rs in SECTIONS)} inputs, {len(result.encode())} bytes")
+    print(f"{len(SECTIONS)} sections, {1+sum(len(rs) for _,rs in SECTIONS)} inputs, {len(result.encode())} bytes")
 
 if __name__=="__main__":
     main()

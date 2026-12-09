@@ -2,18 +2,13 @@
 
 **[Read the complete documentation](docs/humanitarians-jobs-mcp.md)** for the architecture, datasets, diagrams, examples, and exact fields.
 
-Discover organizations that do work you're interested in, understand the occupations and roles behind that work, and find courses that teach the capabilities you want to build. The Jobs MCP serves vetted, dated context. It is not a live job board.
+## Executive summary
 
-**Status:** the organization-first pilot is proposed, not deployed. The existing SQLite schema is a local prototype, not a hosted endpoint.
+The **Jobs MCP hands your AI vetted discovery data** about organizations, occupations and roles, courses, and capabilities you can check against your own experience. The **AI Jobs skill uses that context on your side** to run a personal search: fetch fresh postings from the boards you choose, narrow the results, prepare application materials from your own evidence, and send the updates you opt into.
 
-## Four features, in order
+![Jobs MCP returns public discovery data. Your AI Jobs skill compares privately, collects postings, and delivers results.](docs/images/discovery-and-personal-search.svg)
 
-1. **Organization discovery:** find companies, labs, universities, nonprofits and other organizations. See what they do, what work or roles the evidence supports, their historical H‑1B records where reviewed, and where they list jobs.
-2. **Occupation and role discovery:** explore real career categories, specialties, title variants, and what people actually do. Use Shape of Work to explain the breakdown when scope and evidence permit.
-3. **Course discovery:** find learning options and see what they teach or assess, including courses at your institution where coverage exists.
-4. **Gap analysis:** your AI compares public role requirements with your local evidence, then uses selected roles and approved organization leads to find actual postings.
-
-See [product priorities and worked examples](docs/product-priorities.md).
+See the [full executive summary, example, and current skill capabilities](docs/humanitarians-jobs-mcp.md#executive-summary). The organization-first MCP is proposed, not deployed; the companion works with manually chosen board leads today.
 
 - [Build plan: first vetted release](docs/build-plan.md)
 - [Data rights and attribution](docs/data-rights.md)

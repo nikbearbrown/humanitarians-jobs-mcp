@@ -1,10 +1,25 @@
 # Humanitarians Jobs MCP
 
-One reference for the source audit, serving design, database, private workspace, diagrams, worked examples and independent review. The first MCP feature is organization discovery, followed by occupation/role and course discovery. The AI Jobs companion keeps gap analysis and fresh posting collection on the user's side.
+## Executive summary
 
-**Status:** tested SQLite prototype and local comparison code. The richer geography, capability-first calculation and education graph are target designs. No hosted service or production data load is claimed.
+**Humanitarians Jobs MCP hands your AI a vetted slice of data so you can decide what work to pursue, where to look, and what to learn next.** It helps you:
 
-_Generated from the individual files by `python3 docs/build_master.py`. Edit the source files, then regenerate this document._
+1. **Discover organizations.** Find companies, research labs, universities, nonprofits, and other potential employers you didn't know about. See what they do, why they match, what historical H‑1B evidence is available, and where they recruit.
+2. **Discover occupations and roles.** Learn what roles exist and what people actually do in them. See the duties, skills, and breakdown of work from Shape of Work where the evidence supports it.
+3. **Discover courses.** Find courses that teach or assess the skills you want, including options at your institution where coverage exists.
+4. **Run a private gap analysis.** Use the public work and skill evidence to compare a target role with your own history. Your AI does the comparison; the MCP never gets your résumé or gap report.
+
+![The Jobs MCP returns public organization, role and course context and capability evidence. The personal AI Jobs skill combines it with private career evidence, checks live boards, filters postings, and can send a digest.](images/discovery-and-personal-search.svg)
+
+**AI Jobs does the day-to-day search.** In your own Claude, Codex, or other AI workspace, turn approved recruiting links into a private watchlist. Fetch fresh postings from supported boards, then narrow them by role, reported requirements and your preferences. Your AI can explain which postings look like a fit and why, or flag what it still can't verify. Save the shortlist in your workspace or private repository and opt into a digest to Slack, Discord, or email. Use your own assistant and compute; the MCP is not the collector and does not send alerts.
+
+![A robotics search goes from an evidence-backed lab lead and a role profile to a private skill check, checked job listings, and an optional digest.](images/from-discovery-to-digest.svg)
+
+**What the skill already does:** [Personal Job Search](https://github.com/nikbearbrown/ai-jobs/blob/329fbcf73cb7b07fd64f7b9f6d90a981454aac0f/docs/personal-job-search.md) can collect approved Greenhouse, Lever and Ashby boards, keep dated private results, filter by title terms, and send an opt-in counts-and-coverage digest. [CV to JSON](https://github.com/nikbearbrown/ai-jobs/blob/329fbcf73cb7b07fd64f7b9f6d90a981454aac0f/docs/career-evidence.md) supports a private, evidence-linked career record, a basic comparison with supplied requirements, and selecting confirmed facts for a tailored résumé. Richer fit filtering and a dedicated cover-letter workflow are planned; your assistant can already help draft a letter from reviewed facts. You review what it writes. Nothing applies on your behalf.
+
+**Build status:** The organization-discovery MCP is a proposed first release, not a hosted service. The companion can run with hand-picked board leads today.
+
+_Generated from the individual files by `python3 docs/build_master.py`._
 
 ## Contents
 
@@ -84,18 +99,13 @@ The companion then uses the selected organization/board leads and chosen role/ti
 
 **[Read the complete documentation](humanitarians-jobs-mcp.md)** for the architecture, datasets, diagrams, examples, and exact fields.
 
-Discover organizations that do work you're interested in, understand the occupations and roles behind that work, and find courses that teach the capabilities you want to build. The Jobs MCP serves vetted, dated context. It is not a live job board.
+#### Executive summary
 
-**Status:** the organization-first pilot is proposed, not deployed. The existing SQLite schema is a local prototype, not a hosted endpoint.
+The **Jobs MCP hands your AI vetted discovery data** about organizations, occupations and roles, courses, and capabilities you can check against your own experience. The **AI Jobs skill uses that context on your side** to run a personal search: fetch fresh postings from the boards you choose, narrow the results, prepare application materials from your own evidence, and send the updates you opt into.
 
-#### Four features, in order
+![Jobs MCP returns public discovery data. Your AI Jobs skill compares privately, collects postings, and delivers results.](images/discovery-and-personal-search.svg)
 
-1. **Organization discovery:** find companies, labs, universities, nonprofits and other organizations. See what they do, what work or roles the evidence supports, their historical H‑1B records where reviewed, and where they list jobs.
-2. **Occupation and role discovery:** explore real career categories, specialties, title variants, and what people actually do. Use Shape of Work to explain the breakdown when scope and evidence permit.
-3. **Course discovery:** find learning options and see what they teach or assess, including courses at your institution where coverage exists.
-4. **Gap analysis:** your AI compares public role requirements with your local evidence, then uses selected roles and approved organization leads to find actual postings.
-
-See [product priorities and worked examples](product-priorities.md).
+See the [full executive summary, example, and current skill capabilities](humanitarians-jobs-mcp.md#executive-summary). The organization-first MCP is proposed, not deployed; the companion works with manually chosen board leads today.
 
 - [Build plan: first vetted release](build-plan.md)
 - [Data rights and attribution](data-rights.md)
