@@ -14,7 +14,7 @@ GRAIN = {
     "job_title_aliases": "One alias, per role revision and locale.",
     "skills": "One vocabulary concept (skill, knowledge, ability, tool, or credential).",
     "job_skills": "One capability linked to a role revision.",
-    "occupation_codes": "One broad occupation in one version of a classification.",
+    "occupation_codes": "One occupation code in one version of a classification.",
     "job_occupations": "One evidenced occupation mapping for one role revision.",
     "ai_metrics": "One exposure or other AI metric definition per method version.",
     "job_ai_exposure": "Legacy role/proxy score; not a capability-derived profile.",

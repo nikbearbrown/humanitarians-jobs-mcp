@@ -1,5 +1,7 @@
 # Humanitarians Jobs MCP
 
+**[Read the complete documentation](docs/humanitarians-jobs-mcp.md)** for the architecture, datasets, diagrams, examples, and exact fields.
+
 A read-only data service for exploring tech and STEM careers through your own AI assistant. Start with “I want to be a software developer.” The Jobs MCP is designed to explain what that occupation involves, show the roles and titles you could pursue within it, and help you compare them before looking at individual openings. The assistant handles the conversation; the MCP serves source-linked data and does not call a model.
 
 **Status:** The posting-search pilot is not hosted. Career exploration is the product direction, not a live tool.

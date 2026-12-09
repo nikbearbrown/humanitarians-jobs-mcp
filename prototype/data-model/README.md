@@ -23,3 +23,5 @@
 Run `python3 prototype/data-model/trial.py --help` for paths to pinned checkouts, the local canonical postings file, the matching boards day, the [O*NET 31.0 archive](https://www.onetcenter.org/dl_files/database/db_31_0_text.zip) and O*NET 30.2 Alternate Titles reference. It emits counts only; no database bytes or raw rows are written by the trial. See [aggregate results](trial-results-2026-11-22.json).
 
 Before serving: verify data rights; export an allowlisted projection from the collector's private working state (not the public summary); verify source/day parity and employer IDs; cap and benchmark actual Cloudflare D1 rows read. Start company AI with a permission-cleared Jobs Map snapshot and visible text coverage. Add measured or not-measured company sections, and validate a narrow approved financial slice using reviewed legal-entity IDs. Do not publish source data, run live scraping, or deploy as part of this trial.
+
+The historical result JSON uses the name `role_exposure` for 16,398 occupation × weighting-model × phase rows. Do not interpret it as role-level data; see the [source audit](../../docs/data-analysis/README.md).

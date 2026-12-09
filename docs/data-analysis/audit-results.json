@@ -1,0 +1,132 @@
+{
+  "board_receipts": {
+    "2026-12-01": {
+      "boards_read_ok": 718,
+      "boards_requested": 720,
+      "gone_this_run": 2537,
+      "new_this_run": 2413,
+      "postings_open": 85325
+    },
+    "2026-12-02": {
+      "boards_read_ok": 714,
+      "boards_requested": 714,
+      "gone_this_run": 3073,
+      "new_this_run": 2925,
+      "postings_open": 85330
+    },
+    "2026-12-03": {
+      "boards_read_ok": 714,
+      "boards_requested": 714,
+      "gone_this_run": 2182,
+      "new_this_run": 2075,
+      "postings_open": 85373
+    },
+    "2026-12-04": {
+      "boards_read_ok": 713,
+      "boards_requested": 714,
+      "gone_this_run": 2756,
+      "new_this_run": 1758,
+      "postings_open": 84526
+    },
+    "2026-12-05": {
+      "boards_read_ok": 712,
+      "boards_requested": 714,
+      "gone_this_run": 2123,
+      "new_this_run": 2016,
+      "postings_open": 84553
+    },
+    "2026-12-06": {
+      "boards_read_ok": 712,
+      "boards_requested": 714,
+      "gone_this_run": 4151,
+      "new_this_run": 4067,
+      "postings_open": 84477
+    },
+    "2026-12-07": {
+      "boards_read_ok": 712,
+      "boards_requested": 714,
+      "gone_this_run": 4412,
+      "new_this_run": 4420,
+      "postings_open": 84507
+    },
+    "2026-12-08": {
+      "boards_read_ok": 710,
+      "boards_requested": 714,
+      "gone_this_run": 2773,
+      "new_this_run": 2567,
+      "postings_open": 84445
+    },
+    "2026-12-09": {
+      "boards_read_ok": 710,
+      "boards_requested": 714,
+      "gone_this_run": 2554,
+      "new_this_run": 2338,
+      "postings_open": 84375
+    }
+  },
+  "company_board": {
+    "board_rows": 718,
+    "companies": 2574
+  },
+  "company_startup_pilot": {
+    "estimated_size_observations": 2,
+    "live_vacancies_verified": 0,
+    "needs_review": 1,
+    "reviewed": 157,
+    "street_verified": 0,
+    "total": 158,
+    "with_city": 156,
+    "with_reviewed_hiring_route": 105,
+    "with_scoped_size_observation": 5
+  },
+  "education_metadata": [
+    {
+      "evidence": "graded work and syllabus",
+      "has_source_url": true,
+      "kind": "bear_course",
+      "rows": 8
+    },
+    {
+      "evidence": "syllabus only",
+      "has_source_url": true,
+      "kind": "seis_section_syllabus",
+      "rows": 11
+    },
+    {
+      "evidence": "syllabus; separately indexed assessment material",
+      "has_source_url": true,
+      "kind": "seis_section_syllabus",
+      "rows": 1
+    }
+  ],
+  "onet": {
+    "ability_activity_edges": 381,
+    "candidate_concepts": {
+      "ability": 50,
+      "essential_skill": 9,
+      "transferable_skill": 23
+    },
+    "essential_skill_activity_edges": 110,
+    "exact_numeric_zero": 16585,
+    "hierarchy_rows": 2087,
+    "known_exact": 18263,
+    "occupation_rows": 1016,
+    "rated_occupations": 911,
+    "rated_pairs": 18420,
+    "score_rows": 17998,
+    "task_dwa_rows": 24087,
+    "task_rows": 18838,
+    "transferable_skill_activity_edges": 122,
+    "with_candidate_capability_path": 18263
+  },
+  "source_sha256": {
+    "onet31": "6883548adf5fde64cf6f801b35d15519c9225f2732c3cab0e281c652d16b23a9",
+    "task_penetration": "85bee872db1d55d3e9a7f4e89da5ae4a5d59aa8ec875d728fbf4b7d820984616"
+  },
+  "titles": {
+    "ambiguous_keys": 7125,
+    "maximum_codes_per_key": 43,
+    "normalized_keys": 46567,
+    "rows": 57543
+  }
+}

@@ -46,7 +46,7 @@ def first():
         "An occupation is a broad career. A role is a specialty. A posting is one employer’s ad.",
         [("01  OCCUPATION",[
             ("occupation_codes",["taxonomy + version + code","occupation title","evidence_id"]),
-            ("Example",["Software Developers","2018 SOC 15-1252","one broad occupation"])]),
+            ("Example",["Software Developers","2018 SOC 15-1252","detailed SOC occupation"])]),
          ("02  ROLE",[
             ("jobs / job_revisions",["job_id + revision","canonical_title · duties","aliases · capability links"]),
             ("Examples",["Backend Software Developer","Mobile Software Developer","both in Software Developers"])]),

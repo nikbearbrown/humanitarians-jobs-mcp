@@ -191,7 +191,7 @@ CREATE TABLE job_skills (
 
 ## `occupation_codes` (table)
 
-One broad occupation in one version of a classification.
+One occupation code in one version of a classification.
 
 | Field | Type | Null policy | Key / reference | Default |
 | --- | --- | --- | --- | --- |
