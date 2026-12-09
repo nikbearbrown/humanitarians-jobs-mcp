@@ -1,6 +1,6 @@
-# SAS course analysis
+# SEIS course analysis
 
-Explore the types of work a course prepares you to investigate, why each link exists, and what remains unverified. This is the dedicated folder for SAS course analysis. Each page lists organizations, occupations, roles, and skills with reasons. The pages below cover four pilot courses, not all SEIS offerings.
+Explore the types of work a course prepares you to investigate, why each link exists, and what remains unverified. This is the dedicated folder for SEIS course analysis. Each page lists organizations, occupations, roles, and skills with reasons. The pages below cover four pilot courses, not all SEIS offerings.
 
 - [INFO 7375: Design Engineering](courses/info-7375-design-engineering.md) (Spring 2027; instructor supplied draft)
 - [INFO 7375: Computational Skepticism for AI](courses/info-7375-computational-skepticism.md) (Spring 2027; instructor supplied draft)
