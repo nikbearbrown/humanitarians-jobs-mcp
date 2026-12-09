@@ -4,6 +4,10 @@ A read-only data service for exploring tech and STEM careers through your own AI
 
 **Status:** The posting-search pilot is not hosted. Career exploration is the product direction, not a live tool.
 
+## Explore education and career paths
+
+Start with your college, a degree, an occupation, or a title you saw in a job ad. Follow those links in either direction: **“What could I do with this degree?”** or **“What could I study at my college to get into this kind of work?”** The [career map design](docs/career-exploration.md#explore-paths-in-both-directions) separates programs a college offers, pathways that can prepare you, and requirements an employer actually states.
+
 ## Occupations, roles, and job postings
 
 | Level | Example | What the Jobs MCP should serve |
