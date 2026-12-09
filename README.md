@@ -24,13 +24,15 @@ One occupation can lead to many roles, and many postings can describe the same r
 - [Cloudflare support after the MVP](docs/cloudflare-funding.md): programs that could cover hosting, and what to have ready
 - [Jobs at Humanitarians AI](https://jobs.humanitarians.ai/) is the public front door. The interactive maps are for exploring the landscape; MCP is the main product for querying and taking data into your own workflow.
 
-## Optional companion: ai-jobs
+## Jobs MCP supplies context; AI Jobs runs your search
 
-[ai-jobs](https://github.com/nikbearbrown/ai-jobs) is the downloadable toolkit for running a personal search with Codex, Claude Code, or Python. Use Jobs MCP as a read-only source of leads and evidence, or bring your own list. Use the companion to review employer boards, collect dated posting facts into your own private GitHub repo, and optionally send a count-only Slack, Discord, or email digest. The MCP never reads that private repo, collects on your behalf, or sends alerts.
+**Jobs MCP** is the read-only data service for the AI Jobs Map. It returns a relevant slice of vetted, annotated records from multiple sources: occupations and their skills, roles and title aliases, companies, postings, historical filing evidence, and, as coverage grows, education and course pathways. Records should say where the information came from, when it was checked, and what was inferred or remains unknown.
 
-The first MCP pilot covers posting search and lookup. Career exploration, employer discovery by organization type, and role-specific H-1B filing evidence are follow-on capabilities, not live tools. See the [personal search guide](https://github.com/nikbearbrown/ai-jobs/blob/main/docs/personal-job-search.md) for the handoff and how to keep a past filing separate from the current posting's sponsorship language.
+**[AI Jobs](https://github.com/nikbearbrown/ai-jobs)** is the optional toolkit you run on your own machine with Codex, Claude Code, or Python. It uses that context to seed a job search, check employer boards, maintain your personal list of jobs, compare posting requirements with the evidence in your résumé JSON, and save a gap analysis you can act on. You can also start with your own leads and use the toolkit without the MCP.
 
-For résumé tailoring and gap analysis, the MCP supplies source-linked job and employer requirements. The [private résumé-to-JSON and gap workflow](https://github.com/nikbearbrown/ai-jobs/blob/main/docs/career-evidence.md) runs in the companion. The candidate record never goes to the Jobs MCP. Requirement contracts are planned, not live.
+Your résumé JSON, personal job list, saved searches, and gap analysis stay in your local workspace by default. You can explicitly choose to back up your own records in a private repo or send a digest. Jobs MCP does not receive those files, read your private repo, run the gap analysis, or send alerts. Query it with relevant search criteria, such as a role, location, or college, rather than sending your personal dossier. A model client has its own data settings; this boundary describes what goes to **Jobs MCP**.
+
+See the [personal search guide](https://github.com/nikbearbrown/ai-jobs/blob/main/docs/personal-job-search.md) and the [résumé and gap workflow](https://github.com/nikbearbrown/ai-jobs/blob/main/docs/career-evidence.md). The first pilot covers posting search and lookup. Career and course exploration, employer discovery, requirements, and role-specific H-1B evidence are planned capabilities, not live tools.
 
 ## Data model prototype
 

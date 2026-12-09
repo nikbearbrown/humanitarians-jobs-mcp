@@ -2,6 +2,10 @@
 
 The Jobs MCP serves data to the caller's AI assistant. The user should be able to start with a career direction such as “I want to be a software developer” without knowing what to search for on a job board. Their broad training may prepare them for several roles. The service should make those paths visible and help them see which skills carry across roles and which ones they would need to learn.
 
+## Where the personal work happens
+
+The MCP returns source-linked context chosen by search criteria, such as a target role and college. The [AI Jobs companion](https://github.com/nikbearbrown/ai-jobs) combines that context with the user's own résumé JSON and saved postings on their machine. It records demonstrated skills and skills not yet evidenced, and can suggest roles to explore and courses to investigate. A missing résumé item is not proof that the person lacks the skill. None of the résumé, personal job list or gap analysis is sent to Jobs MCP.
+
 ## Explore paths in both directions
 
 The Jobs MCP serves a map of education and work, so a person can start with what they know and discover the next options. These are example paths, not claims about a specific college's offerings:
