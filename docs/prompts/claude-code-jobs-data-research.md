@@ -1,4 +1,6 @@
-# Claude Code prompt: What should Humanitarians Jobs MCP return?
+# Historical research prompt: posting-search design
+
+This prompt records the earlier design. For current scope see [the four product features](../product-priorities.md); fresh job listings are collected locally.
 
 Copy the prompt below into Claude Code from the root of the Humanitarians Jobs MCP repository.
 

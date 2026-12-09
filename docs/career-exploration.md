@@ -1,5 +1,7 @@
 # Career exploration: from occupations to roles to openings
 
+This is the second product feature, followed by course discovery. See the [organization-first product order](product-priorities.md). The MCP supplies context; live fetching and personal comparison stay in the AI Jobs companion.
+
 The Jobs MCP serves data to the caller's AI assistant. The user should be able to start with a career direction such as “I want to be a software developer” without knowing what to search for on a job board. Their broad training may prepare them for several roles. The service should make those paths visible and help them see which skills carry across roles and which ones they would need to learn.
 
 ## Where the personal work happens
@@ -47,6 +49,6 @@ Keep an employer's historical occupation match, any stronger role match, and a c
 
 ## Implementation status
 
-This is a target data contract, not a list of live tools. The [pilot contract](tool-contracts.md) covers posting search and lookup. The [schema prototype](../prototype/jobs-schema/) is a tested SQLite design; it is not wired to a hosted MCP endpoint.
+This is a target data contract, not a list of live tools. The [pilot contract](tool-contracts.md) covers organization discovery and recruiting-route lookup. The [schema prototype](../prototype/jobs-schema/) is a tested SQLite design; it is not wired to a hosted MCP endpoint.
 
 See the [field dictionary](../prototype/jobs-schema/data-dictionary/) for implemented fields, proposed locations and capability exposure, and the private companion data contract.

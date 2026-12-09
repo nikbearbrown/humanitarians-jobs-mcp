@@ -1,33 +1,36 @@
-# Pilot tool contracts
+# Organization discovery pilot: proposed tool contracts
 
-This pilot searches and retrieves individual **job postings**. See the [career exploration data contract](career-exploration.md) for the planned occupation and role data. The legacy `job_id` in this pilot means a posting ID, not a role or occupation ID.
+The pilot answers **“Who might do the work I care about, and where can I find their careers or job board?”** It does not publish a live inventory of postings. See the [four product features](product-priorities.md) and the [historical posting-search draft](historical/posting-search-pilot.md) for the earlier, superseded scope.
 
-All tools return structured objects and are declared read-only. Tools operate only on the published projection; they never browse a caller-supplied URL. Expose snapshot ID and timestamp so answers can be independently checked.
-
-| Tool | Input | Output |
+| Proposed read-only tool | Input | Output |
 | --- | --- | --- |
-| `list_facets` | None | Snapshot ID, bounded role-family/seniority/work-mode/location choices from the approved snapshot, not guessed by the model. |
-| `search_jobs` | Optional normalized role, location, seniority and work mode; page size 1–25 (default 10); optional cursor | Snapshot, compact results, next cursor if any. Default excludes confirmed closed and unverified postings; explicitly requested unverified rows must remain labeled. |
-| `get_job` | Stable job ID; optional snapshot ID from search | Structured record with canonical source URL, last observed, last verified (nullable), exact-posting status, and verification method. Distinguish missing job from expired snapshot. |
+| `list_organization_facets` | No personal inputs | Snapshot ID and bounded topics, organization types and geographies present in the approved snapshot, with coverage. |
+| `discover_organizations` | Optional public organization name, topic, organization type and location; page size 1–25 and snapshot-bound cursor | Compact organization IDs and names, type, matched topic and **why** it matched, evidence references and next cursor. Separate no matches from incomplete or missing coverage. |
+| `get_organization` | Stable `organization_id`; optional snapshot ID from discovery | Dated activities, affiliations and sites where verified, kinds of work or roles supported by evidence, historical H‑1B summary only where verified, and supported careers/board routes or manual leads. No posting feed. |
 
-Use stable ordering by last exact-source verification time and stable job ID. Bind the opaque, validated cursor to snapshot and normalized filter values; reject a mismatched cursor or an unavailable snapshot. Parameterize filters. Distinguish invalid input, missing record, unavailable/limit reached, and successful empty results.
+Use allowlisted fields, exact normalized filters and a deterministic tie-breaker. Bounded result counts apply to the detail sections as well as search pages. Keep an old snapshot readable during rollback and reject mismatched or expired cursors explicitly. Closed tool inputs, no raw arguments in logs, and no caller URL fetches. This is a proposed contract, not a deployed endpoint.
 
-Illustrative result only (not an actual listing):
-
+**Illustrative result (synthetic):**
 ```json
 {
   "snapshot_id": "synthetic-demo",
-  "job_id": "demo-219",
-  "title": "Data Engineer",
-  "employer": "Example Employer",
-  "location": "Boston, MA",
-  "source_url": "https://example.org/jobs/219",
-  "last_observed": "2026-12-06T16:00:00Z",
-  "last_verified": null,
-  "last_checked": "2026-12-08T16:00:00Z",
-  "posting_status": "unverified",
-  "verification_method": "exact_url_redirected_to_generic_board"
+  "organization_id": "demo-robotics-lab",
+  "name": "Harbor Robotics Lab",
+  "organization_type": "research_lab",
+  "match": {
+    "topic": "robotics perception",
+    "reason": "The lab publishes work on sensor fusion for mobile navigation.",
+    "evidence_url": "https://example.org/lab/navigation"
+  },
+  "hiring_route": {
+    "status": "official_careers_page",
+    "careers_url": "https://example.org/university/careers",
+    "board_status": "unverified"
+  },
+  "h1b_history": {
+    "status": "legal_employer_not_verified_for_lab"
+  }
 }
 ```
 
-An assistant can report “I couldn't verify that exact listing” and point to the source. It cannot call it open, closed, sponsored, or evidence of a hire. In acceptance tests, the default search must omit this row even if an older collection included it.
+Occupation/role and course tools are later layers. The gap analysis is a **local workflow**, not a server tool. The local AI Jobs skill follows an approved recruiting route to verify present-day openings.

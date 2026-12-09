@@ -15,7 +15,7 @@ SECTIONS=[
  ("Architecture and tool contracts",["docs/architecture.md","docs/tool-contracts.md","docs/cloudflare-funding.md","docs/career-exploration.md"]),
  ("Diagrams and worked examples",[SC+"README.md",*sorted(str(x.relative_to(ROOT)) for x in (ROOT/SC/"mermaid").glob("*.mmd"))]),
  ("Field dictionary and private workspace",[D+"README.md",D+"implemented-sql.md",D+"target-fields.md",D+"source-crosswalk.md",D+"private-workspace.md",D+"examples/private-workspace-abridged.json"]),
- ("Prior trial and current review gates",["prototype/data-model/README.md","prototype/data-model/trial-results-2026-11-22.json","docs/review-findings.md"]),
+ ("Prior trial and current review gates",["prototype/data-model/README.md","prototype/data-model/trial-results-2026-11-22.json","docs/review-findings.md","docs/historical/posting-search-pilot.md"]),
  ("Prompts for independent review",sorted(str(x.relative_to(ROOT)) for x in (ROOT/"docs/prompts").glob("*.md"))),
 ]
 def slug(s):
@@ -53,12 +53,14 @@ def render():
     intro=(
         "# Humanitarians Jobs MCP\n\n"
         "One reference for the source audit, serving design, database, private workspace, diagrams, worked examples and independent review. "
-        "The MCP is planned as a read-only service for vetted career and education context. "
-        "The AI Jobs companion keeps résumé evidence, saved targets and gap analysis local.\n\n"
+        "The first MCP feature is organization discovery, followed by occupation/role and course discovery. "
+        "The AI Jobs companion keeps gap analysis and fresh posting collection on the user's side.\n\n"
         "**Status:** tested SQLite prototype and local comparison code. The richer geography, capability-first calculation and education graph are target designs. No hosted service or production data load is claimed.\n\n"
         "_Generated from the individual files by `python3 docs/build_master.py`. Edit the source files, then regenerate this document._\n\n"
         "## Contents\n\n")
-    toc="\n".join(f"{i}. [{title}](#{slug(title)})" for i,(title,_) in enumerate(SECTIONS,1))
+    features=render_piece(ROOT/"docs/product-priorities.md").replace("#### ", "## ", 4).replace("### Product priorities and boundaries", "## Product priorities and boundaries", 1)
+    feature_links="\n".join(f"- [{label}](#{slug(label)})" for label in ("1. Organization discovery","2. Occupation and role discovery","3. Course discovery","4. Gap analysis"))
+    toc=feature_links+"\n\n**Reference material**\n\n"+"\n".join(f"- [{title}](#{slug(title)})" for title,_ in SECTIONS)
     blocks=[]
     for title,rels in SECTIONS:
         parts=[]
@@ -67,7 +69,7 @@ def render():
             body=render_piece(src)
             parts.append(f"<!-- source: {rel} -->\n{body}")
         blocks.append(f"## {title}\n\n"+"\n\n---\n\n".join(parts))
-    return intro+toc+"\n\n"+"\n\n---\n\n".join(blocks)+"\n"
+    return intro+toc+"\n\n"+features+"\n\n---\n\n"+"\n\n---\n\n".join(blocks)+"\n"
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)

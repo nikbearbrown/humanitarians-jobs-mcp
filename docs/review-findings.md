@@ -1,5 +1,7 @@
 # Review findings and production gates
 
+The reviews evaluated the earlier posting-search design. Its deployment, privacy and source-integrity findings carry forward, but the [first pilot now centers on organization discovery](product-priorities.md). See the [archived posting-search contract](historical/posting-search-pilot.md) for the tool names the reviewers saw.
+
 Evidence sources: independent reviews of Jobs MCP `264dc99` and AI Jobs `584f2c8`/ `329fbcf`; see the reviewed repo files and exact test boundaries below. One attachment repeated the same full review and is not counted twice. Another review could read the public companion but not the private MCP repo: its access verdict is not an independent assessment of the MCP SQL. This records decisions and issues, not agreement to implement outside recommendations.
 
 | Priority | Confirmed issue or review finding | Decision and acceptance test |

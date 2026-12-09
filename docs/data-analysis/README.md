@@ -1,6 +1,6 @@
 # From HAI research data to the Jobs MCP
 
-**Decision, 2026-12-09:** Build a small, reviewed projection of occupation and role discovery, employer and board identity, observed posting facts, and evidence receipts. The Worker should query that projection. Do not put the research warehouse or personal searches in D1, and do not classify postings, scrape boards or calculate personal fit during a request. Add public education pathways and employer filing history only after their separate data and validation gates pass. Capability-first exposure can start as evidence paths, not as a numeric role score.
+**Current decision:** the first release is organization discovery and recruiting-route handoff, not a live posting service. Next comes occupation and role discovery, then course discovery; gap analysis and fresh posting collection run on the user's side. The source families below remain useful, but daily postings are local inputs or dated research context, not an initial MCP feed. See the [four features](../product-priorities.md).
 
 **Status:** this is a source audit and build plan, not an ingest or deployment. A source can be accessible, joinable, and still not cleared to serve. In the tables below, *buildable* means we inspected enough to define a pilot; *review first* means the source or joins cannot yet support the advertised feature; *research only* means do not put those records in the service. See the [source register](source-register.md) for all catalog entries and the expanded Human Share manifest, [observed counts](audit-results.json), and the [SQL and target field dictionary](../../prototype/jobs-schema/data-dictionary/).
 
@@ -99,7 +99,7 @@ Keep personal data and personalized inference local. Public lookup parameters ar
 5. **Direct or reviewed indirect capability evidence and role weights**, especially knowledge and ambiguous generic activities. Pilot candidate paths before publishing role aggregates.
 6. **Visibility and holdout checks:** exact IDs/addresses, dataset release rights, honest coverage for sectors/geographies not on the boards, human adjudication samples, provider failures, privacy boundary, and measured serving cost. Existing tests do not prove any deployed endpoint.
 
-**First useful pilot:** one robotics/engineering slice plus a second different role family for comparison; occupation/role search, reviewed companies, and checked postings with source dates. Test ambiguous titles and partial boards before adding locations, certifications, wage context, courses or sponsorship connectors in stages. Keep the gap comparison local, and ship no role-level exposure score in V1.
+**First useful pilot:** one robotics/engineering topic and one different topic, with companies, labs and nonprofits, dated evidence of what they do, identity/affiliation checks, and verified careers/board leads or explicit uncertainty. Add occupation and role explanations, then course discovery. Keep gap analysis and collection of fresh postings local. No role-level exposure scores or live posting feed in the first release.
 
 
 ## Reproduce the count audit

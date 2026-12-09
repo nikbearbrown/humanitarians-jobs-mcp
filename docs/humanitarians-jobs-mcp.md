@@ -1,6 +1,6 @@
 # Humanitarians Jobs MCP
 
-One reference for the source audit, serving design, database, private workspace, diagrams, worked examples and independent review. The MCP is planned as a read-only service for vetted career and education context. The AI Jobs companion keeps résumé evidence, saved targets and gap analysis local.
+One reference for the source audit, serving design, database, private workspace, diagrams, worked examples and independent review. The first MCP feature is organization discovery, followed by occupation/role and course discovery. The AI Jobs companion keeps gap analysis and fresh posting collection on the user's side.
 
 **Status:** tested SQLite prototype and local comparison code. The richer geography, capability-first calculation and education graph are target designs. No hosted service or production data load is claimed.
 
@@ -8,13 +8,73 @@ _Generated from the individual files by `python3 docs/build_master.py`. Edit the
 
 ## Contents
 
-1. [Project overview](#project-overview)
-2. [What the data can serve](#what-the-data-can-serve)
-3. [Architecture and tool contracts](#architecture-and-tool-contracts)
-4. [Diagrams and worked examples](#diagrams-and-worked-examples)
-5. [Field dictionary and private workspace](#field-dictionary-and-private-workspace)
-6. [Prior trial and current review gates](#prior-trial-and-current-review-gates)
-7. [Prompts for independent review](#prompts-for-independent-review)
+- [1. Organization discovery](#1-organization-discovery)
+- [2. Occupation and role discovery](#2-occupation-and-role-discovery)
+- [3. Course discovery](#3-course-discovery)
+- [4. Gap analysis](#4-gap-analysis)
+
+**Reference material**
+
+- [Project overview](#project-overview)
+- [What the data can serve](#what-the-data-can-serve)
+- [Architecture and tool contracts](#architecture-and-tool-contracts)
+- [Diagrams and worked examples](#diagrams-and-worked-examples)
+- [Field dictionary and private workspace](#field-dictionary-and-private-workspace)
+- [Prior trial and current review gates](#prior-trial-and-current-review-gates)
+- [Prompts for independent review](#prompts-for-independent-review)
+
+## Product priorities and boundaries
+
+The **Jobs MCP is a discovery service**, not a role server or a live job board. Its first job is to show people organizations they didn't know existed or didn't know did the work they care about. It serves vetted, dated context from multiple sources. The optional [AI Jobs skill](https://github.com/nikbearbrown/ai-jobs/blob/main/docs/personal-job-search.md) uses that context on the person's side.
+
+The numbered sections below are the product order, not a claim that all four features are implemented. In the first three, the MCP supplies shared evidence and the user's AI helps explore it. The fourth belongs to the user's AI and local skill. Listings change quickly: searching live postings, maintaining watchlists, and sending digests are the companion's work, using the person's Claude, Codex or other setup and compute.
+
+## 1. Organization discovery
+
+**Question:** “What organizations around Boston do robotics perception or applied AI? I only know the big ones.”
+
+An organization can be a company, nonprofit, government group, university, research institute or lab. Let the user discover a lab in its own right even if a parent university is the legal employer. Offices and legal entities don't become organizations or hiring routes by sharing an address or website. Use `organization_id` at the service boundary; the prototype's legacy `company_id` name does not restrict the directory to companies.
+
+| Return | Evidence and limits |
+| --- | --- |
+| Name, organization type, focus and a reason it matched | Dated evidence about what it does, including AI **and** other work. Cite an official lab project, organization publication, audited classification, or another specific source. Label self-description, inferred match and independent evidence distinctly. |
+| Groups, locations, and kinds of roles | Show related labs/legal entities and the evidence for links; show observed or well-sourced role families as examples of work, not claims of current openings. Don't silently attribute a university's activity to every lab. |
+| H‑1B history where mapped and covered | Show the reviewed legal entity, period, role/occupation scope, and status-specific case counts. “No record in the covered releases,” “unmapped entity,” and “no coverage” are different. Historical filings aren't current sponsorship. |
+| Where the organization lists jobs | Official careers URL, supported public board identifier such as provider and board key, match evidence and date, or a manual careers/recruiting route when no supported board is verified. A research lab may route hiring through its parent, but only when sourced. |
+
+The [Dec. 9 AI Jobs probe](https://github.com/nikbearbrown/ai-jobs/blob/329fbcf73cb7b07fd64f7b9f6d90a981454aac0f/data/companies/ats-coverage.md) found readable boards for 713 of 2,574 company seeds. Use the board data as a starting point, not as the definition of who exists or hires. Labs, universities and nonprofits need additional curated sources.
+
+**Worked example (fictional):** A search for “sensor fusion for mobile robots” surfaces a robotics lab the user has never heard of. The MCP cites its published navigation project, explains what part is AI and what part is controls, and links to the university's recruiting route with evidence. A historical H‑1B filing under the university remains university-level context unless the lab and type of work can be linked. No live vacancy or sponsorship promise is implied.
+
+## 2. Occupation and role discovery
+
+**Question:** “What kinds of robotics work exist, and what would I actually do all day?”
+
+An **occupation** is a recognized career category, a **role** is a specialty or recurring pattern of work within or across occupations, and a **posting** is one employer's ad. Preserve alternate titles and ambiguous occupation mappings. Search can find Backend Developer and Mobile Developer without pretending they do identical work because both map to Software Developers.
+
+Return a plain-language breakdown of duties, tasks, work activities, knowledge, skills and abilities. Use [A New Shape for Work](https://github.com/nikbearbrown/a-new-shape-for-work/tree/main/research-data) to show how work differs across activities such as building, deliberating, verifying or sustaining, where the source and method support it. Return source, method, unit, scope, release and coverage. A weighted task share is not measured time spent. A source at occupation level stays an occupation benchmark. A role breakdown requires role-specific evidence; AI exposure for a role is derived from evidence about the capabilities its work requires. Unknown and measured zero are different.
+
+**Worked example (fictional):** A Robotics Controls Engineer designs feedback logic, tests stability, diagnoses sensor problems and validates behavior on hardware. The role may overlap with software and electrical occupations. Show the tasks and what supports each mapping. An AI coding result may inform part of the skill profile; it doesn't establish that AI can sign off on a physical robot's behavior.
+
+## 3. Course discovery
+
+**Question:** “Where can I learn feedback control or sensor fusion, ideally at my college?”
+
+Allow discovery by subject, provider or institution/college, capability and target role. Distinguish a catalog course from a particular term section and distinguish a syllabus revision from both. Return course, prerequisites, delivery/access details when sourced, the current offering status if verified, and the specific module or assessment supporting a claimed capability. Mark the evidence as **mentioned, taught, or assessed**. Link relevant degree paths as preparation, not as hiring requirements. Course suggestions remain useful even when a current section can't be confirmed, provided the uncertainty is visible.
+
+**Worked example (fictional):** A catalog lists Feedback Control I. A dated syllabus for one section has a lab measuring overshoot and tuning a controller. That supports an assessed feedback-control learning lead for that section. It does not say every section teaches it the same way or that the user has mastered it.
+
+## 4. Gap analysis
+
+**Question:** “Given what I've actually done, which of these occupations and roles make sense to pursue, and what would I need to learn or show?”
+
+The user's AI compares their local résumé evidence with the public occupation/role capability context they selected. It records demonstrated evidence, claims needing review, and capabilities not documented. It can suggest coursework, practice or a portfolio artifact to close a gap. This exploratory role comparison doesn't tell someone they qualify or don't qualify for a specific ad. Once the AI Jobs skill fetches a real posting locally, compare the exact advertised requirements separately, preserving required/preferred and alternatives rather than treating a typical role skill as mandatory.
+
+The companion then uses the selected organization/board leads and chosen role/title filters to fetch fresh ads through allowed sources. Use the person's own Claude, Codex or other assistant, compute and credentials. Keep their résumé, targets, jobs and comparison in their workspace, with an optional private repository and user-configured Discord, Slack or email digest. Public search arguments are visible to the service while it answers; do not retain them as a profile. No private histories, posting lists or gap reports go to Jobs MCP.
+
+**Worked example (fictional):** A local résumé cites a Python sensor-data lab, but has no evidence for real-time C++ control. The AI suggests a course and a portfolio project, then watches the approved lab and company recruiting sources for Robotics Controls Engineer, Robotics Software Engineer and related titles. An ad asking for “degree or equivalent experience” is evaluated as alternatives, not as two mandatory requirements.
+
+---
 
 ## Project overview
 
@@ -23,23 +83,18 @@ _Generated from the individual files by `python3 docs/build_master.py`. Edit the
 
 **[Read the complete documentation](humanitarians-jobs-mcp.md)** for the architecture, datasets, diagrams, examples, and exact fields.
 
-A read-only data service for exploring tech and STEM careers through your own AI assistant. Start with “I want to be a software developer.” The Jobs MCP is designed to explain what that occupation involves, show the roles and titles you could pursue within it, and help you compare them before looking at individual openings. The assistant handles the conversation; the MCP serves source-linked data and does not call a model.
+Discover organizations that do work you're interested in, understand the occupations and roles behind that work, and find courses that teach the capabilities you want to build. The Jobs MCP serves vetted, dated context. It is not a live job board.
 
-**Status:** The posting-search pilot is not hosted. Career exploration is the product direction, not a live tool.
+**Status:** the organization-first pilot is proposed, not deployed. The existing SQLite schema is a local prototype, not a hosted endpoint.
 
-#### Explore education and career paths
+#### Four features, in order
 
-Start with your college, a degree, an occupation, or a title you saw in a job ad. Follow those links in either direction: **“What could I do with this degree?”** or **“What could I study at my college to get into this kind of work?”** The [career map design](career-exploration.md#explore-paths-in-both-directions) separates programs a college offers, pathways that can prepare you, and requirements an employer actually states.
+1. **Organization discovery:** find companies, labs, universities, nonprofits and other organizations. See what they do, what work or roles the evidence supports, their historical H‑1B records where reviewed, and where they list jobs.
+2. **Occupation and role discovery:** explore real career categories, specialties, title variants, and what people actually do. Use Shape of Work to explain the breakdown when scope and evidence permit.
+3. **Course discovery:** find learning options and see what they teach or assess, including courses at your institution where coverage exists.
+4. **Gap analysis:** your AI compares public role requirements with your local evidence, then uses selected roles and approved organization leads to find actual postings.
 
-#### Occupations, roles, and job postings
-
-| Level | Example | What the Jobs MCP should serve |
-| --- | --- | --- |
-| **Occupation** | Software Developers (2018 SOC `15-1252`) | The broad career area: typical duties and the [Lexicon's O*NET baseline](https://github.com/nikbearbrown/irreducibly-human-work-lexicon) for knowledge, skills, and abilities. Show occupational AI exposure with its source and date. |
-| **Role** | Backend Software Developer or Mobile App Developer | A specialty someone could pursue within that career. Show common titles, distinct duties, skills and requirements, and role-specific AI exposure where evidence supports it. |
-| **Job posting** | Senior Backend Engineer at a particular employer | A dated listing: employer, location, employment arrangement, stated requirements, and the source link and verification status. |
-
-One occupation can lead to many roles, and many postings can describe the same role. Job titles are the words employers use; they are clues to roles, not standardized identifiers. [See the career exploration data contract](career-exploration.md).
+See [product priorities and worked examples](product-priorities.md).
 
 - [Architecture and pilot acceptance checklist](architecture.md)
 - [Tool contracts and example exchange](tool-contracts.md)
@@ -49,13 +104,9 @@ One occupation can lead to many roles, and many postings can describe the same r
 
 #### Jobs MCP supplies context; AI Jobs runs your search
 
-**Jobs MCP** is the read-only data service for the AI Jobs Map. It returns a relevant slice of vetted, annotated records from multiple sources: occupations and their skills, roles and title aliases, companies, postings, historical filing evidence, and, as coverage grows, education and course pathways. Records should say where the information came from, when it was checked, and what was inferred or remains unknown.
+**Jobs MCP** supplies public discovery context. **[AI Jobs](https://github.com/nikbearbrown/ai-jobs)** uses your Claude, Codex or other setup and compute to collect fresh postings from the boards you choose, filter them, compare exact qualifications locally and optionally send a digest to Slack, Discord or email. Use AI Jobs with or without the MCP.
 
-**[AI Jobs](https://github.com/nikbearbrown/ai-jobs)** is the optional toolkit you run on your own machine with Codex, Claude Code, or Python. It uses that context to seed a job search, check employer boards, maintain your personal list of jobs, compare posting requirements with the evidence in your résumé JSON, and save a gap analysis you can act on. You can also start with your own leads and use the toolkit without the MCP.
-
-Your résumé JSON, personal job list, saved searches, and gap analysis stay in your local workspace by default. You can explicitly choose to back up your own records in a private repo or send a digest. Jobs MCP does not receive those files, read your private repo, run the gap analysis, or send alerts. Query it with relevant search criteria, such as a role, location, or college, rather than sending your personal dossier. A model client has its own data settings; this boundary describes what goes to **Jobs MCP**.
-
-See the [personal search guide](https://github.com/nikbearbrown/ai-jobs/blob/main/docs/personal-job-search.md) and the [résumé and gap workflow](https://github.com/nikbearbrown/ai-jobs/blob/main/docs/career-evidence.md). The first pilot covers posting search and lookup. Career and course exploration, employer discovery, requirements, and role-specific H-1B evidence are planned capabilities, not live tools.
+Your résumé, desired targets, watchlists, results and gap analysis stay in your workspace by default. You can choose a private repository or an alert destination. The MCP sees public lookup parameters only; it does not fetch jobs on demand or receive personal files.
 
 #### Data model prototype
 
@@ -65,7 +116,7 @@ See the [personal search guide](https://github.com/nikbearbrown/ai-jobs/blob/mai
 
 ![One archetypal job role can classify many individual ads.](../prototype/jobs-schema/01-jobs-and-postings.svg)
 
-[See all eight diagrams and their worked examples](../prototype/jobs-schema). The first three document the tested [SQLite schema](../prototype/jobs-schema/schema.sql); the rest show the planned education and course map, skills-gap analysis, private workflow, and end-to-end career discovery. This is not a live D1 deployment.
+[See all ten diagrams and their worked examples](../prototype/jobs-schema). Some diagrams document the tested [SQLite schema](../prototype/jobs-schema/schema.sql); the rest show the planned education and course map, skills-gap analysis, private workflow, and end-to-end career discovery. This is not a live D1 deployment.
 
 #### Field dictionary
 
@@ -78,7 +129,7 @@ See the [personal search guide](https://github.com/nikbearbrown/ai-jobs/blob/mai
 <!-- source: docs/data-analysis/README.md -->
 ### From HAI research data to the Jobs MCP
 
-**Decision, 2026-12-09:** Build a small, reviewed projection of occupation and role discovery, employer and board identity, observed posting facts, and evidence receipts. The Worker should query that projection. Do not put the research warehouse or personal searches in D1, and do not classify postings, scrape boards or calculate personal fit during a request. Add public education pathways and employer filing history only after their separate data and validation gates pass. Capability-first exposure can start as evidence paths, not as a numeric role score.
+**Current decision:** the first release is organization discovery and recruiting-route handoff, not a live posting service. Next comes occupation and role discovery, then course discovery; gap analysis and fresh posting collection run on the user's side. The source families below remain useful, but daily postings are local inputs or dated research context, not an initial MCP feed. See the [four features](product-priorities.md).
 
 **Status:** this is a source audit and build plan, not an ingest or deployment. A source can be accessible, joinable, and still not cleared to serve. In the tables below, *buildable* means we inspected enough to define a pilot; *review first* means the source or joins cannot yet support the advertised feature; *research only* means do not put those records in the service. See the [source register](data-analysis/source-register.md) for all catalog entries and the expanded Human Share manifest, [observed counts](data-analysis/audit-results.json), and the [SQL and target field dictionary](../prototype/jobs-schema/data-dictionary).
 
@@ -177,7 +228,7 @@ Keep personal data and personalized inference local. Public lookup parameters ar
 5. **Direct or reviewed indirect capability evidence and role weights**, especially knowledge and ambiguous generic activities. Pilot candidate paths before publishing role aggregates.
 6. **Visibility and holdout checks:** exact IDs/addresses, dataset release rights, honest coverage for sectors/geographies not on the boards, human adjudication samples, provider failures, privacy boundary, and measured serving cost. Existing tests do not prove any deployed endpoint.
 
-**First useful pilot:** one robotics/engineering slice plus a second different role family for comparison; occupation/role search, reviewed companies, and checked postings with source dates. Test ambiguous titles and partial boards before adding locations, certifications, wage context, courses or sponsorship connectors in stages. Keep the gap comparison local, and ship no role-level exposure score in V1.
+**First useful pilot:** one robotics/engineering topic and one different topic, with companies, labs and nonprofits, dated evidence of what they do, identity/affiliation checks, and verified careers/board leads or explicit uncertainty. Add occupation and role explanations, then course discovery. Keep gap analysis and collection of fresh postings local. No role-level exposure scores or live posting feed in the first release.
 
 
 #### Reproduce the count audit
@@ -508,6 +559,8 @@ Status is the manifest's own label (`have`, `partial`, `missing`, `needs_human`)
 
 #### The boundary
 
+[Organization discovery](product-priorities.md#1-organization-discovery) is the first pilot. Serve verified work and careers-board context, not a daily posting feed. Occupation/role context and course discovery come later; the companion performs gap analysis and live listing collection using the user's own tools and compute.
+
 ```
 Existing collectors and Jobs Map
    -> release approval + versioned, allowlisted public snapshot
@@ -525,7 +578,7 @@ Use a new Cloudflare Worker with the documented stateless MCP handler and Stream
 
 Inspect [AI Jobs](https://github.com/nikbearbrown/ai-jobs) and the [Jobs Map pipeline](https://github.com/nikbearbrown/ai-jobs-map) for candidate inputs; neither is blanket permission to redistribute everything upstream. Use synthetic records for development and start the live pilot with a small, separately approved tech/STEM slice. Review release rights by source and field; exclude scraped descriptions, personal contact information, restricted inputs, and unapproved snapshots by default. Do not write applicant data to the service. Nothing in this repo copies private correspondence or raw job data.
 
-A release manifest should record snapshot ID, generation timestamp, checksum, public source/field approvals, coverage and row counts. The release is the reproducible source of truth; D1 is a replaceable serving index. Load and validate the new snapshot out of band; only switch the active snapshot after verification and retain enough state for rollback. Cap batches within measured free quotas, including index writes. Dedupe using stable source/external IDs and explicit canonical mappings. Keep first seen, last observed, and last exact-source check separate. A general careers-page redirect isn't proof of an open role or a confirmed closing. Historical employer filings are neither current posting evidence nor proof about a target role's sponsorship. No sponsorship filter in the pilot.
+A release manifest should record snapshot ID, generation timestamp, checksum, public source/field approvals, coverage and row counts. The release is the reproducible source of truth; D1 is a replaceable serving index. Load and validate the new snapshot out of band; only switch the active snapshot after verification and retain enough state for rollback. Cap batches within measured free quotas, including index writes. Dedupe using stable source/external IDs and explicit canonical mappings. Keep recruiting route verification and evidence dates distinct from any local posting observation. Historical employer filings are neither current posting evidence nor proof of sponsorship for a target role. No sponsorship eligibility filter in the pilot.
 
 #### Budget and safeguards
 
@@ -541,7 +594,7 @@ At [Chethan Gowda's Splitwise reference revision](https://github.com/chethangowd
 
 #### First implementation milestone
 
-1. Implement the three contracts over a synthetic D1 fixture: one valid link-shaped fixture, a duplicate, a redirect to a generic board, and an unknown state. Verify pagination, stale/unknown semantics, zero vs unavailable, and redaction.
+1. Implement the three contracts over a synthetic D1 fixture: a company, an independently discoverable research lab, a nonprofit, a sourced supported board, a careers-only lead, and an ambiguous or unknown board match. Verify pagination, stale/unknown evidence, zero vs unavailable, the same URL on distinct organizations, and redaction. No fresh postings or capability scores in this pilot.
 2. Test local initialize, tools/list and tools/call with MCP Inspector; test the preview deployment through one client that actually supports custom connectors. Record actual client/version and don't claim institutional Claude support without a working test.
 3. Measure preview CPU and D1 reads/writes on a representative, permission-cleared slice before launch. Proposed targets: p95 CPU under 8 ms and indexed common searches under 100 rows scanned. Confirm search results and the health/error paths. Persist versioned benchmark output, including misses.
 4. After the connector works and the release is approved, update the Jobs site as the MCP product page: connect URL, copyable prompts, tested client paths, dataset freshness/coverage and interactive maps. Keep maps working independently. A small connection-free demo is useful to reviewers but cannot substitute for a working MCP test. Don't represent grants as approved or the server as live before it is verified.
@@ -551,39 +604,42 @@ References: [Cloudflare remote MCP](https://developers.cloudflare.com/agents/mod
 ---
 
 <!-- source: docs/tool-contracts.md -->
-### Pilot tool contracts
+### Organization discovery pilot: proposed tool contracts
 
-This pilot searches and retrieves individual **job postings**. See the [career exploration data contract](career-exploration.md) for the planned occupation and role data. The legacy `job_id` in this pilot means a posting ID, not a role or occupation ID.
+The pilot answers **“Who might do the work I care about, and where can I find their careers or job board?”** It does not publish a live inventory of postings. See the [four product features](product-priorities.md) and the [historical posting-search draft](historical/posting-search-pilot.md) for the earlier, superseded scope.
 
-All tools return structured objects and are declared read-only. Tools operate only on the published projection; they never browse a caller-supplied URL. Expose snapshot ID and timestamp so answers can be independently checked.
-
-| Tool | Input | Output |
+| Proposed read-only tool | Input | Output |
 | --- | --- | --- |
-| `list_facets` | None | Snapshot ID, bounded role-family/seniority/work-mode/location choices from the approved snapshot, not guessed by the model. |
-| `search_jobs` | Optional normalized role, location, seniority and work mode; page size 1–25 (default 10); optional cursor | Snapshot, compact results, next cursor if any. Default excludes confirmed closed and unverified postings; explicitly requested unverified rows must remain labeled. |
-| `get_job` | Stable job ID; optional snapshot ID from search | Structured record with canonical source URL, last observed, last verified (nullable), exact-posting status, and verification method. Distinguish missing job from expired snapshot. |
+| `list_organization_facets` | No personal inputs | Snapshot ID and bounded topics, organization types and geographies present in the approved snapshot, with coverage. |
+| `discover_organizations` | Optional public organization name, topic, organization type and location; page size 1–25 and snapshot-bound cursor | Compact organization IDs and names, type, matched topic and **why** it matched, evidence references and next cursor. Separate no matches from incomplete or missing coverage. |
+| `get_organization` | Stable `organization_id`; optional snapshot ID from discovery | Dated activities, affiliations and sites where verified, kinds of work or roles supported by evidence, historical H‑1B summary only where verified, and supported careers/board routes or manual leads. No posting feed. |
 
-Use stable ordering by last exact-source verification time and stable job ID. Bind the opaque, validated cursor to snapshot and normalized filter values; reject a mismatched cursor or an unavailable snapshot. Parameterize filters. Distinguish invalid input, missing record, unavailable/limit reached, and successful empty results.
+Use allowlisted fields, exact normalized filters and a deterministic tie-breaker. Bounded result counts apply to the detail sections as well as search pages. Keep an old snapshot readable during rollback and reject mismatched or expired cursors explicitly. Closed tool inputs, no raw arguments in logs, and no caller URL fetches. This is a proposed contract, not a deployed endpoint.
 
-Illustrative result only (not an actual listing):
-
+**Illustrative result (synthetic):**
 ```json
 {
   "snapshot_id": "synthetic-demo",
-  "job_id": "demo-219",
-  "title": "Data Engineer",
-  "employer": "Example Employer",
-  "location": "Boston, MA",
-  "source_url": "https://example.org/jobs/219",
-  "last_observed": "2026-12-06T16:00:00Z",
-  "last_verified": null,
-  "last_checked": "2026-12-08T16:00:00Z",
-  "posting_status": "unverified",
-  "verification_method": "exact_url_redirected_to_generic_board"
+  "organization_id": "demo-robotics-lab",
+  "name": "Harbor Robotics Lab",
+  "organization_type": "research_lab",
+  "match": {
+    "topic": "robotics perception",
+    "reason": "The lab publishes work on sensor fusion for mobile navigation.",
+    "evidence_url": "https://example.org/lab/navigation"
+  },
+  "hiring_route": {
+    "status": "official_careers_page",
+    "careers_url": "https://example.org/university/careers",
+    "board_status": "unverified"
+  },
+  "h1b_history": {
+    "status": "legal_employer_not_verified_for_lab"
+  }
 }
 ```
 
-An assistant can report “I couldn't verify that exact listing” and point to the source. It cannot call it open, closed, sponsored, or evidence of a hire. In acceptance tests, the default search must omit this row even if an older collection included it.
+Occupation/role and course tools are later layers. The gap analysis is a **local workflow**, not a server tool. The local AI Jobs skill follows an approved recruiting route to verify present-day openings.
 
 ---
 
@@ -615,6 +671,8 @@ The [Humanitarians AI grants list](https://github.com/nikbearbrown/hai-grants/bl
 
 <!-- source: docs/career-exploration.md -->
 ### Career exploration: from occupations to roles to openings
+
+This is the second product feature, followed by course discovery. See the [organization-first product order](product-priorities.md). The MCP supplies context; live fetching and personal comparison stay in the AI Jobs companion.
 
 The Jobs MCP serves data to the caller's AI assistant. The user should be able to start with a career direction such as “I want to be a software developer” without knowing what to search for on a job board. Their broad training may prepare them for several roles. The service should make those paths visible and help them see which skills carry across roles and which ones they would need to learn.
 
@@ -663,7 +721,7 @@ Keep an employer's historical occupation match, any stronger role match, and a c
 
 #### Implementation status
 
-This is a target data contract, not a list of live tools. The [pilot contract](tool-contracts.md) covers posting search and lookup. The [schema prototype](../prototype/jobs-schema) is a tested SQLite design; it is not wired to a hosted MCP endpoint.
+This is a target data contract, not a list of live tools. The [pilot contract](tool-contracts.md) covers organization discovery and recruiting-route lookup. The [schema prototype](../prototype/jobs-schema) is a tested SQLite design; it is not wired to a hosted MCP endpoint.
 
 See the [field dictionary](../prototype/jobs-schema/data-dictionary) for implemented fields, proposed locations and capability exposure, and the private companion data contract.
 
@@ -2651,6 +2709,8 @@ The historical result JSON uses the name `role_exposure` for 16,398 occupation �
 <!-- source: docs/review-findings.md -->
 ### Review findings and production gates
 
+The reviews evaluated the earlier posting-search design. Its deployment, privacy and source-integrity findings carry forward, but the [first pilot now centers on organization discovery](product-priorities.md). See the [archived posting-search contract](historical/posting-search-pilot.md) for the tool names the reviewers saw.
+
 Evidence sources: independent reviews of Jobs MCP `264dc99` and AI Jobs `584f2c8`/ `329fbcf`; see the reviewed repo files and exact test boundaries below. One attachment repeated the same full review and is not counted twice. Another review could read the public companion but not the private MCP repo: its access verdict is not an independent assessment of the MCP SQL. This records decisions and issues, not agreement to implement outside recommendations.
 
 | Priority | Confirmed issue or review finding | Decision and acceptance test |
@@ -2666,10 +2726,49 @@ Evidence sources: independent reviews of Jobs MCP `264dc99` and AI Jobs `584f2c8
 
 ---
 
+<!-- source: docs/historical/posting-search-pilot.md -->
+### Superseded pilot: posting search
+
+This pilot searches and retrieves individual **job postings**. See the [career exploration data contract](career-exploration.md) for the planned occupation and role data. The legacy `job_id` in this pilot means a posting ID, not a role or occupation ID.
+
+All tools return structured objects and are declared read-only. Tools operate only on the published projection; they never browse a caller-supplied URL. Expose snapshot ID and timestamp so answers can be independently checked.
+
+| Tool | Input | Output |
+| --- | --- | --- |
+| `list_facets` | None | Snapshot ID, bounded role-family/seniority/work-mode/location choices from the approved snapshot, not guessed by the model. |
+| `search_jobs` | Optional normalized role, location, seniority and work mode; page size 1–25 (default 10); optional cursor | Snapshot, compact results, next cursor if any. Default excludes confirmed closed and unverified postings; explicitly requested unverified rows must remain labeled. |
+| `get_job` | Stable job ID; optional snapshot ID from search | Structured record with canonical source URL, last observed, last verified (nullable), exact-posting status, and verification method. Distinguish missing job from expired snapshot. |
+
+Use stable ordering by last exact-source verification time and stable job ID. Bind the opaque, validated cursor to snapshot and normalized filter values; reject a mismatched cursor or an unavailable snapshot. Parameterize filters. Distinguish invalid input, missing record, unavailable/limit reached, and successful empty results.
+
+Illustrative result only (not an actual listing):
+
+```json
+{
+  "snapshot_id": "synthetic-demo",
+  "job_id": "demo-219",
+  "title": "Data Engineer",
+  "employer": "Example Employer",
+  "location": "Boston, MA",
+  "source_url": "https://example.org/jobs/219",
+  "last_observed": "2026-12-06T16:00:00Z",
+  "last_verified": null,
+  "last_checked": "2026-12-08T16:00:00Z",
+  "posting_status": "unverified",
+  "verification_method": "exact_url_redirected_to_generic_board"
+}
+```
+
+An assistant can report “I couldn't verify that exact listing” and point to the source. It cannot call it open, closed, sponsored, or evidence of a hire. In acceptance tests, the default search must omit this row even if an older collection included it.
+
+---
+
 ## Prompts for independent review
 
 <!-- source: docs/prompts/claude-code-jobs-data-research.md -->
-### Claude Code prompt: What should Humanitarians Jobs MCP return?
+### Historical research prompt: posting-search design
+
+This prompt records the earlier design. For current scope see [the four product features](product-priorities.md); fresh job listings are collected locally.
 
 Copy the prompt below into Claude Code from the root of the Humanitarians Jobs MCP repository.
 

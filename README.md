@@ -2,23 +2,18 @@
 
 **[Read the complete documentation](docs/humanitarians-jobs-mcp.md)** for the architecture, datasets, diagrams, examples, and exact fields.
 
-A read-only data service for exploring tech and STEM careers through your own AI assistant. Start with “I want to be a software developer.” The Jobs MCP is designed to explain what that occupation involves, show the roles and titles you could pursue within it, and help you compare them before looking at individual openings. The assistant handles the conversation; the MCP serves source-linked data and does not call a model.
+Discover organizations that do work you're interested in, understand the occupations and roles behind that work, and find courses that teach the capabilities you want to build. The Jobs MCP serves vetted, dated context. It is not a live job board.
 
-**Status:** The posting-search pilot is not hosted. Career exploration is the product direction, not a live tool.
+**Status:** the organization-first pilot is proposed, not deployed. The existing SQLite schema is a local prototype, not a hosted endpoint.
 
-## Explore education and career paths
+## Four features, in order
 
-Start with your college, a degree, an occupation, or a title you saw in a job ad. Follow those links in either direction: **“What could I do with this degree?”** or **“What could I study at my college to get into this kind of work?”** The [career map design](docs/career-exploration.md#explore-paths-in-both-directions) separates programs a college offers, pathways that can prepare you, and requirements an employer actually states.
+1. **Organization discovery:** find companies, labs, universities, nonprofits and other organizations. See what they do, what work or roles the evidence supports, their historical H‑1B records where reviewed, and where they list jobs.
+2. **Occupation and role discovery:** explore real career categories, specialties, title variants, and what people actually do. Use Shape of Work to explain the breakdown when scope and evidence permit.
+3. **Course discovery:** find learning options and see what they teach or assess, including courses at your institution where coverage exists.
+4. **Gap analysis:** your AI compares public role requirements with your local evidence, then uses selected roles and approved organization leads to find actual postings.
 
-## Occupations, roles, and job postings
-
-| Level | Example | What the Jobs MCP should serve |
-| --- | --- | --- |
-| **Occupation** | Software Developers (2018 SOC `15-1252`) | The broad career area: typical duties and the [Lexicon's O*NET baseline](https://github.com/nikbearbrown/irreducibly-human-work-lexicon) for knowledge, skills, and abilities. Show occupational AI exposure with its source and date. |
-| **Role** | Backend Software Developer or Mobile App Developer | A specialty someone could pursue within that career. Show common titles, distinct duties, skills and requirements, and role-specific AI exposure where evidence supports it. |
-| **Job posting** | Senior Backend Engineer at a particular employer | A dated listing: employer, location, employment arrangement, stated requirements, and the source link and verification status. |
-
-One occupation can lead to many roles, and many postings can describe the same role. Job titles are the words employers use; they are clues to roles, not standardized identifiers. [See the career exploration data contract](docs/career-exploration.md).
+See [product priorities and worked examples](docs/product-priorities.md).
 
 - [Architecture and pilot acceptance checklist](docs/architecture.md)
 - [Tool contracts and example exchange](docs/tool-contracts.md)
@@ -28,13 +23,9 @@ One occupation can lead to many roles, and many postings can describe the same r
 
 ## Jobs MCP supplies context; AI Jobs runs your search
 
-**Jobs MCP** is the read-only data service for the AI Jobs Map. It returns a relevant slice of vetted, annotated records from multiple sources: occupations and their skills, roles and title aliases, companies, postings, historical filing evidence, and, as coverage grows, education and course pathways. Records should say where the information came from, when it was checked, and what was inferred or remains unknown.
+**Jobs MCP** supplies public discovery context. **[AI Jobs](https://github.com/nikbearbrown/ai-jobs)** uses your Claude, Codex or other setup and compute to collect fresh postings from the boards you choose, filter them, compare exact qualifications locally and optionally send a digest to Slack, Discord or email. Use AI Jobs with or without the MCP.
 
-**[AI Jobs](https://github.com/nikbearbrown/ai-jobs)** is the optional toolkit you run on your own machine with Codex, Claude Code, or Python. It uses that context to seed a job search, check employer boards, maintain your personal list of jobs, compare posting requirements with the evidence in your résumé JSON, and save a gap analysis you can act on. You can also start with your own leads and use the toolkit without the MCP.
-
-Your résumé JSON, personal job list, saved searches, and gap analysis stay in your local workspace by default. You can explicitly choose to back up your own records in a private repo or send a digest. Jobs MCP does not receive those files, read your private repo, run the gap analysis, or send alerts. Query it with relevant search criteria, such as a role, location, or college, rather than sending your personal dossier. A model client has its own data settings; this boundary describes what goes to **Jobs MCP**.
-
-See the [personal search guide](https://github.com/nikbearbrown/ai-jobs/blob/main/docs/personal-job-search.md) and the [résumé and gap workflow](https://github.com/nikbearbrown/ai-jobs/blob/main/docs/career-evidence.md). The first pilot covers posting search and lookup. Career and course exploration, employer discovery, requirements, and role-specific H-1B evidence are planned capabilities, not live tools.
+Your résumé, desired targets, watchlists, results and gap analysis stay in your workspace by default. You can choose a private repository or an alert destination. The MCP sees public lookup parameters only; it does not fetch jobs on demand or receive personal files.
 
 ## Data model prototype
 
@@ -44,7 +35,7 @@ See the [personal search guide](https://github.com/nikbearbrown/ai-jobs/blob/mai
 
 ![One archetypal job role can classify many individual ads.](prototype/jobs-schema/01-jobs-and-postings.svg)
 
-[See all eight diagrams and their worked examples](prototype/jobs-schema/). The first three document the tested [SQLite schema](prototype/jobs-schema/schema.sql); the rest show the planned education and course map, skills-gap analysis, private workflow, and end-to-end career discovery. This is not a live D1 deployment.
+[See all ten diagrams and their worked examples](prototype/jobs-schema/). Some diagrams document the tested [SQLite schema](prototype/jobs-schema/schema.sql); the rest show the planned education and course map, skills-gap analysis, private workflow, and end-to-end career discovery. This is not a live D1 deployment.
 
 ## Field dictionary
 
