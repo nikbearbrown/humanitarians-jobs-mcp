@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 775" width="1200" height="775" role="img" aria-labelledby="title desc">
+<title id="title">Courses, sections, and syllabi</title><desc id="desc">01  CATALOG: Subject, Course 02  TERM AND INSTRUCTOR: Section, Syllabus revision 03  WHAT IT TEACHES: Capability link, Role knowledge or skill</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4 L0 8Z" fill="#40575A"/></marker></defs>
+<rect x="0" y="0" width="1200" height="775" rx="0" fill="#F7F8F3" stroke="none"/>
+<text x="32" y="36" font-family="Arial, sans-serif" font-size="15" fill="#136255" font-weight="700" text-anchor="start">HUMANITARIANS JOBS MCP  /  SCHEMA  /  05</text>
+<text x="32" y="82" font-family="Arial, sans-serif" font-size="39" fill="#182729" font-weight="700" text-anchor="start">Courses, sections, and syllabi</text>
+<text x="32" y="113" font-family="Arial, sans-serif" font-size="19" fill="#40575A" font-weight="400" text-anchor="start">A subject is broad. A course teaches a defined body of material. A syllabus describes one offering.</text>
+<path d="M32 131 H1168" stroke="#A4B4B1"/>
+<rect x="32" y="152" width="354" height="500" rx="10" fill="#E7F2EA" stroke="#A4B4B1"/>
+<text x="48" y="181" font-family="Arial, sans-serif" font-size="15" fill="#136255" font-weight="700" text-anchor="start">01  CATALOG</text>
+<rect x="48" y="201" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
+<text x="60" y="225" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">Subject</text>
+<text x="60" y="248" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">subject_id · topic</text>
+<text x="60" y="267" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">e.g. Quantum Mechanics</text>
+<text x="60" y="286" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">one subject → many courses</text>
+<rect x="48" y="342" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
+<text x="60" y="366" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">Course</text>
+<text x="60" y="389" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">institution · course code</text>
+<text x="60" y="408" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">title · description · prereqs</text>
+<text x="60" y="427" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">catalog revision + source</text>
+<path d="M209 310 L209 342" fill="none" stroke="#40575A" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="423" y="152" width="354" height="500" rx="10" fill="#FFF1E1" stroke="#A4B4B1"/>
+<text x="439" y="181" font-family="Arial, sans-serif" font-size="15" fill="#8A411E" font-weight="700" text-anchor="start">02  TERM AND INSTRUCTOR</text>
+<rect x="439" y="201" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
+<text x="451" y="225" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">Section</text>
+<text x="451" y="248" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">course_id · term · section_id</text>
+<text x="451" y="267" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">instructor as published</text>
+<text x="451" y="286" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">schedule · eligibility</text>
+<rect x="439" y="342" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
+<text x="451" y="366" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">Syllabus revision</text>
+<text x="451" y="389" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">section_id · source · date</text>
+<text x="451" y="408" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">outcomes · assignments</text>
+<text x="451" y="427" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">assessment evidence</text>
+<path d="M600 310 L600 342" fill="none" stroke="#40575A" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="814" y="152" width="354" height="500" rx="10" fill="#E9F1F9" stroke="#A4B4B1"/>
+<text x="830" y="181" font-family="Arial, sans-serif" font-size="15" fill="#2D557F" font-weight="700" text-anchor="start">03  WHAT IT TEACHES</text>
+<rect x="830" y="201" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
+<text x="842" y="225" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">Capability link</text>
+<text x="842" y="248" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">lexicon_id · source locator</text>
+<text x="842" y="267" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">mentioned / taught / assessed</text>
+<text x="842" y="286" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">reviewed / inferred / unknown</text>
+<rect x="830" y="342" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
+<text x="842" y="366" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">Role knowledge or skill</text>
+<text x="842" y="389" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">role_id · capability link</text>
+<text x="842" y="408" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">required / preferred / typical</text>
+<text x="842" y="427" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">distinct from a course claim</text>
+<path d="M991 310 L991 342" fill="none" stroke="#40575A" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M370 396 L439 396" fill="none" stroke="#40575A" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<path d="M761 396 L830 396" fill="none" stroke="#40575A" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<rect x="32" y="675" width="1136" height="68" rx="10" fill="#E7F2EA" stroke="none"/>
+<text x="48" y="702" font-family="Arial, sans-serif" font-size="18" fill="#136255" font-weight="700" text-anchor="start">A syllabus can show where a skill is practiced or assessed.</text>
+<text x="48" y="726" font-family="Arial, sans-serif" font-size="16" fill="#40575A" font-weight="400" text-anchor="start">A title or syllabus alone does not show that a particular student mastered the skill.</text>
+<text x="32" y="762" font-family="Arial, sans-serif" font-size="13" fill="#40575A" font-weight="400" text-anchor="start">PLANNED COURSE MAP  •  Logical fields, not implemented SQL.</text>
+</svg>

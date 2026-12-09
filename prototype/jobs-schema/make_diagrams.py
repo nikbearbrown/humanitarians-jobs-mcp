@@ -42,19 +42,21 @@ class Plate:
         (OUT/filename).write_text("\n".join(self.parts+['</svg>'])+"\n",encoding="utf-8")
 
 def first():
-    p=Plate("01","One job type, many ads",
-      "Software Developer is a role in the catalog. Each employer ad is a separate record.",
+    p=Plate("01","Occupations, roles, and postings",
+      "Software Developers is an occupation. Backend Software Developer is a role. An ad is a posting.",
       "Role and ad revisions meet in posting_job_matches. Typical role skills do not become posting requirements.")
-    for x,l,c in [(32,"01  ROLE CATALOG","teal"),(423,"02  POSTING-TO-ROLE MATCH","rust"),(814,"03  INDIVIDUAL ADS","blue")]:p.column(x,l,c)
+    for x,l,c in [(32,"01  ROLE CATALOG","teal"),(423,"02  OCCUPATION AND MATCH","rust"),(814,"03  INDIVIDUAL ADS","blue")]:p.column(x,l,c)
     p.card(48,201,"jobs",["PK job_id", "FK family_id", "slug (unique)"])
     p.card(48,342,"job_revisions",["PK/FK job_id + PK revision","canonical_title","typical_responsibilities"])
     p.card(48,483,"job_skills / job_title_aliases",["FK job_id + revision","FK skill_id / alias_key","importance / alias_kind"])
+    p.card(439,201,"occupation_codes",["PK taxonomy + version + code","occupation title","role link: job_occupations"])
     p.card(439,342,"posting_job_matches",["FK posting_id + posting_revision","FK job_id + job_revision","match_method · review_status"])
     p.card(830,201,"job_postings",["PK posting_id · FK board_id","external_posting_id","canonical_url"])
     p.card(830,342,"job_posting_revisions",["PK/FK posting_id + PK revision","advertised_title","FK company_id · FK employer_id"])
     p.card(830,483,"posting_requirement_groups",["FK posting_id + revision","PK group_no","priority · logic"])
     for x in [209,991]:
         p.arrow(x,310,x,342);p.arrow(x,451,x,483)
+    p.arrow(439,255,370,255,True)
     p.arrow(370,395,439,395);p.arrow(830,395,761,395)
     p.foot("The match joins exact revisions, not free-text titles.","Many ads can point to one role. Each ad revision can have candidates but at most one confirmed role.")
     p.save("01-jobs-and-postings.svg")
@@ -99,5 +101,112 @@ def third():
     p.foot("Exposure is not adoption. Unknown is not zero.","Keep Anthropic, Microsoft, occupational weights, and firm estimates as distinct source-backed measures.")
     p.save("03-ai-exposure.svg")
 
+
+def pathway(number, filename, title, subtitle, columns, edges, takeaway, detail, mode):
+    description = " ".join(label + ": " + ", ".join(name for name, _ in cards)
+                           for label, cards in columns)
+    p=Plate(number,title,subtitle,description)
+    # Keep the palette and card grid from the tested schema plates.
+    for i,(label,cards) in enumerate(columns):
+        x=32+i*391
+        p.column(x,label,("teal","rust","blue")[i])
+        for j,(name,fields) in enumerate(cards):
+            p.card(x+16,201+j*141,name,fields)
+            if j and i in edges.get("vertical", ()):
+                p.arrow(x+177,310+(j-1)*141,x+177,342+(j-1)*141)
+    for i,j,row in edges.get("horizontal", ()):
+        left=48+i*391
+        right=48+j*391
+        y=255+row*141
+        if i < j:
+            p.arrow(left+322,y,right,y,True)
+        else:
+            p.arrow(left,y,right+322,y,True)
+    p.box(32,675,1136,68,"teal_bg",None)
+    p.text(48,702,takeaway,18,"teal",True)
+    p.text(48,726,detail,16)
+    p.text(32,762,mode,13)
+    p.save(filename)
+
+def pathways():
+    pathway("04","04-degrees-and-careers.svg","Degrees and career pathways",
+        "Start at a college, degree program, occupation, or role. Follow evidence-backed links in either direction.",
+        [("01  COLLEGE AND PROGRAM",[
+            ("Institution and college",["institution_id · college_id","catalog_url · observed_on","offering status"]),
+            ("Degree program",["program_id · award level","field of study · CIP version","program catalog evidence"]),
+            ("Concentration",["concentration_id · program_id","title · source locator","optional specialization"])]),
+         ("02  PATHWAY EVIDENCE",[
+            ("Typical entry education",["occupation_id · award level","source release · evidence","typical, not mandatory"]),
+            ("Program ↔ occupation",["CIP + version ↔ SOC + version","many-to-many · source","preparation, not an outcome"]),
+            ("Concentration ↔ role",["concentration_id ↔ role_id","many-to-many · evidence","show uncertainty"])]),
+         ("03  CAREER OPTIONS",[
+            ("Occupation",["SOC code + classification release","typical duties · capabilities","multiple career pathways"]),
+            ("Role",["role_id · duties · aliases","candidate occupation mappings","distinctive capabilities"]),
+            ("Verified postings",["employer · title · checked date","employer-stated requirements","evidence for a specific ad"])])],
+        {"vertical": (0,2), "horizontal": ((0,1,1),(1,2,1),(0,1,2))},
+        "A degree opens several paths; a role can be reached through several degrees.",
+        "Catalog offers, typical education, and employer requirements answer different questions.",
+        "PLANNED EDUCATION MAP  •  Logical fields, not implemented SQL."),
+    pathway("05","05-courses-and-syllabi.svg","Courses, sections, and syllabi",
+        "A subject is broad. A course teaches a defined body of material. A syllabus describes one offering.",
+        [("01  CATALOG",[
+            ("Subject",["subject_id · topic","e.g. Quantum Mechanics","one subject → many courses"]),
+            ("Course",["institution · course code","title · description · prereqs","catalog revision + source"])]),
+         ("02  TERM AND INSTRUCTOR",[
+            ("Section",["course_id · term · section_id","instructor as published","schedule · eligibility"]),
+            ("Syllabus revision",["section_id · source · date","outcomes · assignments","assessment evidence"])]),
+         ("03  WHAT IT TEACHES",[
+            ("Capability link",["lexicon_id · source locator","mentioned / taught / assessed","reviewed / inferred / unknown"]),
+            ("Role knowledge or skill",["role_id · capability link","required / preferred / typical","distinct from a course claim"])])],
+        {"vertical": (0,1,2), "horizontal": ((0,1,1),(1,2,1))},
+        "A syllabus can show where a skill is practiced or assessed.",
+        "A title or syllabus alone does not show that a particular student mastered the skill.",
+        "PLANNED COURSE MAP  •  Logical fields, not implemented SQL."),
+    pathway("06","06-capabilities-and-gaps.svg","Capabilities and the private gap analysis",
+        "Use a shared vocabulary, but keep occupational baselines, role evidence, and posting requirements distinct.",
+        [("01  SHARED VOCABULARY",[
+            ("Lexicon concept",["concept_id · preferred label","knowledge / skill / ability","aliases · evidence"]),
+            ("Occupation baseline",["occupation_id · concept_id","O*NET scale · value · version","not a posting requirement"])]),
+         ("02  DISTINCT REQUIREMENTS",[
+            ("Role capability",["role_id · concept_id","role-specific source evidence","inherited baseline is labeled"]),
+            ("Posting requirement",["posting_id · source excerpt","required / preferred / unstated","degree or experience alternatives"])]),
+         ("03  USER-SIDE ONLY",[
+            ("Résumé evidence",["local experience ID · concept","project · outcome · proof","never sent to Jobs MCP"]),
+            ("Gap analysis",["evidenced / not yet evidenced","compare exact role or posting","optional course evidence"])])],
+        {"vertical": (2,), "horizontal": ((0,1,0),(1,2,1))},
+        "Missing résumé evidence is not evidence that the person lacks the skill.",
+        "The MCP serves requirements; AI Jobs compares and saves results in the user’s workspace.",
+        "SERVICE AND COMPANION DESIGN  •  Some hosted requirements are planned."),
+    pathway("07","07-service-and-private-workspace.svg","Vetted context, private workflow",
+        "AI Jobs Map connects the sources. Jobs MCP serves a relevant slice. AI Jobs uses it for the search.",
+        [("01  AI JOBS MAP",[
+            ("Source records",["catalogs · Lexicon · research","employer boards · filings","native identifiers · dates"]),
+            ("Reviewed projection",["source links · coverage","verification / inference status","release and reuse checks"])]),
+         ("02  READ-ONLY JOBS MCP",[
+            ("Context query",["role · location · college","no résumé or saved job list","bounded filters"]),
+            ("Relevant slice",["occupations · roles · employers","posting, course, filing evidence","source dates · unknowns"])]),
+         ("03  AI JOBS ON YOUR SIDE",[
+            ("Personal workspace",["résumé JSON · saved jobs","personal search history","local by default"]),
+            ("Search and next steps",["check listings · compare skills","save private gap analysis","optional private sync"])])],
+        {"vertical": (0,1,2), "horizontal": ((0,1,1),(1,2,1))},
+        "The MCP gets search criteria, not personal files.",
+        "The toolkit can use vetted context or the user’s own leads. The assistant has separate data settings.",
+        "SERVICE BOUNDARY  •  Architecture and user workflow, not a deployment."),
+    pathway("08","08-end-to-end-discovery.svg","Follow a path from study to work",
+        "Start at a degree, college, or desired title and use the map to discover credible next steps.",
+        [("01  START WHERE YOU ARE",[
+            ("Current student",["College of Engineering","degree or concentration","training and course options"]),
+            ("Graduate or job seeker",["degree · target roles","relevant prior experience","openings first by default"])]),
+         ("02  EXPLORE OPTIONS",[
+            ("Occupations → roles",["career area → specialties","different skills and AI exposure","find titles worth searching"]),
+            ("Compare skills privately",["occupation baseline vs. role","résumé evidence stays local","check where courses assess it"])]),
+         ("03  CHECK OPPORTUNITIES",[
+            ("Companies → postings",["search by role and employer","verify exact ad on its board","read stated requirements"]),
+            ("H-1B evidence",["legal employer + occupation","review role match separately","current ad language is separate"])])],
+        {"vertical": (1,2), "horizontal": ((0,1,0),(1,2,0))},
+        "The result is a set of paths to compare, not an automatic career decision.",
+        "Show the next action and the source for every link. A past filing does not promise sponsorship.",
+        "WORKED USER JOURNEY  •  Planned end-to-end exploration."),
+
 if __name__=="__main__":
-    first();second();third()
+    first();second();third();pathways()

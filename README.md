@@ -42,4 +42,4 @@ See the [personal search guide](https://github.com/nikbearbrown/ai-jobs/blob/mai
 
 ![One archetypal job role can classify many individual ads.](prototype/jobs-schema/01-jobs-and-postings.svg)
 
-[See all three schema diagrams](prototype/jobs-schema/), including [companies and hiring evidence](prototype/jobs-schema/02-companies-and-hiring.svg) and [AI exposure](prototype/jobs-schema/03-ai-exposure.svg). [Read the SQL](prototype/jobs-schema/schema.sql). This is a tested SQLite design, not a live D1 deployment.
+[See all eight diagrams and their worked examples](prototype/jobs-schema/). The first three document the tested [SQLite schema](prototype/jobs-schema/schema.sql); the rest show the planned education and course map, skills-gap analysis, private workflow, and end-to-end career discovery. This is not a live D1 deployment.

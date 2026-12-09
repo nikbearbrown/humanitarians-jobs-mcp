@@ -4,17 +4,57 @@ This archetype-first schema is a tested SQLite design. The [earlier source trial
 
 **Terminology:** This prototype uses `jobs` and `job_occupations` for role archetypes and their occupation links. In user-facing documentation, these are **roles**, such as Backend Software Developer. A **job posting** is a specific employer's ad. The [career exploration data contract](../../docs/career-exploration.md) describes what the service should return. This terminology note does not rename SQL tables.
 
-## 01 · Jobs and postings
+The examples below use one fictional robotics career search. They illustrate what the records mean; no employer, course section, sponsorship statement, or exposure score in the examples is asserted as real. Plates 04–08 show the planned education map and workflow, not deployed schema tables.
 
-![One archetypal job has versioned titles, aliases and typical skills. A separate match table links posting revisions to job revisions.](01-jobs-and-postings.svg)
+## 01 · Occupations, roles, and postings
 
-## 02 · Companies, legal employers and hiring
+![Versioned occupation codes, reusable roles, and individual postings.](01-jobs-and-postings.svg)
 
-![Organization profiles and financials are separate from legal entities, historical filings, and current ads.](02-companies-and-hiring.svg)
+**Worked example.** A posting titled “Robotics Software Engineer II” is matched to the role *Robotics Software Developer* based on its duties. The role maps to the 2018 SOC occupation *Software Developers* (15-1252). Several employers can advertise versions of that role. “ROS 2 required” belongs to this ad only unless other evidence supports a role-level association.
+
+## 02 · Companies, legal employers, and hiring
+
+![Organization profiles, legal entities, historical filings, and current postings.](02-companies-and-hiring.svg)
+
+**Worked example.** In the fictional data, Harbor Robotics advertises the role under its brand; Harbor Robotics Labs LLC is the legal employer. A past H-1B labor filing under that legal entity and SOC 15-1252 supports occupation-level history. If the old title was only “Software Engineer,” the robotics role is unverified. If today's ad says nothing about sponsorship, current sponsorship is unknown.
 
 ## 03 · AI exposure
 
-![AI data retains source release and measure. Task and occupation estimates, firm estimates, actual company observations, and specific posting signals are separate.](03-ai-exposure.svg)
+![Task and occupation estimates, firm estimates, actual company observations, and posting signals.](03-ai-exposure.svg)
+
+**Worked example.** A study rates exposure for a software testing task and reports a broader estimate for Software Developers. The map can show the occupational estimate alongside Robotics Software Developer as inherited context. A robotics job ad mentioning AI-assisted test tooling is posting evidence, not a measured exposure score or proof of employer-wide adoption.
+
+## 04 · Degrees and career pathways
+
+![College and degree records linked to occupations and roles through sourced pathways.](04-degrees-and-careers.svg)
+
+**Worked example.** A fictional College of Engineering offers a B.S. in Mechanical Engineering with a Robotics concentration. A student can explore mechanical engineering and related roles such as Robotics Mechanical Design Engineer. Searching backward from that role can reveal electrical or computer engineering alternatives. The college catalog confirms what is offered; the pathway says what can prepare someone; only the ad tells us what an employer asks for.
+
+## 05 · Courses, sections, and syllabi
+
+![Subject, catalog course, term section, syllabus, and assessment evidence.](05-courses-and-syllabi.svg)
+
+**Worked example.** Search the subject *Control Systems* and find *Feedback Control I*. A fictional fall section's syllabus includes a motor-speed lab where students tune a controller and explain overshoot. Another section lists feedback control but supplies no assessment evidence. Both can be relevant; only the first syllabus shows how that skill is assessed.
+
+## 06 · Capabilities and the private gap analysis
+
+![Shared capability vocabulary and separate occupational, role, posting, and résumé evidence.](06-capabilities-and-gaps.svg)
+
+**Worked example.** The student's local résumé JSON links a capstone to Python and sensor integration. A target role calls for feedback control; the résumé has no evidence of it yet. AI Jobs can surface the motor-speed lab from the course data as a chance to practice and demonstrate it. The MCP never gets the résumé or the gap report.
+
+## 07 · What the MCP serves and what stays private
+
+![Vetted source data passes through the read-only MCP into the local AI Jobs workflow.](07-service-and-private-workspace.svg)
+
+**Worked example.** AI Jobs sends “robotics, Boston, College of Engineering” as search criteria. The MCP returns a relevant subset with role sources, dated employer-board observations, and course evidence where available. The user's assistant checks fresh leads, saves the personal job list, and compares the results with local résumé evidence. Those personal records stay on the user's side.
+
+## 08 · End-to-end: follow the map
+
+![Current students and graduates explore occupation, role, skills, employers and sponsorship evidence.](08-end-to-end-discovery.svg)
+
+**Worked example.** “I'm interested in robotics. What should I take, and where could I work?” The map starts from Mechanical Engineering, shows both design and software roles, and points to *Feedback Control I* for the skill gap. On the job side it finds Harbor Robotics' example ad and shows its historical legal-employer filing separately from the ad's unknown sponsorship status. A graduate can start at the same role and go straight to openings without the course detour.
+
+## Sources and measurement scope
 
 | Source | Native grain and destination |
 | --- | --- |
