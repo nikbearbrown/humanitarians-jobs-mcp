@@ -15,7 +15,7 @@ Pinned sources: [HAI Research dataset catalog](https://github.com/nikbearbrown/h
 | Humanitarians AI employer-board snapshots | Buildable public posting facts and dated board receipts; pinned Dec 9 receipt read. |
 | Employer filings and organization evidence | Registry/company enrichment and scoped historical filing evidence after identity and coverage checks. |
 | Seven-facet mapping and fixed study snapshots | Research-grade derived labels; hold pending adjudication. |
-| Northeastern SEIS syllabus corpus | Only approved catalog/section links and reviewed capability claims; no PDF, private path or student work. |
+| Northeastern SEIS/MGEN syllabus corpus ([Newton term indexes](#northeastern-seismgen-syllabus-portal)) | Only approved catalog/section links and reviewed capability claims; no PDF, private path or student work. |
 | Irreducibly Human Work Lexicon and Skills Lexicon | Vocabulary concept IDs and versioned edges; independently review labels and reuse. |
 
 ## AI-Attributed Layoffs
@@ -154,3 +154,15 @@ Status is the manifest's own label (`have`, `partial`, `missing`, `needs_human`)
 | `title_to_occupation_maps` | partial | Versioned candidate mapping. Check scope, ambiguity and usage rights before promoting. |
 | `isco08_onet_crosswalk_kaggle` | partial | Versioned candidate mapping. Check scope, ambiguity and usage rights before promoting. |
 | `yale_documented_crosswalks` | missing | Versioned candidate mapping. Check scope, ambiguity and usage rights before promoting. |
+
+## Northeastern SEIS/MGEN syllabus portal
+
+Use Newton as a term-specific syllabus source. The reported URL pattern is `http://newton.neu.edu/<term><year>/`, with a lowercase term and four-digit year (for example, `fall2026`).
+
+| Term | Source URL | Coverage note |
+| --- | --- | --- |
+| Fall 2026 | [Fall 2026 syllabus index](http://newton.neu.edu/fall2026/) | Recorded source pointer; current contents not independently verified. |
+| Spring 2027 | [Spring 2027 syllabus index](http://newton.neu.edu/spring2027/) | Reported unpopulated on November 21, 2026. Current population is unverified. |
+| Spring 2024 | [Spring 2024 syllabus index](http://newton.neu.edu/spring2024) | Historical reference; current accessibility unverified. |
+
+A term URL is a lead, not proof that the index is populated or that a course is offered. Before using a syllabus as evidence, record the access date and verify the term, course, section, and syllabus version. Serve only approved links and reviewed capability claims; do not redistribute syllabus files.
