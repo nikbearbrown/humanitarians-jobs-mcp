@@ -1,66 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 775" width="1200" height="775" role="img" aria-labelledby="title desc">
-<title id="title">Occupations, roles, and postings</title><desc id="desc">Role and ad revisions meet in posting_job_matches. Typical role skills do not become posting requirements.</desc>
+<title id="title">Occupation → role → job posting</title><desc id="desc">01  OCCUPATION: occupation_codes, Example 02  ROLE: jobs / job_revisions, Examples 03  JOB POSTING: job_postings / revisions, Examples</desc>
 <defs><marker id="arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4 L0 8Z" fill="#40575A"/></marker></defs>
 <rect x="0" y="0" width="1200" height="775" rx="0" fill="#F7F8F3" stroke="none"/>
 <text x="32" y="36" font-family="Arial, sans-serif" font-size="15" fill="#136255" font-weight="700" text-anchor="start">HUMANITARIANS JOBS MCP  /  SCHEMA  /  01</text>
-<text x="32" y="82" font-family="Arial, sans-serif" font-size="39" fill="#182729" font-weight="700" text-anchor="start">Occupations, roles, and postings</text>
-<text x="32" y="113" font-family="Arial, sans-serif" font-size="19" fill="#40575A" font-weight="400" text-anchor="start">Software Developers is an occupation. Backend Software Developer is a role. An ad is a posting.</text>
+<text x="32" y="82" font-family="Arial, sans-serif" font-size="39" fill="#182729" font-weight="700" text-anchor="start">Occupation → role → job posting</text>
+<text x="32" y="113" font-family="Arial, sans-serif" font-size="19" fill="#40575A" font-weight="400" text-anchor="start">An occupation is a broad career. A role is a specialty. A posting is one employer’s ad.</text>
 <path d="M32 131 H1168" stroke="#A4B4B1"/>
 <rect x="32" y="152" width="354" height="500" rx="10" fill="#E7F2EA" stroke="#A4B4B1"/>
-<text x="48" y="181" font-family="Arial, sans-serif" font-size="15" fill="#136255" font-weight="700" text-anchor="start">01  ROLE CATALOG</text>
-<rect x="423" y="152" width="354" height="500" rx="10" fill="#FFF1E1" stroke="#A4B4B1"/>
-<text x="439" y="181" font-family="Arial, sans-serif" font-size="15" fill="#8A411E" font-weight="700" text-anchor="start">02  OCCUPATION AND MATCH</text>
-<rect x="814" y="152" width="354" height="500" rx="10" fill="#E9F1F9" stroke="#A4B4B1"/>
-<text x="830" y="181" font-family="Arial, sans-serif" font-size="15" fill="#2D557F" font-weight="700" text-anchor="start">03  INDIVIDUAL ADS</text>
+<text x="48" y="181" font-family="Arial, sans-serif" font-size="15" fill="#136255" font-weight="700" text-anchor="start">01  OCCUPATION</text>
 <rect x="48" y="201" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
-<text x="60" y="225" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">jobs</text>
-<text x="60" y="248" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">PK job_id</text>
-<text x="60" y="267" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">FK family_id</text>
-<text x="60" y="286" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">slug (unique)</text>
+<text x="60" y="225" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">occupation_codes</text>
+<text x="60" y="248" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">taxonomy + version + code</text>
+<text x="60" y="267" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">occupation title</text>
+<text x="60" y="286" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">evidence_id</text>
 <rect x="48" y="342" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
-<text x="60" y="366" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">job_revisions</text>
-<text x="60" y="389" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">PK/FK job_id + PK revision</text>
-<text x="60" y="408" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">canonical_title</text>
-<text x="60" y="427" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">typical_responsibilities</text>
-<rect x="48" y="483" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
-<text x="60" y="507" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">job_skills / job_title_aliases</text>
-<text x="60" y="530" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">FK job_id + revision</text>
-<text x="60" y="549" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">FK skill_id / alias_key</text>
-<text x="60" y="568" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">importance / alias_kind</text>
+<text x="60" y="366" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">Example</text>
+<text x="60" y="389" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">Software Developers</text>
+<text x="60" y="408" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">2018 SOC 15-1252</text>
+<text x="60" y="427" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">one broad occupation</text>
+<rect x="423" y="152" width="354" height="500" rx="10" fill="#FFF1E1" stroke="#A4B4B1"/>
+<text x="439" y="181" font-family="Arial, sans-serif" font-size="15" fill="#8A411E" font-weight="700" text-anchor="start">02  ROLE</text>
 <rect x="439" y="201" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
-<text x="451" y="225" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">occupation_codes</text>
-<text x="451" y="248" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">PK taxonomy + version + code</text>
-<text x="451" y="267" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">occupation title</text>
-<text x="451" y="286" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">role link: job_occupations</text>
+<text x="451" y="225" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">jobs / job_revisions</text>
+<text x="451" y="248" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">job_id + revision</text>
+<text x="451" y="267" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">canonical_title · duties</text>
+<text x="451" y="286" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">aliases · capability links</text>
 <rect x="439" y="342" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
-<text x="451" y="366" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">posting_job_matches</text>
-<text x="451" y="389" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">FK posting_id + posting_revision</text>
-<text x="451" y="408" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">FK job_id + job_revision</text>
-<text x="451" y="427" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">match_method · review_status</text>
+<text x="451" y="366" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">Examples</text>
+<text x="451" y="389" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">Backend Software Developer</text>
+<text x="451" y="408" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">Mobile Software Developer</text>
+<text x="451" y="427" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">both in Software Developers</text>
+<rect x="814" y="152" width="354" height="500" rx="10" fill="#E9F1F9" stroke="#A4B4B1"/>
+<text x="830" y="181" font-family="Arial, sans-serif" font-size="15" fill="#2D557F" font-weight="700" text-anchor="start">03  JOB POSTING</text>
 <rect x="830" y="201" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
-<text x="842" y="225" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">job_postings</text>
-<text x="842" y="248" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">PK posting_id · FK board_id</text>
-<text x="842" y="267" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">external_posting_id</text>
-<text x="842" y="286" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">canonical_url</text>
+<text x="842" y="225" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">job_postings / revisions</text>
+<text x="842" y="248" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">posting_id + revision</text>
+<text x="842" y="267" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">advertised title · employer</text>
+<text x="842" y="286" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">exact requirements · URL</text>
 <rect x="830" y="342" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
-<text x="842" y="366" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">job_posting_revisions</text>
-<text x="842" y="389" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">PK/FK posting_id + PK revision</text>
-<text x="842" y="408" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">advertised_title</text>
-<text x="842" y="427" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">FK company_id · FK employer_id</text>
-<rect x="830" y="483" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
-<text x="842" y="507" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">posting_requirement_groups</text>
-<text x="842" y="530" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">FK posting_id + revision</text>
-<text x="842" y="549" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">PK group_no</text>
-<text x="842" y="568" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">priority · logic</text>
-<path d="M209 310 L209 342" fill="none" stroke="#40575A" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M209 451 L209 483" fill="none" stroke="#40575A" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M991 310 L991 342" fill="none" stroke="#40575A" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M991 451 L991 483" fill="none" stroke="#40575A" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M439 255 L370 255" fill="none" stroke="#40575A" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
-<path d="M370 395 L439 395" fill="none" stroke="#40575A" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M830 395 L761 395" fill="none" stroke="#40575A" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="842" y="366" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">Examples</text>
+<text x="842" y="389" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">Harbor: Backend Developer II</text>
+<text x="842" y="408" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">Beacon: API Developer</text>
+<text x="842" y="427" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">two ads for the backend role</text>
+<path d="M370 255 L439 255" fill="none" stroke="#40575A" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<path d="M761 255 L830 255" fill="none" stroke="#40575A" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<path d="M370 396 L439 396" fill="none" stroke="#40575A" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<path d="M761 396 L830 396" fill="none" stroke="#40575A" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
 <rect x="32" y="675" width="1136" height="68" rx="10" fill="#E7F2EA" stroke="none"/>
-<text x="48" y="702" font-family="Arial, sans-serif" font-size="18" fill="#136255" font-weight="700" text-anchor="start">The match joins exact revisions, not free-text titles.</text>
-<text x="48" y="726" font-family="Arial, sans-serif" font-size="16" fill="#40575A" font-weight="400" text-anchor="start">Many ads can point to one role. Each ad revision can have candidates but at most one confirmed role.</text>
-<text x="32" y="762" font-family="Arial, sans-serif" font-size="13" fill="#40575A" font-weight="400" text-anchor="start">PK = primary key   •   FK = foreign key   •   Selected columns shown; see schema.sql for all fields.</text>
+<text x="48" y="702" font-family="Arial, sans-serif" font-size="18" fill="#136255" font-weight="700" text-anchor="start">Occupation → many roles → many individual ads.</text>
+<text x="48" y="726" font-family="Arial, sans-serif" font-size="16" fill="#40575A" font-weight="400" text-anchor="start">Links: job_occupations and posting_job_matches. Candidate mappings preserve ambiguity.</text>
+<text x="32" y="762" font-family="Arial, sans-serif" font-size="13" fill="#40575A" font-weight="400" text-anchor="start">SQL PROTOTYPE  •  “jobs” stores roles, not ads. One confirmed role per posting revision.</text>
 </svg>

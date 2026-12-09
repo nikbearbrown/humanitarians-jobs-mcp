@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 775" width="1200" height="775" role="img" aria-labelledby="title desc">
+<title id="title">One organization, many locations</title><desc id="desc">01  ORGANIZATION: Company, Legal employer 02  SITES AND ADDRESSES: Organization location, Address observation 03  DISTINCT GEOGRAPHIES: Posting location, Filing worksite</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4 L0 8Z" fill="#40575A"/></marker></defs>
+<rect x="0" y="0" width="1200" height="775" rx="0" fill="#F7F8F3" stroke="none"/>
+<text x="32" y="36" font-family="Arial, sans-serif" font-size="15" fill="#136255" font-weight="700" text-anchor="start">HUMANITARIANS JOBS MCP  /  SCHEMA  /  09</text>
+<text x="32" y="82" font-family="Arial, sans-serif" font-size="39" fill="#182729" font-weight="700" text-anchor="start">One organization, many locations</text>
+<text x="32" y="113" font-family="Arial, sans-serif" font-size="19" fill="#40575A" font-weight="400" text-anchor="start">A company, the legal employer, its physical sites, and the ad’s hiring geography can differ.</text>
+<path d="M32 131 H1168" stroke="#A4B4B1"/>
+<rect x="32" y="152" width="354" height="500" rx="10" fill="#E7F2EA" stroke="#A4B4B1"/>
+<text x="48" y="181" font-family="Arial, sans-serif" font-size="15" fill="#136255" font-weight="700" text-anchor="start">01  ORGANIZATION</text>
+<rect x="48" y="201" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
+<text x="60" y="225" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">Company</text>
+<text x="60" y="248" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">company_id · name</text>
+<text x="60" y="267" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">website · industry</text>
+<text x="60" y="286" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">no street address on company</text>
+<rect x="48" y="342" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
+<text x="60" y="366" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">Legal employer</text>
+<text x="60" y="389" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">employer_id · legal name</text>
+<text x="60" y="408" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">entity identifiers · evidence</text>
+<text x="60" y="427" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">may operate more than one site</text>
+<rect x="423" y="152" width="354" height="500" rx="10" fill="#FFF1E1" stroke="#A4B4B1"/>
+<text x="439" y="181" font-family="Arial, sans-serif" font-size="15" fill="#8A411E" font-weight="700" text-anchor="start">02  SITES AND ADDRESSES</text>
+<rect x="439" y="201" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
+<text x="451" y="225" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">Organization location</text>
+<text x="451" y="248" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">location_id · company_id</text>
+<text x="451" y="267" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">site type · site status</text>
+<text x="451" y="286" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">zero or more dated addresses</text>
+<rect x="439" y="342" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
+<text x="451" y="366" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">Address observation</text>
+<text x="451" y="389" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">street · city · postal code</text>
+<text x="451" y="408" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">country · precision · evidence</text>
+<text x="451" y="427" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">physical / mailing / registered</text>
+<path d="M600 310 L600 342" fill="none" stroke="#40575A" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="814" y="152" width="354" height="500" rx="10" fill="#E9F1F9" stroke="#A4B4B1"/>
+<text x="830" y="181" font-family="Arial, sans-serif" font-size="15" fill="#2D557F" font-weight="700" text-anchor="start">03  DISTINCT GEOGRAPHIES</text>
+<rect x="830" y="201" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
+<text x="842" y="225" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">Posting location</text>
+<text x="842" y="248" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">posting_id + revision</text>
+<text x="842" y="267" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">physical site / area / remote</text>
+<text x="842" y="286" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">remote region is not an office</text>
+<rect x="830" y="342" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
+<text x="842" y="366" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">Filing worksite</text>
+<text x="842" y="389" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">filing_id × worksite row</text>
+<text x="842" y="408" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">address_id · optional site ID</text>
+<text x="842" y="427" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">not the employer contact</text>
+<path d="M370 255 L439 255" fill="none" stroke="#40575A" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<path d="M761 255 L830 255" fill="none" stroke="#40575A" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<path d="M761 396 L830 396" fill="none" stroke="#40575A" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<rect x="32" y="675" width="1136" height="68" rx="10" fill="#E7F2EA" stroke="none"/>
+<text x="48" y="702" font-family="Arial, sans-serif" font-size="18" fill="#136255" font-weight="700" text-anchor="start">One company can have several offices; one filing can have several worksites.</text>
+<text x="48" y="726" font-family="Arial, sans-serif" font-size="16" fill="#40575A" font-weight="400" text-anchor="start">A remote posting can specify a hiring area without any physical site.</text>
+<text x="32" y="762" font-family="Arial, sans-serif" font-size="13" fill="#40575A" font-weight="400" text-anchor="start">TARGET DESIGN  •  Organization locations and address history are not yet in SQL.</text>
+</svg>

@@ -1,0 +1,103 @@
+{
+  "schema_version": "career-workspace-draft-1",
+  "profile": {
+    "profile_id": "profile-demo",
+    "profile_revision": 1,
+    "claim_ids": [
+      "claim-python-lab"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "claim-python-lab",
+      "kind": "skill",
+      "public_capability_id": "demo:python",
+      "fact": "Wrote Python to analyze robot sensor logs.",
+      "review_status": "confirmed",
+      "evidence_ids": [
+        "private:lab-readme"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "target_id": "target-robotics",
+      "kind": "occupation",
+      "occupation_key": "demo:robotics-engineers",
+      "label": "Robotics Engineers",
+      "state": "exploring"
+    },
+    {
+      "target_id": "target-controls",
+      "kind": "role",
+      "role_id": "demo:robotics-controls-engineer",
+      "role_revision": 1,
+      "label": "Robotics Controls Engineer",
+      "state": "active"
+    }
+  ],
+  "public_snapshot": {
+    "snapshot_id": "snapshot-controls-1",
+    "subject_kind": "role",
+    "public_subject_id": "demo:robotics-controls-engineer",
+    "public_subject_revision": "1",
+    "coverage_status": "partial",
+    "requirement_group_ids": [
+      "role-python",
+      "role-realtime-cpp"
+    ]
+  },
+  "gap_run": {
+    "gap_run_id": "gap-1",
+    "profile_id": "profile-demo",
+    "profile_revision": 1,
+    "target_id": "target-controls",
+    "snapshot_id": "snapshot-controls-1",
+    "method_version": "illustrative-only",
+    "result_ids": [
+      "gap-python",
+      "gap-cpp"
+    ]
+  },
+  "gap_lines": [
+    {
+      "result_id": "gap-python",
+      "gap_run_id": "gap-1",
+      "requirement_group_id": "role-python",
+      "priority": "required",
+      "logic": "all_of",
+      "scope": "role_profile",
+      "status": "documented",
+      "claim_ids": [
+        "claim-python-lab"
+      ],
+      "rationale": "The lab demonstrates Python for analyzing sensor logs.",
+      "course_option_ids": []
+    },
+    {
+      "result_id": "gap-cpp",
+      "gap_run_id": "gap-1",
+      "requirement_group_id": "role-realtime-cpp",
+      "priority": "required",
+      "logic": "all_of",
+      "scope": "role_profile",
+      "status": "not_documented",
+      "claim_ids": [],
+      "rationale": "No claim demonstrates real-time C++ work; this is a preparation gap, not a hiring decision.",
+      "course_option_ids": [
+        "learn-cpp-1"
+      ]
+    }
+  ],
+  "learning_options": [
+    {
+      "option_id": "learn-cpp-1",
+      "result_id": "gap-cpp",
+      "course_id": "demo:controls-lab",
+      "capability_id": "demo:realtime-cpp",
+      "coverage": "assessed",
+      "source_evidence_id": "demo:syllabus-motor-lab",
+      "next_evidence_to_collect": "A timed control-loop artifact and test log."
+    }
+  ]
+}

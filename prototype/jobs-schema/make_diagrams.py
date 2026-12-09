@@ -42,24 +42,21 @@ class Plate:
         (OUT/filename).write_text("\n".join(self.parts+['</svg>'])+"\n",encoding="utf-8")
 
 def first():
-    p=Plate("01","Occupations, roles, and postings",
-      "Software Developers is an occupation. Backend Software Developer is a role. An ad is a posting.",
-      "Role and ad revisions meet in posting_job_matches. Typical role skills do not become posting requirements.")
-    for x,l,c in [(32,"01  ROLE CATALOG","teal"),(423,"02  OCCUPATION AND MATCH","rust"),(814,"03  INDIVIDUAL ADS","blue")]:p.column(x,l,c)
-    p.card(48,201,"jobs",["PK job_id", "FK family_id", "slug (unique)"])
-    p.card(48,342,"job_revisions",["PK/FK job_id + PK revision","canonical_title","typical_responsibilities"])
-    p.card(48,483,"job_skills / job_title_aliases",["FK job_id + revision","FK skill_id / alias_key","importance / alias_kind"])
-    p.card(439,201,"occupation_codes",["PK taxonomy + version + code","occupation title","role link: job_occupations"])
-    p.card(439,342,"posting_job_matches",["FK posting_id + posting_revision","FK job_id + job_revision","match_method · review_status"])
-    p.card(830,201,"job_postings",["PK posting_id · FK board_id","external_posting_id","canonical_url"])
-    p.card(830,342,"job_posting_revisions",["PK/FK posting_id + PK revision","advertised_title","FK company_id · FK employer_id"])
-    p.card(830,483,"posting_requirement_groups",["FK posting_id + revision","PK group_no","priority · logic"])
-    for x in [209,991]:
-        p.arrow(x,310,x,342);p.arrow(x,451,x,483)
-    p.arrow(439,255,370,255,True)
-    p.arrow(370,395,439,395);p.arrow(830,395,761,395)
-    p.foot("The match joins exact revisions, not free-text titles.","Many ads can point to one role. Each ad revision can have candidates but at most one confirmed role.")
-    p.save("01-jobs-and-postings.svg")
+    pathway("01","01-jobs-and-postings.svg","Occupation → role → job posting",
+        "An occupation is a broad career. A role is a specialty. A posting is one employer’s ad.",
+        [("01  OCCUPATION",[
+            ("occupation_codes",["taxonomy + version + code","occupation title","evidence_id"]),
+            ("Example",["Software Developers","2018 SOC 15-1252","one broad occupation"])]),
+         ("02  ROLE",[
+            ("jobs / job_revisions",["job_id + revision","canonical_title · duties","aliases · capability links"]),
+            ("Examples",["Backend Software Developer","Mobile Software Developer","both in Software Developers"])]),
+         ("03  JOB POSTING",[
+            ("job_postings / revisions",["posting_id + revision","advertised title · employer","exact requirements · URL"]),
+            ("Examples",["Harbor: Backend Developer II","Beacon: API Developer","two ads for the backend role"])])],
+        {"horizontal": ((0,1,0),(1,2,0),(0,1,1),(1,2,1))},
+        "Occupation → many roles → many individual ads.",
+        "Links: job_occupations and posting_job_matches. Candidate mappings preserve ambiguity.",
+        "SQL PROTOTYPE  •  “jobs” stores roles, not ads. One confirmed role per posting revision.")
 
 def second():
     p=Plate("02","Company, legal employer, and hiring evidence",
@@ -84,22 +81,21 @@ def second():
     p.save("02-companies-and-hiring.svg")
 
 def third():
-    p=Plate("03","AI exposure belongs at its source grain",
-      "Keep task, occupation, firm, and ad evidence separate. Preserve every measure’s method and date.",
-      "Versioned research inputs retain raw measurement scope. Role projections, firm estimates, company observations and ad signals are separate.")
-    for x,l,c in [(32,"01  SOURCE DATA AND METHOD","teal"),(423,"02  OCCUPATION AND ROLE","rust"),(814,"03  EMPLOYER AND POSTING","blue")]:p.column(x,l,c)
-    p.card(48,201,"ai_dataset_releases",["PK release_id · version","dataset_key · source_url","source_sha256 · rights_status"])
-    p.card(48,342,"ai_release_metrics",["PK/FK release_id + metric_id","PK native_grain","measure_concept"])
-    p.card(48,483,"work_unit_exposure",["FK work_unit_id (nullable)","source_row_key · match_status","score · score_status"])
-    p.card(439,342,"occupation_ai_estimates",["FK taxonomy + version + code","weighting_model · phase","estimate · unknown_weight_share"])
-    p.card(439,483,"role_occupation_exposure",["job_id · job_revision","mapping_relation (view)","inherits source metric and phase"])
-    p.card(830,201,"firm_ai_estimates",["external_firm_id · as_of_date","FK employer_id (reviewed link)","estimate · status"])
-    p.card(830,342,"company_ai_observations",["FK company_id · as_of_date","measure_kind · observation_text","FK evidence_id"])
-    p.card(830,483,"posting_ai_signals",["FK posting_id + revision","signal_kind · normalized_label","FK evidence_id"])
-    p.arrow(209,310,209,342);p.arrow(209,451,209,483);p.arrow(370,395,439,395)
-    p.arrow(600,451,600,483,True)
-    p.foot("Exposure is not adoption. Unknown is not zero.","Keep Anthropic, Microsoft, occupational weights, and firm estimates as distinct source-backed measures.")
-    p.save("03-ai-exposure.svg")
+    pathway("03","03-ai-exposure.svg","AI exposure starts with capabilities",
+        "The role profile is derived from the knowledge, skills, and abilities the role requires.",
+        [("01  SOURCE EVIDENCE",[
+            ("Native measure",["release_id · metric_id","task/activity or capability","value · units · date"]),
+            ("Keep benchmarks separate",["published occupation estimate","firm estimate · adoption","not a role input by default"])]),
+         ("02  CAPABILITIES",[
+            ("Capability observation",["capability_id · metric_id","direct or reviewed task link","observed / unknown"]),
+            ("Example",["SQL query drafting: evidence","migration judgment: unknown","unknown is not zero"])]),
+         ("03  DERIVED ROLE PROFILE",[
+            ("Role × required capability",["role_id · role_revision","capability_id · evidence_id","importance · weight (if known)"]),
+            ("Role-level summary",["metric · method · coverage","show underlying observations","no unsupported combined score"])])],
+        {"vertical": (2,), "horizontal": ((0,1,0),(1,2,0))},
+        "Do not copy an occupation estimate down to a role.",
+        "Keep original source measures and expose the evidence path for each capability.",
+        "TARGET DESIGN  •  Capability observations and the derived role profile are not yet in SQL.")
 
 
 def pathway(number, filename, title, subtitle, columns, edges, takeaway, detail, mode):
@@ -122,6 +118,9 @@ def pathway(number, filename, title, subtitle, columns, edges, takeaway, detail,
             p.arrow(left+322,y,right,y,True)
         else:
             p.arrow(left,y,right+322,y,True)
+    if number == "10":
+        p.parts.append('<path d="M48 255 H41 V593 H209 M209 451 V593 H991 V451" fill="none" stroke="#136255" stroke-width="2" marker-end="url(#arrow)"/>')
+        p.text(600,618,"Local résumé + saved target feed the comparison on device",14,"teal",True,anchor="middle")
     p.box(32,675,1136,68,"teal_bg",None)
     p.text(48,702,takeaway,18,"teal",True)
     p.text(48,726,detail,16)
@@ -129,6 +128,36 @@ def pathway(number, filename, title, subtitle, columns, edges, takeaway, detail,
     p.save(filename)
 
 def pathways():
+    pathway("09","09-organization-locations.svg","One organization, many locations",
+        "A company, the legal employer, its physical sites, and the ad’s hiring geography can differ.",
+        [("01  ORGANIZATION",[
+            ("Company",["company_id · name","website · industry","no street address on company"]),
+            ("Legal employer",["employer_id · legal name","entity identifiers · evidence","may operate more than one site"])]),
+         ("02  SITES AND ADDRESSES",[
+            ("Organization location",["location_id · company_id","site type · site status","zero or more dated addresses"]),
+            ("Address observation",["street · city · postal code","country · precision · evidence","physical / mailing / registered"])]),
+         ("03  DISTINCT GEOGRAPHIES",[
+            ("Posting location",["posting_id + revision","physical site / area / remote","remote region is not an office"]),
+            ("Filing worksite",["filing_id × worksite row","address_id · optional site ID","not the employer contact"])])],
+        {"vertical": (1,), "horizontal": ((0,1,0),(1,2,0),(1,2,1))},
+        "One company can have several offices; one filing can have several worksites.",
+        "A remote posting can specify a hiring area without any physical site.",
+        "TARGET DESIGN  •  Organization locations and address history are not yet in SQL.")
+    pathway("10","10-private-career-objects.svg","Career targets and the private gap",
+        "Store the person’s facts and decisions locally. Fetch only public career evidence by public lookup criteria.",
+        [("01  PRIVATE PROFILE",[
+            ("Résumé claims",["profile_id + revision","claim_id · capability_id","evidence locator · review"]),
+            ("Saved target",["target_id · kind","occupation / role / posting ID","priority · status · preferences"])]),
+         ("02  VETTED PUBLIC CONTEXT",[
+            ("Public snapshot",["snapshot_id · public subject ID","source revision · coverage","known / partial / unavailable"]),
+            ("Requirements and courses",["capability_id · evidence_id","required / preferred · group","mentioned / taught / assessed"])]),
+         ("03  PRIVATE COMPARISON",[
+            ("Gap run",["profile revision · target_id","snapshot_id · method version","results stay on device"]),
+            ("Gap line",["requirement item · claim IDs","documented / needs evidence","course option with source"])])],
+        {"vertical": (1,2), "horizontal": ((1,2,0),(1,2,1))},
+        "The résumé and saved target records stay local; the MCP returns public evidence.",
+        "A course can help build a skill. It does not prove the applicant has it.",
+        "COMPANION DESIGN  •  v1 local comparison exists; richer saved targets and gaps are proposed.")
     pathway("04","04-degrees-and-careers.svg","Degrees and career pathways",
         "Start at a college, degree program, occupation, or role. Follow evidence-backed links in either direction.",
         [("01  COLLEGE AND PROGRAM",[

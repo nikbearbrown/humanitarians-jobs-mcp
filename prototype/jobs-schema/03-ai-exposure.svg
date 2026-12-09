@@ -1,63 +1,52 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 775" width="1200" height="775" role="img" aria-labelledby="title desc">
-<title id="title">AI exposure belongs at its source grain</title><desc id="desc">Versioned research inputs retain raw measurement scope. Role projections, firm estimates, company observations and ad signals are separate.</desc>
+<title id="title">AI exposure starts with capabilities</title><desc id="desc">01  SOURCE EVIDENCE: Native measure, Keep benchmarks separate 02  CAPABILITIES: Capability observation, Example 03  DERIVED ROLE PROFILE: Role × required capability, Role-level summary</desc>
 <defs><marker id="arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4 L0 8Z" fill="#40575A"/></marker></defs>
 <rect x="0" y="0" width="1200" height="775" rx="0" fill="#F7F8F3" stroke="none"/>
 <text x="32" y="36" font-family="Arial, sans-serif" font-size="15" fill="#136255" font-weight="700" text-anchor="start">HUMANITARIANS JOBS MCP  /  SCHEMA  /  03</text>
-<text x="32" y="82" font-family="Arial, sans-serif" font-size="39" fill="#182729" font-weight="700" text-anchor="start">AI exposure belongs at its source grain</text>
-<text x="32" y="113" font-family="Arial, sans-serif" font-size="19" fill="#40575A" font-weight="400" text-anchor="start">Keep task, occupation, firm, and ad evidence separate. Preserve every measure’s method and date.</text>
+<text x="32" y="82" font-family="Arial, sans-serif" font-size="39" fill="#182729" font-weight="700" text-anchor="start">AI exposure starts with capabilities</text>
+<text x="32" y="113" font-family="Arial, sans-serif" font-size="19" fill="#40575A" font-weight="400" text-anchor="start">The role profile is derived from the knowledge, skills, and abilities the role requires.</text>
 <path d="M32 131 H1168" stroke="#A4B4B1"/>
 <rect x="32" y="152" width="354" height="500" rx="10" fill="#E7F2EA" stroke="#A4B4B1"/>
-<text x="48" y="181" font-family="Arial, sans-serif" font-size="15" fill="#136255" font-weight="700" text-anchor="start">01  SOURCE DATA AND METHOD</text>
-<rect x="423" y="152" width="354" height="500" rx="10" fill="#FFF1E1" stroke="#A4B4B1"/>
-<text x="439" y="181" font-family="Arial, sans-serif" font-size="15" fill="#8A411E" font-weight="700" text-anchor="start">02  OCCUPATION AND ROLE</text>
-<rect x="814" y="152" width="354" height="500" rx="10" fill="#E9F1F9" stroke="#A4B4B1"/>
-<text x="830" y="181" font-family="Arial, sans-serif" font-size="15" fill="#2D557F" font-weight="700" text-anchor="start">03  EMPLOYER AND POSTING</text>
+<text x="48" y="181" font-family="Arial, sans-serif" font-size="15" fill="#136255" font-weight="700" text-anchor="start">01  SOURCE EVIDENCE</text>
 <rect x="48" y="201" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
-<text x="60" y="225" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">ai_dataset_releases</text>
-<text x="60" y="248" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">PK release_id · version</text>
-<text x="60" y="267" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">dataset_key · source_url</text>
-<text x="60" y="286" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">source_sha256 · rights_status</text>
+<text x="60" y="225" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">Native measure</text>
+<text x="60" y="248" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">release_id · metric_id</text>
+<text x="60" y="267" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">task/activity or capability</text>
+<text x="60" y="286" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">value · units · date</text>
 <rect x="48" y="342" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
-<text x="60" y="366" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">ai_release_metrics</text>
-<text x="60" y="389" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">PK/FK release_id + metric_id</text>
-<text x="60" y="408" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">PK native_grain</text>
-<text x="60" y="427" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">measure_concept</text>
-<rect x="48" y="483" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
-<text x="60" y="507" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">work_unit_exposure</text>
-<text x="60" y="530" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">FK work_unit_id (nullable)</text>
-<text x="60" y="549" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">source_row_key · match_status</text>
-<text x="60" y="568" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">score · score_status</text>
+<text x="60" y="366" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">Keep benchmarks separate</text>
+<text x="60" y="389" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">published occupation estimate</text>
+<text x="60" y="408" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">firm estimate · adoption</text>
+<text x="60" y="427" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">not a role input by default</text>
+<rect x="423" y="152" width="354" height="500" rx="10" fill="#FFF1E1" stroke="#A4B4B1"/>
+<text x="439" y="181" font-family="Arial, sans-serif" font-size="15" fill="#8A411E" font-weight="700" text-anchor="start">02  CAPABILITIES</text>
+<rect x="439" y="201" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
+<text x="451" y="225" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">Capability observation</text>
+<text x="451" y="248" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">capability_id · metric_id</text>
+<text x="451" y="267" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">direct or reviewed task link</text>
+<text x="451" y="286" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">observed / unknown</text>
 <rect x="439" y="342" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
-<text x="451" y="366" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">occupation_ai_estimates</text>
-<text x="451" y="389" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">FK taxonomy + version + code</text>
-<text x="451" y="408" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">weighting_model · phase</text>
-<text x="451" y="427" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">estimate · unknown_weight_share</text>
-<rect x="439" y="483" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
-<text x="451" y="507" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">role_occupation_exposure</text>
-<text x="451" y="530" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">job_id · job_revision</text>
-<text x="451" y="549" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">mapping_relation (view)</text>
-<text x="451" y="568" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">inherits source metric and phase</text>
+<text x="451" y="366" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">Example</text>
+<text x="451" y="389" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">SQL query drafting: evidence</text>
+<text x="451" y="408" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">migration judgment: unknown</text>
+<text x="451" y="427" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">unknown is not zero</text>
+<rect x="814" y="152" width="354" height="500" rx="10" fill="#E9F1F9" stroke="#A4B4B1"/>
+<text x="830" y="181" font-family="Arial, sans-serif" font-size="15" fill="#2D557F" font-weight="700" text-anchor="start">03  DERIVED ROLE PROFILE</text>
 <rect x="830" y="201" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
-<text x="842" y="225" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">firm_ai_estimates</text>
-<text x="842" y="248" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">external_firm_id · as_of_date</text>
-<text x="842" y="267" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">FK employer_id (reviewed link)</text>
-<text x="842" y="286" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">estimate · status</text>
+<text x="842" y="225" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">Role × required capability</text>
+<text x="842" y="248" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">role_id · role_revision</text>
+<text x="842" y="267" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">capability_id · evidence_id</text>
+<text x="842" y="286" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">importance · weight (if known)</text>
 <rect x="830" y="342" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
-<text x="842" y="366" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">company_ai_observations</text>
-<text x="842" y="389" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">FK company_id · as_of_date</text>
-<text x="842" y="408" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">measure_kind · observation_text</text>
-<text x="842" y="427" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">FK evidence_id</text>
-<rect x="830" y="483" width="322" height="109" rx="10" fill="#FFFFFF" stroke="#A4B4B1"/>
-<text x="842" y="507" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">posting_ai_signals</text>
-<text x="842" y="530" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">FK posting_id + revision</text>
-<text x="842" y="549" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">signal_kind · normalized_label</text>
-<text x="842" y="568" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">FK evidence_id</text>
-<path d="M209 310 L209 342" fill="none" stroke="#40575A" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M209 451 L209 483" fill="none" stroke="#40575A" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M370 395 L439 395" fill="none" stroke="#40575A" stroke-width="2" marker-end="url(#arrow)"/>
-<path d="M600 451 L600 483" fill="none" stroke="#40575A" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<text x="842" y="366" font-family="Menlo, Consolas, monospace" font-size="16" fill="#182729" font-weight="700" text-anchor="start">Role-level summary</text>
+<text x="842" y="389" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">metric · method · coverage</text>
+<text x="842" y="408" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">show underlying observations</text>
+<text x="842" y="427" font-family="Menlo, Consolas, monospace" font-size="14" fill="#40575A" font-weight="400" text-anchor="start">no unsupported combined score</text>
+<path d="M991 310 L991 342" fill="none" stroke="#40575A" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M370 255 L439 255" fill="none" stroke="#40575A" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<path d="M761 255 L830 255" fill="none" stroke="#40575A" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
 <rect x="32" y="675" width="1136" height="68" rx="10" fill="#E7F2EA" stroke="none"/>
-<text x="48" y="702" font-family="Arial, sans-serif" font-size="18" fill="#136255" font-weight="700" text-anchor="start">Exposure is not adoption. Unknown is not zero.</text>
-<text x="48" y="726" font-family="Arial, sans-serif" font-size="16" fill="#40575A" font-weight="400" text-anchor="start">Keep Anthropic, Microsoft, occupational weights, and firm estimates as distinct source-backed measures.</text>
-<text x="32" y="762" font-family="Arial, sans-serif" font-size="13" fill="#40575A" font-weight="400" text-anchor="start">PK = primary key   •   FK = foreign key   •   Selected columns shown; see schema.sql for all fields.</text>
+<text x="48" y="702" font-family="Arial, sans-serif" font-size="18" fill="#136255" font-weight="700" text-anchor="start">Do not copy an occupation estimate down to a role.</text>
+<text x="48" y="726" font-family="Arial, sans-serif" font-size="16" fill="#40575A" font-weight="400" text-anchor="start">Keep original source measures and expose the evidence path for each capability.</text>
+<text x="32" y="762" font-family="Arial, sans-serif" font-size="13" fill="#40575A" font-weight="400" text-anchor="start">TARGET DESIGN  •  Capability observations and the derived role profile are not yet in SQL.</text>
 </svg>

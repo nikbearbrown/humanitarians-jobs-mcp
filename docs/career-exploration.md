@@ -24,7 +24,7 @@ Education records in the target map include institution, college, degree level, 
 
 1. **What does this occupation involve?** Explain typical work and return its official title, code and classification version. Include the O*NET baseline for tasks, knowledge, skills, and abilities with source and release.
 2. **What roles could I pursue, and what titles should I search?** A Software Developer might explore backend software development or mobile app development. Return common titles and what distinguishes those specialties. For example, a backend role may emphasize API design and data modeling, while a mobile role may emphasize on-device behavior and mobile platform development. These are illustrative, not universal requirements.
-3. **How do those roles differ in requirements and AI exposure?** Show role-specific evidence from postings or other documented sources separately from inherited occupation baselines. If role-level exposure has not been measured or estimated with a documented method, report it as unknown. An occupational estimate may be shown alongside it, clearly labeled. AI exposure describes tasks and a particular measure, not a forecast of replacement.
+3. **How do those roles differ in requirements and AI exposure?** Show the knowledge, skills, and abilities the role requires. Use direct capability observations or explicitly reviewed links from measured work to each capability. Derive a role profile only from comparable evidence at that level; show coverage and unknowns. An occupational benchmark may be shown separately, but it is not a role score or a forecast of replacement.
 4. **Which employers have listings for that role?** Link to specific postings and return what each employer actually states. Required, preferred, and unstated must remain distinct.
 
 ## What each result needs to carry
@@ -32,7 +32,7 @@ Education records in the target map include institution, college, degree level, 
 | Record | Fields to return |
 | --- | --- |
 | Occupation | `occupation_id`, classification system and version, occupation code, title, description, source-linked capability and task records, and occupation-level AI exposure where available |
-| Role | `role_id`, canonical title, aliases, specialty description, candidate occupation links with evidence, role-specific capability evidence, and role-level AI exposure or an explicit unknown |
+| Role | `role_id`, canonical title, aliases, specialty description, candidate occupation links with evidence, role-specific capability evidence, and capability-derived exposure profile with coverage, or an explicit unknown |
 | Job posting | `posting_id`, posted title, company and legal employer when known, matched role and basis, location, employment arrangement, stated requirements, source link, last verified date, and posting status |
 | Capability evidence | Lexicon concept ID, kind (skill, knowledge, or ability), scope (occupation, role, or posting), source and locator, release or observation date, and measurement or requirement type |
 | AI exposure evidence | Scope, source release, metric and method, value and units, period, and coverage or missingness where available |
@@ -48,3 +48,5 @@ Keep an employer's historical occupation match, any stronger role match, and a c
 ## Implementation status
 
 This is a target data contract, not a list of live tools. The [pilot contract](tool-contracts.md) covers posting search and lookup. The [schema prototype](../prototype/jobs-schema/) is a tested SQLite design; it is not wired to a hosted MCP endpoint.
+
+See the [field dictionary](../prototype/jobs-schema/data-dictionary/) for implemented fields, proposed locations and capability exposure, and the private companion data contract.

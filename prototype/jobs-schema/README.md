@@ -4,13 +4,13 @@ This archetype-first schema is a tested SQLite design. The [earlier source trial
 
 **Terminology:** This prototype uses `jobs` and `job_occupations` for role archetypes and their occupation links. In user-facing documentation, these are **roles**, such as Backend Software Developer. A **job posting** is a specific employer's ad. The [career exploration data contract](../../docs/career-exploration.md) describes what the service should return. This terminology note does not rename SQL tables.
 
-The examples below use one fictional robotics career search. They illustrate what the records mean; no employer, course section, sponsorship statement, or exposure score in the examples is asserted as real. Plates 04–08 show the planned education map and workflow, not deployed schema tables.
+The examples below use one fictional robotics career search. They illustrate what the records mean; no employer, course section, sponsorship statement, or exposure score in the examples is asserted as real. Plates 03–10 include planned relationships or workflow, labeled as such. [Read the field-by-field dictionary](data-dictionary/README.md) for exact SQL and proposed additions.
 
 ## 01 · Occupations, roles, and postings
 
 ![Versioned occupation codes, reusable roles, and individual postings.](01-jobs-and-postings.svg)
 
-**Worked example.** A posting titled “Robotics Software Engineer II” is matched to the role *Robotics Software Developer* based on its duties. The role maps to the 2018 SOC occupation *Software Developers* (15-1252). Several employers can advertise versions of that role. “ROS 2 required” belongs to this ad only unless other evidence supports a role-level association.
+**Worked example.** The broad occupation *Software Developers* (2018 SOC 15-1252) includes roles such as *Robotics Software Developer* and *Mobile Software Developer*. Two companies can advertise distinct postings for the robotics role. A posting titled “Robotics Software Engineer II” is mapped by its duties. “ROS 2 required” belongs to this ad only unless other evidence supports a role-level association.
 
 ## 02 · Companies, legal employers, and hiring
 
@@ -20,9 +20,9 @@ The examples below use one fictional robotics career search. They illustrate wha
 
 ## 03 · AI exposure
 
-![Task and occupation estimates, firm estimates, actual company observations, and posting signals.](03-ai-exposure.svg)
+![Source evidence leads to capability evidence, which informs the role profile.](03-ai-exposure.svg)
 
-**Worked example.** A study rates exposure for a software testing task and reports a broader estimate for Software Developers. The map can show the occupational estimate alongside Robotics Software Developer as inherited context. A robotics job ad mentioning AI-assisted test tooling is posting evidence, not a measured exposure score or proof of employer-wide adoption.
+**Worked example.** A backend developer role requires SQL query writing and judgment about safe migrations. Evidence about AI drafting SQL informs query writing through a reviewed mapping. If there is no corresponding evidence for migration judgment, it stays unknown. The role profile derives from those capability records. The old occupation join remains in SQL as legacy context, not a role score.
 
 ## 04 · Degrees and career pathways
 
@@ -54,6 +54,18 @@ The examples below use one fictional robotics career search. They illustrate wha
 
 **Worked example.** “I'm interested in robotics. What should I take, and where could I work?” The map starts from Mechanical Engineering, shows both design and software roles, and points to *Feedback Control I* for the skill gap. On the job side it finds Harbor Robotics' example ad and shows its historical legal-employer filing separately from the ad's unknown sponsorship status. A graduate can start at the same role and go straight to openings without the course detour.
 
+## 09 · Organizations, locations, and addresses
+
+![Organization, site, address history, and hiring geography are separate records.](09-organization-locations.svg)
+
+**Worked example.** Harbor Robotics has an office in Boston and a lab in Lowell. Each site has its own address. The Lowell posting can point to the lab, but a separate posting accepting US-remote applicants specifies a region without a site. A Boston mailing address on the employer’s filing does not make Boston the worksite.
+
+## 10 · Private career targets and gaps
+
+![The private résumé and targets are compared with a cached public reference snapshot.](10-private-career-objects.svg)
+
+**Worked example.** The person saves Robotics Engineers as a career target and Robotics Controls Engineer as a specific role target. The MCP returns the public role's capability context. Their local résumé documents Python, but not production C++. The gap report records “C++ not documented” and can link a relevant course. The résumé, targets, and report are not transmitted.
+
 ## Sources and measurement scope
 
 | Source | Native grain and destination |
@@ -73,6 +85,7 @@ Before ingestion, pin release, checksum, source row identity, method, and covera
 ```sh
 python3 prototype/jobs-schema/make_diagrams.py
 python3 prototype/jobs-schema/check_schema.py
+python3 prototype/jobs-schema/make_dictionary.py --check
 ```
 
 [Executable SQL](schema.sql) defines all fields and constraints. The [Mermaid diagrams](mermaid/) give additional relationship detail. The checked-in SVGs follow [Jung AI’s architecture documentation](https://github.com/nikbearbrown/jung-ai/tree/main/docs/architecture).

@@ -33,7 +33,7 @@ erDiagram
   real estimate
   real unknown_weight_share
  }
- role["role_occupation_exposure · view"] {
+ role["legacy occupation context view"] {
   text job_id
   int job_revision
   text mapping_relation
@@ -87,7 +87,7 @@ erDiagram
  metrics ||--o{ unitScores : "sources tasks and activities"
  metrics ||--o{ occ : "sources occupation estimates"
  metrics ||--o{ firm : "sources employer proxy"
- occ ||..o{ role : "projects via occupation map"
+ occ ||..o{ role : "joins benchmark context only"
  roleJobs ||..o{ role : "retains role revision"
  employers o|--o{ firm : "links when verified"
  companies ||--o{ company : "has separate observations"
