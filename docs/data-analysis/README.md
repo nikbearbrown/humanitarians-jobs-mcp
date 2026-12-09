@@ -4,6 +4,8 @@
 
 **Status:** this is a source audit and build plan, not an ingest or deployment. A source can be accessible, joinable, and still not cleared to serve. In the tables below, *buildable* means we inspected enough to define a pilot; *review first* means the source or joins cannot yet support the advertised feature; *research only* means do not put those records in the service. See the [source register](source-register.md) for all catalog entries and the expanded Human Share manifest, [observed counts](audit-results.json), and the [SQL and target field dictionary](../../prototype/jobs-schema/data-dictionary/).
 
+For the sequence of deliverables and release gates, see the [build plan](../build-plan.md). For release-specific licenses, approved public facts, and scores, see [data rights](../data-rights.md).
+
 ## How data reaches the MCP
 
 ```mermaid

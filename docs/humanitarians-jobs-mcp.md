@@ -16,6 +16,7 @@ _Generated from the individual files by `python3 docs/build_master.py`. Edit the
 **Reference material**
 
 - [Project overview](#project-overview)
+- [Build plan and data rights](#build-plan-and-data-rights)
 - [What the data can serve](#what-the-data-can-serve)
 - [Architecture and tool contracts](#architecture-and-tool-contracts)
 - [Diagrams and worked examples](#diagrams-and-worked-examples)
@@ -96,6 +97,8 @@ Discover organizations that do work you're interested in, understand the occupat
 
 See [product priorities and worked examples](product-priorities.md).
 
+- [Build plan: first vetted release](build-plan.md)
+- [Data rights and attribution](data-rights.md)
 - [Architecture and pilot acceptance checklist](architecture.md)
 - [Tool contracts and example exchange](tool-contracts.md)
 - [Claude Code research prompt: what the MCP should return](prompts/claude-code-jobs-data-research.md)
@@ -124,6 +127,94 @@ Your résumé, desired targets, watchlists, results and gap analysis stay in you
 
 ---
 
+## Build plan and data rights
+
+<!-- source: docs/build-plan.md -->
+### Build plan: ship the smallest vetted Jobs MCP
+
+**Start with organization discovery.** Build a small version that answers: “Who does the kind of work I’m interested in, why did they match, and where can I look for their jobs?” Open that slice to a small pilot as soon as the sources and behavior check out. We do not need a complete labor-market database, a perfect schema, or all four features to start.
+
+The MCP serves **our reviewed derived records** and **approved public facts or published measurements** when useful. It does not expose raw upstream datasets. A value can be public yet still inappropriate for this product, and a derived value can still be subject to the source’s terms. See [data rights and attribution](data-rights.md) for exact license decisions and [the source audit](data-analysis/README.md) for evidence about coverage.
+
+#### Release 0: one useful organization lookup
+
+**Scope:** Greater Boston robotics and applied AI. Start with a few hand-verified records, then grow to roughly 15–25 if it is quick to substantiate them. Include commercial employers, representative research labs, and nonprofits. This is an initial geography/topic, not a promise of coverage or a minimum head count for shipping.
+
+##### What we can produce now
+
+| Response field | Use the data we already have | Evidence required before it appears |
+| --- | --- | --- |
+| Organization name, type and geography | Existing company/board data and startup leads; supplement with official lab/institution and nonprofit pages. Deduplicate by reviewed identity, not domain/string alone. | Source and checked date for each identity, place or classification. A lab’s affiliate relationship is distinct from the legal employer. |
+| What it does and why it matched | Write short, factual descriptions and topic tags from official project pages, research outputs, product evidence or dated public reports. Derive match reasons from reviewed tags, not marketing text copied into the MCP. | At least one specific source for each reason. Distinguish products, research, internal use, and hiring signals. If an AI activity is not evidenced, leave it absent. |
+| Where to look for jobs | Start with the existing [AI Jobs company and board data](https://github.com/nikbearbrown/ai-jobs/tree/main/data/companies), then verify the official recruiting link and optional provider/board key. Return a manual lead when the platform is unsupported. | `official_careers_page`, `verified_board`, `shared_or_parent_route` or `not_verified`; source URL, observation date, scope. Don't strip a lab’s identity just because its route is the university’s careers page. |
+| Historical H‑1B evidence | Only include when reviewed exact-entity history is already available with defined years, record type and status. Otherwise return unknown or omit this field with a coverage reason. | Scoped legal-employer match and filing coverage. Certified, denied and withdrawn are separate. Neither “no matching records” nor “unknown” means “never sponsored.” **This is not a launch dependency.** |
+
+Three **source-backed starter candidates**, not populated MCP records: [Boston Dynamics](https://bostondynamics.com/faq/) demonstrates autonomous inspection workflows, with a separate [official careers page](https://bostondynamics.com/careers/); [MIT CSAIL’s Robust Robotics Group](https://www.csail.mit.edu/research/robust-robotics-group) describes robot perception and planning research, with [MIT's institutional job route](https://hr.mit.edu/jobs) kept separate from the lab; [MassRobotics' resident-jobs board](https://www.massrobotics.org/massrobotics-resident-startups/) helps find resident organizations, but those ads are **not** MassRobotics jobs. No claims about hiring now or H‑1B were verified for these examples.
+
+##### Build and release steps
+
+1. **Make one vetted snapshot.** Use a small manifest with stable IDs and a reviewed `organization → evidence → recruiting routes` projection. Keep raw capture and third-party text out of the projection. Record who checked the fact, when, source scope and release, derivation version, and the permitted output fields. Join public facts (e.g., an official business office address) only if helpful and scoped to the right site; an address is never required to browse.
+2. **Build the thinnest serving layer.** Implement [three read-only tools](tool-contracts.md): discover organizations, get organization detail, and list bounded facets. Begin with a synthetic D1 fixture and then load the vetted slice. Don't migrate all 38 prototype tables: use a small projection and keep candidate or unapproved fields out of it. Don't make website URL unique. A failed board check doesn't establish absence or closure.
+3. **Prove the boundary and the results.** Fail fixture builds with unapproved fields, missing evidence, or ambiguous identity promoted to confirmed. Checkbox tests: real organization types including a lab; shared domain does not merge entities; parent recruiting route is labeled; missing and empty coverage differ; exact source/checked dates appear; allowlisted public-only arguments; private keys and unknown fields rejected; argument values not written to logs or exported. Verify rollback with two small snapshots.
+4. **Run a small preview.** Test tool discovery and each call in MCP Inspector and in one actual client. Verify health with a real D1 read and user-visible error behavior on an unavailable projection. Measure p95 CPU, D1 reads/query count, payload size and total runtime with predictable queries and misses. Put only the small vetted snapshot behind the preview and capture corrections. Don't change production DNS or build a daily job feed. Source claims can be added or fixed with the next reviewed release.
+
+**Release gate:** Every served match reason and recruiting route has independently checkable evidence, every unknown is labeled, and closed input/logging/rollback tests pass. For the first slice, have a second reviewer verify the small set and hold any ambiguous record rather than delaying the whole slice. No UI redesign or complete taxonomy is required.
+
+#### What we get next, in product order
+
+| Increment | What to collect or derive | Minimum useful release |
+| --- | --- | --- |
+| **1b. Organization evidence depth** | Verified legal entities/affiliations and physical sites; official recruiting-route coverage beyond common ATS providers; DOL main and additional-worksite rows with release windows, statuses and reviewed entity resolution. Separate board data, historical hiring evidence, and direct signs of AI activity. | A few organizations with defensible, date-bounded H‑1B summaries. Add employer and topic coverage gradually; no assumptions about the uncovered employers or “never sponsors.” |
+| **2. Occupation and role discovery** | Load official SOC/O*NET classification and rated work/capabilities. Start with one reviewed role family and ambiguous title fixtures. Add published AI/Shape of Work context at the source grain, and build role-specific task distributions and capability links independently. | A short list of roles and a legible breakdown of actual work. No generic role exposure score until task/capability evidence, weights, comparable units and uncertainty are sound. |
+| **3. Course discovery** | One current institution catalog and a permitted sample of term sections/syllabi with source locators. Create reviewed course→capability links marked mentioned/taught/assessed. Keep catalog vs availability separate. | A handful of verified courses for one topic or role family, with prerequisites and term only where confirmed. No private PDFs or claim of mastery. |
+| **4. Private gap analysis and fresh jobs** | Local career-evidence JSON and target IDs; grouped qualifiers from a locally fetched, permitted ad. Use reviewed capability joins and alternative handling. The user brings Claude/Codex, their compute and digest destination. | Show one indexed example of evidenced vs not documented, one degree-or-equivalent alternative, and a course or portfolio next step. Job fetching, freshness checks, watchlists, personal qualifications and Discord/Slack/email remain the user's side. |
+
+Do not wait for releases 1b–4 to deliver release 0. Refresh only what changed, keep the last known good snapshot, and review new source/field licenses as coverage grows. This plan does not authorize deployment, spending, forwarding data, or collecting from sources that disallow it.
+
+---
+
+<!-- source: docs/data-rights.md -->
+### Data rights: published facts, licensed scores, and Jobs Map derivations
+
+**Policy:** default to a compact derived projection. Serve an unchanged data point only when it is a relevant, approved public fact or explicitly reusable published measurement. Do not serve a source feed, raw ad or syllabus text, commercial data, private data, or a dump of an open dataset simply because it is accessible. Transforming data does not bypass source terms. This is a conservative release policy, not permission to make a new restricted extraction.
+
+#### Can we attach an Economic Index score?
+
+**Yes, at its original scope and with attribution**, when the exact release is cleared in our manifest. The pinned [Anthropic Economic Index readme](https://huggingface.co/datasets/Anthropic/EconomicIndex/raw/4e5f69fab13a9c3f7d0dcc31a6f893a9818738f6/README.md#license) says data are CC BY and code MIT. Its machine-readable front matter says MIT; do not use that tag as the data license. The pinned human-readable notice does not specify a CC BY version, so preserve the exact wording and verify any release-specific license/version link before issuing a final public data manifest. Do not treat separate releases as covered automatically. Attribution should identify Anthropic, the release, source file/link, license notice, and whether we changed or joined the data.
+
+I checked the pinned [occupation file](https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/4e5f69fab13a9c3f7d0dcc31a6f893a9818738f6/labor_market_impacts/job_exposure.csv): it has 756 rows, and the row for detailed SOC **15‑1252, Software Developers**, reports **0.288** in `observed_exposure`. We may attach that published occupational benchmark to the matching occupation as **Anthropic observed exposure**. It is an index informed by theoretical capability and observed Claude usage under Anthropic’s method, not a percent of employees replaced, a measurement of current employer behavior, or a Backend Developer role score. [Method](https://www.anthropic.com/research/labor-market-impacts)
+
+A capability or role result is a **new Jobs Map derivation**, not a pasted Anthropic number. Use the separately licensed [task penetration file](https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/4e5f69fab13a9c3f7d0dcc31a6f893a9818738f6/labor_market_impacts/task_penetration.csv), versioned O*NET task/activity links, reviewed capability edges, and role-specific evidence. Keep the original values and links separate from the result, report coverage, and mark unknown where evidence is missing. Company/organization AI activity comes from separate evidence; no copying of occupation or role scores onto companies.
+
+#### Source-by-source license and output decision
+
+| Source | License/terms evidence checked or remaining | What to share; what to derive |
+| --- | --- | --- |
+| **Anthropic Economic Index** | Pinned README: data CC BY; code MIT; exact CC BY version not stated in that notice. Verify file/release terms at promotion. | Approved task/occupation measurements at their original scope, with attribution, source and method. Derive capability links and role summaries ourselves; no raw release mirror or proxy promoted to role. |
+| **O*NET 31.0** | [CC BY 4.0, with published exceptions and trademark guidance](https://www.onetcenter.org/license_db.html). Check selected tables against exceptions and retain USDOL/ETA credit, license link, and modification disclosure. | Approved codes, activity links and published ratings; derive readable occupation profiles, taxonomy alignment, and proposed KSA links. Preserve scale and release. No endorsement claim. |
+| **Microsoft Working with AI v1.1** | [Repository CC BY 4.0 notice](https://github.com/microsoft/working-with-ai/blob/550c00c9d1b054ac78b87da3a26165bace334779/LICENSE.txt); use the citation specified in its README. | Selected published occupation and work-activity values after versioned joins; distinguish user and AI measures. Not interchangeable with Anthropic penetration or observed exposure. |
+| **OpenAI GPTs are GPTs** | [Repository MIT license](https://github.com/openai/GPTs-are-GPTs/blob/0471612fef3cc22b74fb884d27bff9dbd3770582/LICENSE); retain required notice; apply separately bundled source terms when relevant. | Published potential-exposure labels split by rubric and annotator; derive cautious comparisons using versioned task IDs. Not real-world deployment evidence. |
+| **A New Shape for Work** | [HAI CC BY 4.0 data/documentation + MIT code](https://github.com/nikbearbrown/a-new-shape-for-work/blob/89e8228d89c0069a65c547fbb2e445482ab9264d/LICENSE-CC-BY.md). Upstream O*NET, Anthropic, posting corpora and Lexicon credits/terms still apply. | Approved published phase breakdowns and counts with their method and source coverage. Derive role-specific breakdowns only from role evidence; do not reinterpret weighted tasks as measured time. |
+| **Irreducibly Human Work Lexicon** | [MIT repository license](https://github.com/nikbearbrown/irreducibly-human-work-lexicon/blob/main/LICENSE). Retain third-party credits and per-record provenance. | Stable IDs, approved short definitions and reviewed KSA links; don't expose unrelated restricted source excerpts or treat draft labels as validated. |
+| **BLS and official public data: DOL, USCIS, IPEDS/CIP, SEC** | [BLS](https://www.bls.gov/bls/linksite.htm) and [DOL](https://beta.dol.gov/about/notices/website-content-and-publication-practices) say their own content is generally public domain with third-party exceptions. [USCIS](https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub), [IPEDS](https://nces.ed.gov/ipeds/datacenter/DataFiles.aspx), and [SEC datasets](https://www.sec.gov/data-research/sec-markets-data) are official public sources; review terms/fields release by release, especially supplied third-party material. | Serve selected official codes, relevant public business-address facts, scoped public wage statistics or registry IDs where approved. Derive case counts and histories, reviewed identity/location links, CIP→SOC pathways, and dated financial context. No filing workbook, contacts/FEINs, confidential fields, or unsupported cleared status. |
+| **AI Jobs, AI Jobs Map, Startup Jobs; ATS feeds, employer sites** | Public code and collections are not blanket downstream permission; no standard GitHub license was returned for those three repo checks. Review explicit data notices, original employer/provider terms, and HAI authority to redistribute selected records. | Prefer verified public careers links, approved board references, short original topic summaries, source dates, and aggregate role signals where cleared. Derive organization discovery. No full ad text, board mirroring through the MCP or personal trackers. |
+| **Course catalogs and Human Share syllabi** | A publicly readable catalog or syllabus is not an open license. The Human Share manifest restricts reuse to metadata and source pointers unless permission is established. | Serve approved catalog facts, official links and original reviewed capability summaries. Do not publish syllabus/assignment files or private LMS paths. A course→capability link is ours and requires a source locator. |
+| **Historical job-ad archives** | Shape of Work documents ODC-By for the LinkedIn snapshot and Apache 2.0 for the separate analyst corpus. Collection/metadata licenses do not necessarily clear the individual third-party ad text. Verify each release and row’s intended use. | At most approved aggregate title/role evidence and methodology. No raw ad bodies, live listing claims, or company-wide conclusions from a convenience sample. |
+| **Felten AIOE / DAIOE, Yale Budget Lab, Eisfeldt firm scores, Webb** | No redistribution permission confirmed for the specific files reviewed/catalogued. Public download or a citation request is not an explicit release license. Keep documented cite-only decisions. | Link/cite research in documentation. Do not serve scores or underlying rows until cleared. Use a properly licensed alternative at its own scope. |
+| **WRDS / CRSP / Compustat / Revelio / Lightcast** | Contract- or vendor-restricted; access does not confer permission to redistribute. [WRDS policy](https://wrds-www.wharton.upenn.edu/pages/about/data-download-and-analysis-policy/). No new access or extraction in this review. | Keep out of MCP and public releases by default, including disclosive derivatives. Obtain agreement-specific permission before even considering an aggregate. Prefer official public issuer and workforce statistics where adequate. |
+
+#### What we need to create, rather than copy
+
+1. **Organization discovery:** from public identity and official descriptions/projects, create reviewed summaries, topic tags, affiliations and “why this matched.” Link recruiting routes and site purpose. Store originals only in authorized staging, not in the MCP.
+2. **H‑1B history:** from OFLC releases and reviewed employer identities, create case counts by entity, period, status and occupation/role scope. Deduplicate overlapping releases and label missing coverage. USCIS employer-year counts stay in their own series.
+3. **Occupation, role and exposure:** from taxonomy, task ratings, role evidence and approved AI releases, create reviewed role mappings, work breakdowns and capability evidence. Exact published values can travel alongside our derivations, with separate labels and scope. Don't silently combine independent measures.
+4. **Course discovery:** from official catalogs and allowed syllabus pointers, create the institution/course/section links and reviewed mentioned/taught/assessed statements. Never turn course completion into proof of skill.
+5. **Gap analysis and fresh postings:** these are local personal derivatives, not hosted data. The user's chosen assistant gets public context and fetches approved posting sources using their own compute.
+
+Every release record needs `source_url`, exact `release_id` or observation date, locator, `license_basis` and link/notice, attribution, change summary, scope, allowed output fields and `rights_status`. Only approved facts or derivations may enter the serving projection. Test that an extra raw-data field and any unknown or restricted source fail promotion. Keep revocation possible by recording which served records depend on a source. Terms and data rights in this document should be revisited against the exact releases before production.
+
+---
+
 ## What the data can serve
 
 <!-- source: docs/data-analysis/README.md -->
@@ -132,6 +223,8 @@ Your résumé, desired targets, watchlists, results and gap analysis stay in you
 **Current decision:** the first release is organization discovery and recruiting-route handoff, not a live posting service. Next comes occupation and role discovery, then course discovery; gap analysis and fresh posting collection run on the user's side. The source families below remain useful, but daily postings are local inputs or dated research context, not an initial MCP feed. See the [four features](product-priorities.md).
 
 **Status:** this is a source audit and build plan, not an ingest or deployment. A source can be accessible, joinable, and still not cleared to serve. In the tables below, *buildable* means we inspected enough to define a pilot; *review first* means the source or joins cannot yet support the advertised feature; *research only* means do not put those records in the service. See the [source register](data-analysis/source-register.md) for all catalog entries and the expanded Human Share manifest, [observed counts](data-analysis/audit-results.json), and the [SQL and target field dictionary](../prototype/jobs-schema/data-dictionary).
+
+For the sequence of deliverables and release gates, see the [build plan](build-plan.md). For release-specific licenses, approved public facts, and scores, see [data rights](data-rights.md).
 
 #### How data reaches the MCP
 

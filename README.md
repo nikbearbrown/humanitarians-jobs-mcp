@@ -15,6 +15,8 @@ Discover organizations that do work you're interested in, understand the occupat
 
 See [product priorities and worked examples](docs/product-priorities.md).
 
+- [Build plan: first vetted release](docs/build-plan.md)
+- [Data rights and attribution](docs/data-rights.md)
 - [Architecture and pilot acceptance checklist](docs/architecture.md)
 - [Tool contracts and example exchange](docs/tool-contracts.md)
 - [Claude Code research prompt: what the MCP should return](docs/prompts/claude-code-jobs-data-research.md)

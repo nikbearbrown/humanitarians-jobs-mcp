@@ -11,6 +11,7 @@ SC="prototype/jobs-schema/"
 D=SC+"data-dictionary/"
 SECTIONS=[
  ("Project overview",["README.md"]),
+ ("Build plan and data rights",["docs/build-plan.md","docs/data-rights.md"]),
  ("What the data can serve",["docs/data-analysis/README.md","docs/data-analysis/source-register.md","docs/data-analysis/audit-results.json"]),
  ("Architecture and tool contracts",["docs/architecture.md","docs/tool-contracts.md","docs/cloudflare-funding.md","docs/career-exploration.md"]),
  ("Diagrams and worked examples",[SC+"README.md",*sorted(str(x.relative_to(ROOT)) for x in (ROOT/SC/"mermaid").glob("*.mmd"))]),
