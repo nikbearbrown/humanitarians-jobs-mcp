@@ -6,6 +6,8 @@ The numbered sections below are the product order, not a claim that all four fea
 
 ## 1. Organization discovery
 
+![How organizations connect to legal employers, recruiting sources, and historical H‑1B filings.](../prototype/jobs-schema/02-companies-and-hiring.svg)
+
 **Question:** “What organizations around Boston do robotics perception or applied AI? I only know the big ones.”
 
 An organization can be a company, nonprofit, government group, university, research institute or lab. Let the user discover a lab in its own right even if a parent university is the legal employer. Offices and legal entities don't become organizations or hiring routes by sharing an address or website. Use `organization_id` at the service boundary; the prototype's legacy `company_id` name does not restrict the directory to companies.
@@ -23,6 +25,8 @@ The [Dec. 9 AI Jobs probe](https://github.com/nikbearbrown/ai-jobs/blob/329fbcf7
 
 ## 2. Occupation and role discovery
 
+![How an occupation connects to specialized roles and individual job listings.](../prototype/jobs-schema/01-jobs-and-postings.svg)
+
 **Question:** “I want to work as a software developer. What roles could I pursue, and what would I actually do in each?”
 
 Use three distinct levels: **occupation** (Software Developer), **role** (React Developer), and **job listing** (one employer’s specific React Developer opening). A role can map to more than one occupation, and employers use different titles for similar work. Preserve alternate titles and uncertain mappings. The MCP returns only occupation and role profiles, plus supporting public context. The [AI Jobs Skills companion](https://github.com/nikbearbrown/ai-jobs/blob/main/docs/personal-job-search.md) uses the chosen profiles and recruiting routes to search live boards, inspect the current postings, and return matching job listings.
@@ -33,6 +37,8 @@ Return a plain-language breakdown of duties, tasks, work activities, knowledge, 
 
 ## 3. Course discovery
 
+![How a subject connects to catalog courses, term sections, syllabi, and assessed skills.](../prototype/jobs-schema/05-courses-and-syllabi.svg)
+
 **Question:** “Where can I learn feedback control or sensor fusion, ideally at my college?”
 
 Allow discovery by subject, provider or institution/college, capability and target role. Distinguish a catalog course from a particular term section and distinguish a syllabus revision from both. Return course, prerequisites, delivery/access details when sourced, the current offering status if verified, and the specific module or assessment supporting a claimed capability. Mark the evidence as **mentioned, taught, or assessed**. Link relevant degree paths as preparation, not as hiring requirements. Course suggestions remain useful even when a current section can't be confirmed, provided the uncertainty is visible.
@@ -40,6 +46,8 @@ Allow discovery by subject, provider or institution/college, capability and targ
 **Worked example (fictional):** A catalog lists Feedback Control I. A dated syllabus for one section has a lab measuring overshoot and tuning a controller. That supports an assessed feedback-control learning lead for that section. It does not say every section teaches it the same way or that the user has mastered it.
 
 ## 4. Gap analysis
+
+![How public role evidence is compared with résumé evidence and career targets in the private workspace.](../prototype/jobs-schema/10-private-career-objects.svg)
 
 **Question:** “Given what I've actually done, which of these occupations and roles make sense to pursue, and what would I need to learn or show?”
 
