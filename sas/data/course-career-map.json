@@ -1,0 +1,730 @@
+{
+  "schema_version": "0.1.0",
+  "created_on": "2026-12-09",
+  "institution": "Northeastern University",
+  "scope": {
+    "unit": "SEIS/MGEN",
+    "program_example": "MS Information Systems",
+    "program_url": "https://seis.northeastern.edu/academics/ms-insy/",
+    "program_membership": "not_verified_per_course",
+    "coverage": "selected_course_pilot_not_degree_census",
+    "release_status": "staging_only"
+  },
+  "courses_by_id": {
+    "info-7375-design-engineering": {
+      "id": "info-7375-design-engineering",
+      "code": "INFO 7375",
+      "title": "Design Engineering",
+      "term": "Spring 2027",
+      "crn": "35521",
+      "source": {
+        "status": "instructor_supplied_draft",
+        "locator": "Supplied syllabus: Course Tracks, Course Learning Outcomes, Weeks 2, 4–5 and 10; course repo is supplemental.",
+        "url": "https://github.com/nikbearbrown/design-engineering"
+      },
+      "skills": [
+        {
+          "skill_id": "info-7375-design-engineering:1",
+          "label": "Frame an audience problem and defend an approach",
+          "locator": "Weeks 1–3 / opportunity brief and decision defense",
+          "evidence": "assessed",
+          "why": "The syllabus puts this activity in Weeks 1–3, rather than merely listing a related topic."
+        },
+        {
+          "skill_id": "info-7375-design-engineering:2",
+          "label": "Prototype first-use, failure and recovery paths",
+          "locator": "Week 4 / Design success and recovery",
+          "evidence": "assessed",
+          "why": "The syllabus puts this activity in Week 4, rather than merely listing a related topic."
+        },
+        {
+          "skill_id": "info-7375-design-engineering:3",
+          "label": "Build and inspect a reusable component system",
+          "locator": "Week 5 / Inspectable design system",
+          "evidence": "assessed",
+          "why": "The syllabus puts this activity in Week 5, rather than merely listing a related topic."
+        },
+        {
+          "skill_id": "info-7375-design-engineering:4",
+          "label": "Run accessibility, usability and acceptance checks",
+          "locator": "Week 10 / Write tests that can fail",
+          "evidence": "assessed",
+          "why": "The syllabus puts this activity in Week 10, rather than merely listing a related topic."
+        }
+      ],
+      "occupations": [
+        {
+          "code": "27-1024.00",
+          "label": "Graphic Designers",
+          "source": "https://www.onetonline.org/link/summary/27-1024.00",
+          "why": "Brand Designer: Visual identity, type and reusable brand components match the visual-design practice."
+        },
+        {
+          "code": "15-1255.00",
+          "label": "Web and Digital Interface Designers",
+          "source": "https://www.onetonline.org/link/summary/15-1255.00",
+          "why": "Product Designer / UX Designer: Interaction, recovery and first-use evaluation align with UX work. Design Engineer / UX Engineer: The track combines design source with working interactive implementation."
+        },
+        {
+          "code": "15-1252.00",
+          "label": "Software Developers",
+          "source": "https://www.onetonline.org/link/summary/15-1252.00",
+          "why": "Front-End Engineer: The code-led track builds and checks a user-facing journey and failure behavior."
+        }
+      ],
+      "roles": [
+        {
+          "role_id": "brand-designer",
+          "role": "Brand Designer",
+          "track": "Creative",
+          "soc": "27-1024.00",
+          "occupation": "Graphic Designers",
+          "why": "Visual identity, type and reusable brand components match the visual-design practice.",
+          "skill_ids": [
+            "info-7375-design-engineering:1",
+            "info-7375-design-engineering:3"
+          ],
+          "organization": {
+            "organization_id": "ideo",
+            "name": "IDEO",
+            "source": "https://www.ideo.com/practices",
+            "why": "Its design practice makes it a discovery target for design work; the page is not a specific brand vacancy.",
+            "evidence_type": "organization_or_career_page",
+            "vacancy_status": "not_checked",
+            "checked_on": "2026-12-09"
+          },
+          "mapping_status": "candidate_review_required"
+        },
+        {
+          "role_id": "product-designer-ux-designer",
+          "role": "Product Designer / UX Designer",
+          "track": "Creative",
+          "soc": "15-1255.00",
+          "occupation": "Web and Digital Interface Designers",
+          "why": "Interaction, recovery and first-use evaluation align with UX work.",
+          "skill_ids": [
+            "info-7375-design-engineering:2",
+            "info-7375-design-engineering:4"
+          ],
+          "organization": {
+            "organization_id": "ideo",
+            "name": "IDEO",
+            "source": "https://www.ideo.com/practices",
+            "why": "A design practice to explore for digital product work; verify individual roles.",
+            "evidence_type": "organization_or_career_page",
+            "vacancy_status": "not_checked",
+            "checked_on": "2026-12-09"
+          },
+          "mapping_status": "candidate_review_required"
+        },
+        {
+          "role_id": "design-engineer-ux-engineer",
+          "role": "Design Engineer / UX Engineer",
+          "track": "Creative Engineer",
+          "soc": "15-1255.00",
+          "occupation": "Web and Digital Interface Designers",
+          "why": "The track combines design source with working interactive implementation.",
+          "skill_ids": [
+            "info-7375-design-engineering:2",
+            "info-7375-design-engineering:3",
+            "info-7375-design-engineering:4"
+          ],
+          "organization": {
+            "organization_id": "figma",
+            "name": "Figma",
+            "source": "https://www.figma.com/careers/",
+            "why": "A design-tool employer to investigate for design/engineering work; board is a discovery route.",
+            "evidence_type": "organization_or_career_page",
+            "vacancy_status": "not_checked",
+            "checked_on": "2026-12-09"
+          },
+          "mapping_status": "candidate_review_required"
+        },
+        {
+          "role_id": "front-end-engineer",
+          "role": "Front-End Engineer",
+          "track": "Engineer",
+          "soc": "15-1252.00",
+          "occupation": "Software Developers",
+          "why": "The code-led track builds and checks a user-facing journey and failure behavior.",
+          "skill_ids": [
+            "info-7375-design-engineering:2",
+            "info-7375-design-engineering:4"
+          ],
+          "organization": {
+            "organization_id": "figma",
+            "name": "Figma",
+            "source": "https://www.figma.com/careers/",
+            "why": "Design-tool engineering is a relevant target; no vacancy claim.",
+            "evidence_type": "organization_or_career_page",
+            "vacancy_status": "not_checked",
+            "checked_on": "2026-12-09"
+          },
+          "mapping_status": "candidate_review_required"
+        }
+      ],
+      "organizations": [
+        {
+          "organization_id": "ideo",
+          "name": "IDEO",
+          "source": "https://www.ideo.com/practices",
+          "why": "Brand Designer: Its design practice makes it a discovery target for design work; the page is not a specific brand vacancy. Product Designer / UX Designer: A design practice to explore for digital product work; verify individual roles.",
+          "evidence_type": "organization_or_career_page",
+          "vacancy_status": "not_checked",
+          "checked_on": "2026-12-09"
+        },
+        {
+          "organization_id": "figma",
+          "name": "Figma",
+          "source": "https://www.figma.com/careers/",
+          "why": "Design Engineer / UX Engineer: A design-tool employer to investigate for design/engineering work; board is a discovery route. Front-End Engineer: Design-tool engineering is a relevant target; no vacancy claim.",
+          "evidence_type": "organization_or_career_page",
+          "vacancy_status": "not_checked",
+          "checked_on": "2026-12-09"
+        }
+      ],
+      "offering_id": "northeastern:spring-2027:35521"
+    },
+    "info-7375-computational-skepticism": {
+      "id": "info-7375-computational-skepticism",
+      "code": "INFO 7375",
+      "title": "Computational Skepticism for AI",
+      "term": "Spring 2027",
+      "crn": "40015",
+      "source": {
+        "status": "instructor_supplied_draft",
+        "locator": "Supplied syllabus: Learning Outcomes, Course Tracks and Assessment Architecture.",
+        "url": null
+      },
+      "skills": [
+        {
+          "skill_id": "info-7375-computational-skepticism:1",
+          "label": "Expose uncertainty and failure so a person can intervene",
+          "locator": "Track 1 / demonstration and validation project",
+          "evidence": "project_emphasis",
+          "why": "The syllabus puts this activity in Track 1, rather than merely listing a related topic."
+        },
+        {
+          "skill_id": "info-7375-computational-skepticism:2",
+          "label": "Evaluate models for bias, uncertainty and competing explanations",
+          "locator": "Track 2 and learning outcomes / validation exercises",
+          "evidence": "planned_practice",
+          "why": "The syllabus puts this activity in Track 2 and learning outcomes, rather than merely listing a related topic."
+        },
+        {
+          "skill_id": "info-7375-computational-skepticism:3",
+          "label": "Check tool-use behavior, failure recovery and human escalation",
+          "locator": "Track 3 / agentic engineering and reliability",
+          "evidence": "project_emphasis",
+          "why": "The syllabus puts this activity in Track 3, rather than merely listing a related topic."
+        }
+      ],
+      "occupations": [
+        {
+          "code": "15-1255.00",
+          "label": "Web and Digital Interface Designers",
+          "source": "https://www.onetonline.org/link/summary/15-1255.00",
+          "why": "Product Designer, Agent Experience: The track focuses on evidence, intervention and human-agent handoffs."
+        },
+        {
+          "code": "15-2051.00",
+          "label": "Data Scientists",
+          "source": "https://www.onetonline.org/link/summary/15-2051.00",
+          "why": "Evaluation Data Analyst: The track measures outcomes across groups and separates real gains from benchmark artifacts."
+        },
+        {
+          "code": "15-1252.00",
+          "label": "Software Developers",
+          "source": "https://www.onetonline.org/link/summary/15-1252.00",
+          "why": "AI Evals Engineer: Tool-use tests, failure detection and recovery align with engineering reliable agent workflows."
+        },
+        {
+          "code": "15-1221.00",
+          "label": "Computer and Information Research Scientists",
+          "source": "https://www.onetonline.org/link/summary/15-1221.00",
+          "why": "Research Engineer, Benchmarking: Experimental design and documented model failures transfer to benchmark research; research experience remains separate."
+        }
+      ],
+      "roles": [
+        {
+          "role_id": "product-designer-agent-experience",
+          "role": "Product Designer, Agent Experience",
+          "track": "Human-Centered Agentic Systems and Transparency",
+          "soc": "15-1255.00",
+          "occupation": "Web and Digital Interface Designers",
+          "why": "The track focuses on evidence, intervention and human-agent handoffs.",
+          "skill_ids": [
+            "info-7375-computational-skepticism:1"
+          ],
+          "organization": {
+            "organization_id": "figma",
+            "name": "Figma",
+            "source": "https://www.figma.com/careers/",
+            "why": "Relevant design-tool employer to explore, not evidence of a matching opening.",
+            "evidence_type": "organization_or_career_page",
+            "vacancy_status": "not_checked",
+            "checked_on": "2026-12-09"
+          },
+          "mapping_status": "candidate_review_required"
+        },
+        {
+          "role_id": "evaluation-data-analyst",
+          "role": "Evaluation Data Analyst",
+          "track": "Statistical and Causal Validation of Agentic Systems",
+          "soc": "15-2051.00",
+          "occupation": "Data Scientists",
+          "why": "The track measures outcomes across groups and separates real gains from benchmark artifacts.",
+          "skill_ids": [
+            "info-7375-computational-skepticism:2"
+          ],
+          "organization": {
+            "organization_id": "anthropic",
+            "name": "Anthropic",
+            "source": "https://job-boards.greenhouse.io/anthropic/jobs/5198255008",
+            "why": "The model-evaluation posting is evidence of adjacent evaluation work, not an analyst opening.",
+            "evidence_type": "example_employer_role_description",
+            "vacancy_status": "not_checked",
+            "checked_on": "2026-12-09"
+          },
+          "mapping_status": "candidate_review_required"
+        },
+        {
+          "role_id": "ai-evals-engineer",
+          "role": "AI Evals Engineer",
+          "track": "Agentic Engineering and Reliability",
+          "soc": "15-1252.00",
+          "occupation": "Software Developers",
+          "why": "Tool-use tests, failure detection and recovery align with engineering reliable agent workflows.",
+          "skill_ids": [
+            "info-7375-computational-skepticism:2",
+            "info-7375-computational-skepticism:3"
+          ],
+          "organization": {
+            "organization_id": "anthropic",
+            "name": "Anthropic",
+            "source": "https://job-boards.greenhouse.io/anthropic/jobs/5198255008",
+            "why": "The role description documents model-evaluation engineering; this snapshot makes no vacancy claim.",
+            "evidence_type": "example_employer_role_description",
+            "vacancy_status": "not_checked",
+            "checked_on": "2026-12-09"
+          },
+          "mapping_status": "candidate_review_required"
+        },
+        {
+          "role_id": "research-engineer-benchmarking",
+          "role": "Research Engineer, Benchmarking",
+          "track": "Statistical and Causal Validation of Agentic Systems",
+          "soc": "15-1221.00",
+          "occupation": "Computer and Information Research Scientists",
+          "why": "Experimental design and documented model failures transfer to benchmark research; research experience remains separate.",
+          "skill_ids": [
+            "info-7375-computational-skepticism:2"
+          ],
+          "organization": {
+            "organization_id": "ai2",
+            "name": "Ai2",
+            "source": "https://allenai.org/careers",
+            "why": "AI research employer and career route to investigate; specific research groups and roles vary.",
+            "evidence_type": "organization_or_career_page",
+            "vacancy_status": "not_checked",
+            "checked_on": "2026-12-09"
+          },
+          "mapping_status": "candidate_review_required"
+        }
+      ],
+      "organizations": [
+        {
+          "organization_id": "figma",
+          "name": "Figma",
+          "source": "https://www.figma.com/careers/",
+          "why": "Product Designer, Agent Experience: Relevant design-tool employer to explore, not evidence of a matching opening.",
+          "evidence_type": "organization_or_career_page",
+          "vacancy_status": "not_checked",
+          "checked_on": "2026-12-09"
+        },
+        {
+          "organization_id": "anthropic",
+          "name": "Anthropic",
+          "source": "https://job-boards.greenhouse.io/anthropic/jobs/5198255008",
+          "why": "Evaluation Data Analyst: The model-evaluation posting is evidence of adjacent evaluation work, not an analyst opening. AI Evals Engineer: The role description documents model-evaluation engineering; this snapshot makes no vacancy claim.",
+          "evidence_type": "example_employer_role_description",
+          "vacancy_status": "not_checked",
+          "checked_on": "2026-12-09"
+        },
+        {
+          "organization_id": "ai2",
+          "name": "Ai2",
+          "source": "https://allenai.org/careers",
+          "why": "Research Engineer, Benchmarking: AI research employer and career route to investigate; specific research groups and roles vary.",
+          "evidence_type": "organization_or_career_page",
+          "vacancy_status": "not_checked",
+          "checked_on": "2026-12-09"
+        }
+      ],
+      "offering_id": "northeastern:spring-2027:40015"
+    },
+    "info-7390-data-sciences-and-architecture": {
+      "id": "info-7390-data-sciences-and-architecture",
+      "code": "INFO 7390",
+      "title": "Advances in Data Sciences and Architecture",
+      "term": "source term unverified",
+      "crn": null,
+      "source": {
+        "status": "instructor_supplied_draft",
+        "locator": "Supplied syllabus: Weeks 4–6, 9, and 11–13; current section not verified.",
+        "url": null
+      },
+      "skills": [
+        {
+          "skill_id": "info-7390-data-sciences-and-architecture:1",
+          "label": "Detect anomalies and validate data improvements",
+          "locator": "Weeks 4–5 / anomaly-detection and data-improvement assignments",
+          "evidence": "assessed",
+          "why": "The syllabus puts this activity in Weeks 4–5, rather than merely listing a related topic."
+        },
+        {
+          "skill_id": "info-7390-data-sciences-and-architecture:2",
+          "label": "Choose and test visual encodings for analytical findings",
+          "locator": "Week 6 / visualization assignment",
+          "evidence": "assessed",
+          "why": "The syllabus puts this activity in Week 6, rather than merely listing a related topic."
+        },
+        {
+          "skill_id": "info-7390-data-sciences-and-architecture:3",
+          "label": "Generate and validate synthetic datasets",
+          "locator": "Week 9 / selected modality assignment",
+          "evidence": "assessed",
+          "why": "The syllabus puts this activity in Week 9, rather than merely listing a related topic."
+        },
+        {
+          "skill_id": "info-7390-data-sciences-and-architecture:4",
+          "label": "Represent confounding and estimate causal effects",
+          "locator": "Weeks 11–12 / DAG and causal estimation assignments",
+          "evidence": "assessed",
+          "why": "The syllabus puts this activity in Weeks 11–12, rather than merely listing a related topic."
+        }
+      ],
+      "occupations": [
+        {
+          "code": "15-2051.00",
+          "label": "Data Scientists",
+          "source": "https://www.onetonline.org/link/summary/15-2051.00",
+          "why": "Applied Data Scientist: Data validation, synthetic-data assessment and causal diagnostics are relevant to applied analysis. Analytics / Data Visualization Specialist: Making data corrections interpretable with appropriate charts supports analytical communication."
+        },
+        {
+          "code": "15-1243.00",
+          "label": "Database Architects",
+          "source": "https://www.onetonline.org/link/summary/15-1243.00",
+          "why": "Data Quality Engineer: Data anomaly detection and validation relate to quality controls; the occupation mapping depends on actual duties."
+        }
+      ],
+      "roles": [
+        {
+          "role_id": "applied-data-scientist",
+          "role": "Applied Data Scientist",
+          "track": null,
+          "soc": "15-2051.00",
+          "occupation": "Data Scientists",
+          "why": "Data validation, synthetic-data assessment and causal diagnostics are relevant to applied analysis.",
+          "skill_ids": [
+            "info-7390-data-sciences-and-architecture:1",
+            "info-7390-data-sciences-and-architecture:3",
+            "info-7390-data-sciences-and-architecture:4"
+          ],
+          "organization": {
+            "organization_id": "broad-institute",
+            "name": "Broad Institute",
+            "source": "https://www.broadinstitute.org/careers/computational-biology-bioinformatics",
+            "why": "Its research data work is documented; biomedical knowledge is a separate requirement to check.",
+            "evidence_type": "organization_or_career_page",
+            "vacancy_status": "not_checked",
+            "checked_on": "2026-12-09"
+          },
+          "mapping_status": "candidate_review_required"
+        },
+        {
+          "role_id": "analytics-data-visualization-specialist",
+          "role": "Analytics / Data Visualization Specialist",
+          "track": null,
+          "soc": "15-2051.00",
+          "occupation": "Data Scientists",
+          "why": "Making data corrections interpretable with appropriate charts supports analytical communication.",
+          "skill_ids": [
+            "info-7390-data-sciences-and-architecture:1",
+            "info-7390-data-sciences-and-architecture:2"
+          ],
+          "organization": {
+            "organization_id": "broad-institute",
+            "name": "Broad Institute",
+            "source": "https://www.broadinstitute.org/careers/computational-biology-bioinformatics",
+            "why": "Research data analysis is a useful lead; verify visualization duties by team.",
+            "evidence_type": "organization_or_career_page",
+            "vacancy_status": "not_checked",
+            "checked_on": "2026-12-09"
+          },
+          "mapping_status": "candidate_review_required"
+        },
+        {
+          "role_id": "data-quality-engineer",
+          "role": "Data Quality Engineer",
+          "track": null,
+          "soc": "15-1243.00",
+          "occupation": "Database Architects",
+          "why": "Data anomaly detection and validation relate to quality controls; the occupation mapping depends on actual duties.",
+          "skill_ids": [
+            "info-7390-data-sciences-and-architecture:1",
+            "info-7390-data-sciences-and-architecture:3"
+          ],
+          "organization": {
+            "organization_id": "databricks",
+            "name": "Databricks",
+            "source": "https://www.databricks.com/company/careers/engineering---pipeline/staff-software-engineer-data-platform-7652016002",
+            "why": "The platform listing gives adjacent data engineering evidence; staff level is not a fit assumption.",
+            "evidence_type": "example_employer_role_description",
+            "vacancy_status": "not_checked",
+            "checked_on": "2026-12-09"
+          },
+          "mapping_status": "candidate_review_required"
+        }
+      ],
+      "organizations": [
+        {
+          "organization_id": "broad-institute",
+          "name": "Broad Institute",
+          "source": "https://www.broadinstitute.org/careers/computational-biology-bioinformatics",
+          "why": "Applied Data Scientist: Its research data work is documented; biomedical knowledge is a separate requirement to check. Analytics / Data Visualization Specialist: Research data analysis is a useful lead; verify visualization duties by team.",
+          "evidence_type": "organization_or_career_page",
+          "vacancy_status": "not_checked",
+          "checked_on": "2026-12-09"
+        },
+        {
+          "organization_id": "databricks",
+          "name": "Databricks",
+          "source": "https://www.databricks.com/company/careers/engineering---pipeline/staff-software-engineer-data-platform-7652016002",
+          "why": "Data Quality Engineer: The platform listing gives adjacent data engineering evidence; staff level is not a fit assumption.",
+          "evidence_type": "example_employer_role_description",
+          "vacancy_status": "not_checked",
+          "checked_on": "2026-12-09"
+        }
+      ],
+      "offering_id": null
+    },
+    "csye-7374-introduction-to-agentic-ai": {
+      "id": "csye-7374-introduction-to-agentic-ai",
+      "code": "CSYE 7374",
+      "title": "Introduction to Agentic AI",
+      "term": "Fall 2026",
+      "crn": "22638",
+      "source": {
+        "status": "verified_section",
+        "locator": "Newton CRN 22638; pre-existing Fall pilot coded units on syllabus pages 3–4.",
+        "url": "http://newton.neu.edu:8080/syllabusrepo/22638.pdf"
+      },
+      "skills": [
+        {
+          "skill_id": "csye-7374-introduction-to-agentic-ai:1",
+          "label": "Wrap bounded Python functions as agent tools",
+          "locator": "p. 3 / coded unit 22638-41",
+          "evidence": "planned_practice",
+          "why": "The syllabus puts this activity in p. 3, rather than merely listing a related topic."
+        },
+        {
+          "skill_id": "csye-7374-introduction-to-agentic-ai:2",
+          "label": "Build a planner-executor loop with checkpoints",
+          "locator": "p. 3 / coded unit 22638-47",
+          "evidence": "planned_practice",
+          "why": "The syllabus puts this activity in p. 3, rather than merely listing a related topic."
+        },
+        {
+          "skill_id": "csye-7374-introduction-to-agentic-ai:3",
+          "label": "Evaluate an agent using a test harness and trace records",
+          "locator": "p. 4 / coded unit 22638-55",
+          "evidence": "planned_practice",
+          "why": "The syllabus puts this activity in p. 4, rather than merely listing a related topic."
+        }
+      ],
+      "occupations": [
+        {
+          "code": "15-1252.00",
+          "label": "Software Developers",
+          "source": "https://www.onetonline.org/link/summary/15-1252.00",
+          "why": "AI Agent Engineer: Tool use and checkpoints are foundational to building bounded agent workflows. AI Evals Engineer: Building an evaluation harness over traces aligns with evaluation tooling."
+        }
+      ],
+      "roles": [
+        {
+          "role_id": "ai-agent-engineer",
+          "role": "AI Agent Engineer",
+          "track": null,
+          "soc": "15-1252.00",
+          "occupation": "Software Developers",
+          "why": "Tool use and checkpoints are foundational to building bounded agent workflows.",
+          "skill_ids": [
+            "csye-7374-introduction-to-agentic-ai:1",
+            "csye-7374-introduction-to-agentic-ai:2"
+          ],
+          "organization": {
+            "organization_id": "anthropic",
+            "name": "Anthropic",
+            "source": "https://job-boards.greenhouse.io/anthropic/jobs/5442680008",
+            "why": "A multi-agent engineering example; staff seniority is explicitly not implied.",
+            "evidence_type": "example_employer_role_description",
+            "vacancy_status": "not_checked",
+            "checked_on": "2026-12-09"
+          },
+          "mapping_status": "candidate_review_required"
+        },
+        {
+          "role_id": "ai-evals-engineer",
+          "role": "AI Evals Engineer",
+          "track": null,
+          "soc": "15-1252.00",
+          "occupation": "Software Developers",
+          "why": "Building an evaluation harness over traces aligns with evaluation tooling.",
+          "skill_ids": [
+            "csye-7374-introduction-to-agentic-ai:3"
+          ],
+          "organization": {
+            "organization_id": "anthropic",
+            "name": "Anthropic",
+            "source": "https://job-boards.greenhouse.io/anthropic/jobs/5198255008",
+            "why": "Employer description gives an example of evaluation engineering work.",
+            "evidence_type": "example_employer_role_description",
+            "vacancy_status": "not_checked",
+            "checked_on": "2026-12-09"
+          },
+          "mapping_status": "candidate_review_required"
+        }
+      ],
+      "organizations": [
+        {
+          "organization_id": "anthropic",
+          "name": "Anthropic",
+          "source": "https://job-boards.greenhouse.io/anthropic/jobs/5198255008",
+          "why": "AI Agent Engineer: A multi-agent engineering example; staff seniority is explicitly not implied. AI Evals Engineer: Employer description gives an example of evaluation engineering work.",
+          "evidence_type": "example_employer_role_description",
+          "vacancy_status": "not_checked",
+          "checked_on": "2026-12-09"
+        }
+      ],
+      "offering_id": "northeastern:fall-2026:22638"
+    }
+  },
+  "course_ids_by_role": {
+    "brand-designer": [
+      {
+        "course_id": "info-7375-design-engineering",
+        "soc": "27-1024.00",
+        "occupation": "Graphic Designers",
+        "track": "Creative",
+        "status": "candidate_review_required"
+      }
+    ],
+    "product-designer-ux-designer": [
+      {
+        "course_id": "info-7375-design-engineering",
+        "soc": "15-1255.00",
+        "occupation": "Web and Digital Interface Designers",
+        "track": "Creative",
+        "status": "candidate_review_required"
+      }
+    ],
+    "design-engineer-ux-engineer": [
+      {
+        "course_id": "info-7375-design-engineering",
+        "soc": "15-1255.00",
+        "occupation": "Web and Digital Interface Designers",
+        "track": "Creative Engineer",
+        "status": "candidate_review_required"
+      }
+    ],
+    "front-end-engineer": [
+      {
+        "course_id": "info-7375-design-engineering",
+        "soc": "15-1252.00",
+        "occupation": "Software Developers",
+        "track": "Engineer",
+        "status": "candidate_review_required"
+      }
+    ],
+    "product-designer-agent-experience": [
+      {
+        "course_id": "info-7375-computational-skepticism",
+        "soc": "15-1255.00",
+        "occupation": "Web and Digital Interface Designers",
+        "track": "Human-Centered Agentic Systems and Transparency",
+        "status": "candidate_review_required"
+      }
+    ],
+    "evaluation-data-analyst": [
+      {
+        "course_id": "info-7375-computational-skepticism",
+        "soc": "15-2051.00",
+        "occupation": "Data Scientists",
+        "track": "Statistical and Causal Validation of Agentic Systems",
+        "status": "candidate_review_required"
+      }
+    ],
+    "ai-evals-engineer": [
+      {
+        "course_id": "info-7375-computational-skepticism",
+        "soc": "15-1252.00",
+        "occupation": "Software Developers",
+        "track": "Agentic Engineering and Reliability",
+        "status": "candidate_review_required"
+      },
+      {
+        "course_id": "csye-7374-introduction-to-agentic-ai",
+        "soc": "15-1252.00",
+        "occupation": "Software Developers",
+        "track": null,
+        "status": "candidate_review_required"
+      }
+    ],
+    "research-engineer-benchmarking": [
+      {
+        "course_id": "info-7375-computational-skepticism",
+        "soc": "15-1221.00",
+        "occupation": "Computer and Information Research Scientists",
+        "track": "Statistical and Causal Validation of Agentic Systems",
+        "status": "candidate_review_required"
+      }
+    ],
+    "applied-data-scientist": [
+      {
+        "course_id": "info-7390-data-sciences-and-architecture",
+        "soc": "15-2051.00",
+        "occupation": "Data Scientists",
+        "track": null,
+        "status": "candidate_review_required"
+      }
+    ],
+    "analytics-data-visualization-specialist": [
+      {
+        "course_id": "info-7390-data-sciences-and-architecture",
+        "soc": "15-2051.00",
+        "occupation": "Data Scientists",
+        "track": null,
+        "status": "candidate_review_required"
+      }
+    ],
+    "data-quality-engineer": [
+      {
+        "course_id": "info-7390-data-sciences-and-architecture",
+        "soc": "15-1243.00",
+        "occupation": "Database Architects",
+        "track": null,
+        "status": "candidate_review_required"
+      }
+    ],
+    "ai-agent-engineer": [
+      {
+        "course_id": "csye-7374-introduction-to-agentic-ai",
+        "soc": "15-1252.00",
+        "occupation": "Software Developers",
+        "track": null,
+        "status": "candidate_review_required"
+      }
+    ]
+  }
+}
