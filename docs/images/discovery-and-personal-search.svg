@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 550" width="1240" height="550" role="img" aria-labelledby="title desc">
-<title id="title">One dataset handoff, two different jobs</title><desc id="desc">Public discovery data crosses from Jobs MCP to personal AI Jobs. Personal data stays on the user&#x27;s side.</desc>
+<title id="title">Discover the work. Then find openings.</title><desc id="desc">Jobs MCP helps you discover occupations and roles. AI Jobs Skills searches live boards for specific openings. Personal evidence stays in your workspace.</desc>
 <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 10 5 0 10z" fill="#405266"/></marker></defs>
 <rect x="0" y="0" width="1240" height="550" rx="23" fill="#F7F9F8" stroke="#CBD8D7"/>
 <text x="34" y="37" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#135E58">HOW IT WORKS  /  01</text>
-<text x="34" y="79" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" fill="#162635">One dataset handoff, two different jobs</text>
+<text x="34" y="79" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700" fill="#162635">Discover the work. Then find openings.</text>
 <rect x="34" y="108" width="560" height="372" rx="18" fill="#FFFFFF" stroke="#CBD8D7"/>
 <rect x="723" y="108" width="483" height="372" rx="18" fill="#FFFFFF" stroke="#CBD8D7"/>
 <rect x="48" y="122" width="116" height="28" rx="14" fill="#135E58" stroke="none"/>
@@ -22,8 +22,8 @@
 <rect x="328" y="211" width="34" height="28" rx="14" fill="#274A7B" stroke="none"/>
 <text x="345.0" y="230" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">02</text>
 <text x="371" y="231" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#162635">Occupations &amp; roles</text>
-<text x="330" y="262" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#405266">Duties, work breakdowns,</text>
-<text x="330" y="284" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#405266">skills and common job titles</text>
+<text x="330" y="262" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#405266">Software Developer →</text>
+<text x="330" y="284" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#405266">React Developer</text>
 <rect x="48" y="328" width="256" height="114" rx="13" fill="#FFF2D9" stroke="none"/>
 <rect x="60" y="340" width="34" height="28" rx="14" fill="#855011" stroke="none"/>
 <text x="77.0" y="359" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">03</text>
@@ -43,8 +43,8 @@
 <text x="780" y="249" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#405266">Use your résumé and goals locally.</text>
 <rect x="738" y="272" width="31" height="28" rx="14" fill="#4B386F" stroke="none"/>
 <text x="753.5" y="291" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">B</text>
-<text x="780" y="288" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#162635">Fetch and filter fresh postings</text>
-<text x="780" y="311" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#405266">Check the boards you choose.</text>
+<text x="780" y="288" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#162635">Fetch live job listings</text>
+<text x="780" y="311" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#405266">Check chosen boards for target roles.</text>
 <rect x="738" y="334" width="31" height="28" rx="14" fill="#4B386F" stroke="none"/>
 <text x="753.5" y="353" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">C</text>
 <text x="780" y="350" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#162635">Save and send results</text>
@@ -59,5 +59,5 @@
 <text x="659" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#405266">Public context</text>
 <text x="659" y="326" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#405266">only</text>
 <rect x="34" y="493" width="1172" height="39" rx="10" fill="#E6F3EE" stroke="none"/>
-<text x="54" y="519" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#135E58">Your résumé, saved targets, personal postings and gap report stay on your side.</text>
+<text x="54" y="519" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#135E58">Your résumé, saved targets, job listings and gap report stay on your side.</text>
 </svg>

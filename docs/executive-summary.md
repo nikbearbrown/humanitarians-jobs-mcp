@@ -3,13 +3,23 @@
 **Humanitarians Jobs MCP hands your AI a vetted slice of data so you can decide what work to pursue, where to look, and what to learn next.** It helps you:
 
 1. **Discover organizations.** Find companies, research labs, universities, nonprofits, and other potential employers you didn't know about. See what they do, why they match, what historical H‑1B evidence is available, and where they recruit.
-2. **Discover occupations and roles.** Learn what roles exist and what people actually do in them. See the duties, skills, and breakdown of work from Shape of Work where the evidence supports it.
+2. **Discover occupations and roles.** Start with a career such as Software Developer, then explore roles such as React Developer. See what people actually do, the skills involved, and the breakdown of work from [A New Shape for Work](https://github.com/nikbearbrown/a-new-shape-for-work/tree/main/research-data) where the evidence supports it.
 3. **Discover courses.** Find courses that teach or assess the skills you want, including options at your institution where coverage exists.
 4. **Run a private gap analysis.** Use the public work and skill evidence to compare a target role with your own history. Your AI does the comparison; the MCP never gets your résumé or gap report.
 
-![The Jobs MCP returns public organization, role and course context and capability evidence. The personal AI Jobs skill combines it with private career evidence, checks live boards, filters postings, and can send a digest.](images/discovery-and-personal-search.svg)
+### Occupation → role → job listing
 
-**AI Jobs does the day-to-day search.** In your own Claude, Codex, or other AI workspace, turn approved recruiting links into a private watchlist. Fetch fresh postings from supported boards, then narrow them by role, reported requirements and your preferences. Your AI can explain which postings look like a fit and why, or flag what it still can't verify. Save the shortlist in your workspace or private repository and opt into a digest to Slack, Discord, or email. Use your own assistant and compute; the MCP is not the collector and does not send alerts.
+| Term | Example | Where you find it |
+| --- | --- | --- |
+| **Occupation:** a broad career category | **Software Developer** | Jobs MCP |
+| **Role:** a specialization or kind of work within an occupation | **React Developer** | Jobs MCP |
+| **Job (job listing):** one specific opening advertised by an employer | **React Developer at a particular employer**, with its own location, requirements, and application link | AI Jobs Skills, fetched from the live board |
+
+One occupation can lead to many roles, and many employers can advertise openings for the same role. The MCP gives you the occupation and role profiles, common title variants, and sourced leads on where employers recruit. It does **not** list current openings. **AI Jobs Skills takes the occupations or roles you choose and searches live job boards for the actual listings.** For example, if you choose React Developer, it can look for titles such as React Developer and Frontend Engineer on your chosen boards; check the ad itself for React and the stated requirements before calling it a match.
+
+![Jobs MCP lets you explore an occupation such as Software Developer and a role such as React Developer. AI Jobs Skills checks live boards for specific openings.](images/discovery-and-personal-search.svg)
+
+**AI Jobs does the day-to-day search.** In your own Claude, Codex, or other AI workspace, turn approved recruiting links into a private watchlist. Fetch fresh listings from supported boards for the occupations or roles you picked, then narrow them by stated requirements and your preferences. Your AI can explain which postings look like a fit and why, or flag what it still can't verify. Save the shortlist in your workspace or private repository and opt into a digest to Slack, Discord, or email. Use your own assistant and compute; the MCP is not the collector and does not send alerts.
 
 ![A robotics search goes from an evidence-backed lab lead and a role profile to a private skill check, checked job listings, and an optional digest.](images/from-discovery-to-digest.svg)
 

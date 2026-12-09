@@ -37,9 +37,9 @@ class Drawing:
         return "\n".join(self.p+["</svg>"])+"\n"
 
 def overview():
-    d=Drawing(550,"One dataset handoff, two different jobs",
-              "Public discovery data crosses from Jobs MCP to personal AI Jobs. Personal data stays on the user's side.")
-    d.header("HOW IT WORKS  /  01","One dataset handoff, two different jobs")
+    d=Drawing(550,"Discover the work. Then find openings.",
+              "Jobs MCP helps you discover occupations and roles. AI Jobs Skills searches live boards for specific openings. Personal evidence stays in your workspace.")
+    d.header("HOW IT WORKS  /  01","Discover the work. Then find openings.")
     d.box(34,108,560,372,WHITE,STROKE,18)
     d.box(723,108,483,372,WHITE,STROKE,18)
     d.pill(48,122,116,"JOBS MCP",TEAL)
@@ -47,13 +47,13 @@ def overview():
     d.text(48,179,"Returns a vetted slice of public data",22,INK,700)
     d.text(737,179,"Runs the search in your workspace",22,INK,700)
     d.data_card(48,199,"01","Organizations",["What they do, who recruits,","and historical H-1B evidence"],TEAL_PALE,TEAL)
-    d.data_card(316,199,"02","Occupations & roles",["Duties, work breakdowns,","skills and common job titles"],BLUE_PALE,BLUE)
+    d.data_card(316,199,"02","Occupations & roles",["Software Developer →","React Developer"],BLUE_PALE,BLUE)
     d.data_card(48,328,"03","Courses",["What they teach or assess,","with catalog or syllabus links"],AMBER_PALE,AMBER)
     d.data_card(316,328,"04","Gap-analysis inputs",["Public capability evidence","for a private comparison"],PLUM_PALE,PLUM)
     d.text(48,465,"Source links, check dates, and coverage",16,TEAL,700)
     for y, n, title, sub in [
         (201,"A","Compare with your evidence","Use your résumé and goals locally."),
-        (263,"B","Fetch and filter fresh postings","Check the boards you choose."),
+        (263,"B","Fetch live job listings","Check chosen boards for target roles."),
         (325,"C","Save and send results","Keep a private list; opt into a digest."),
         (387,"D","Prepare application materials","Tailor your résumé; draft a cover letter.")
     ]:
@@ -66,7 +66,7 @@ def overview():
     d.text(659,307,"Public context",14,MUTED,400,"middle")
     d.text(659,326,"only",14,MUTED,400,"middle")
     d.box(34,493,1172,39,TEAL_PALE,rx=10)
-    d.text(54,519,"Your résumé, saved targets, personal postings and gap report stay on your side.",17,TEAL,700)
+    d.text(54,519,"Your résumé, saved targets, job listings and gap report stay on your side.",17,TEAL,700)
     return d.result()
 
 def example():

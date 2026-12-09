@@ -23,13 +23,13 @@ The [Dec. 9 AI Jobs probe](https://github.com/nikbearbrown/ai-jobs/blob/329fbcf7
 
 ## 2. Occupation and role discovery
 
-**Question:** “What kinds of robotics work exist, and what would I actually do all day?”
+**Question:** “I want to work as a software developer. What roles could I pursue, and what would I actually do in each?”
 
-An **occupation** is a recognized career category, a **role** is a specialty or recurring pattern of work within or across occupations, and a **posting** is one employer's ad. Preserve alternate titles and ambiguous occupation mappings. Search can find Backend Developer and Mobile Developer without pretending they do identical work because both map to Software Developers.
+Use three distinct levels: **occupation** (Software Developer), **role** (React Developer), and **job listing** (one employer’s specific React Developer opening). A role can map to more than one occupation, and employers use different titles for similar work. Preserve alternate titles and uncertain mappings. The MCP returns only occupation and role profiles, plus supporting public context. The [AI Jobs Skills companion](https://github.com/nikbearbrown/ai-jobs/blob/main/docs/personal-job-search.md) uses the chosen profiles and recruiting routes to search live boards, inspect the current postings, and return matching job listings.
 
 Return a plain-language breakdown of duties, tasks, work activities, knowledge, skills and abilities. Use [A New Shape for Work](https://github.com/nikbearbrown/a-new-shape-for-work/tree/main/research-data) to show how work differs across activities such as building, deliberating, verifying or sustaining, where the source and method support it. Return source, method, unit, scope, release and coverage. A weighted task share is not measured time spent. A source at occupation level stays an occupation benchmark. A role breakdown requires role-specific evidence; AI exposure for a role is derived from evidence about the capabilities its work requires. Unknown and measured zero are different.
 
-**Worked example (fictional):** A Robotics Controls Engineer designs feedback logic, tests stability, diagnoses sensor problems and validates behavior on hardware. The role may overlap with software and electrical occupations. Show the tasks and what supports each mapping. An AI coding result may inform part of the skill profile; it doesn't establish that AI can sign off on a physical robot's behavior.
+**Worked example (illustrative):** Start at Software Developer. Discover React Developer as a role that can involve building components, managing state, and testing interfaces. Compare it with Backend Developer. Choose React Developer and pass it to AI Jobs Skills along with your approved boards. The skill can search for React Developer and Frontend Engineer titles and check whether the live ad actually calls for React. Its output is a link to a specific listing; the MCP’s output is a description of the work and the evidence behind it.
 
 ## 3. Course discovery
 

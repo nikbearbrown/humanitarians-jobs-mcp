@@ -6,7 +6,9 @@
 
 The **Jobs MCP hands your AI vetted discovery data** about organizations, occupations and roles, courses, and capabilities you can check against your own experience. The **AI Jobs skill uses that context on your side** to run a personal search: fetch fresh postings from the boards you choose, narrow the results, prepare application materials from your own evidence, and send the updates you opt into.
 
-![Jobs MCP returns public discovery data. Your AI Jobs skill compares privately, collects postings, and delivers results.](docs/images/discovery-and-personal-search.svg)
+**Occupation → role → job listing:** Software Developer is an occupation. React Developer is a role. One employer’s advertised React Developer opening is a job listing. **Jobs MCP helps you discover occupations and roles. AI Jobs Skills searches live boards for actual listings that match those targets.** The MCP does not list current openings.
+
+![Jobs MCP helps you discover occupations and roles. Your AI Jobs skill checks live boards for specific openings.](docs/images/discovery-and-personal-search.svg)
 
 See the [full executive summary, example, and current skill capabilities](docs/humanitarians-jobs-mcp.md#executive-summary). The organization-first MCP is proposed, not deployed; the companion works with manually chosen board leads today.
 
@@ -26,11 +28,11 @@ Your résumé, desired targets, watchlists, results and gap analysis stay in you
 
 ## Data model prototype
 
-[Database Designer source trial](prototype/data-model/README.md): real jobs, employer rows, O*NET role traits and occupational AI exposure; SQLite only, not deployed.
+[Database Designer source trial](prototype/data-model/README.md): historical job-posting snapshots, employer rows, O*NET occupation traits and occupational AI exposure; SQLite only, not deployed.
 
 ## Jobs and companies schema
 
-![One archetypal job role can classify many individual ads.](prototype/jobs-schema/01-jobs-and-postings.svg)
+![One role can classify many individual job listings.](prototype/jobs-schema/01-jobs-and-postings.svg)
 
 [See all ten diagrams and their worked examples](prototype/jobs-schema/). Some diagrams document the tested [SQLite schema](prototype/jobs-schema/schema.sql); the rest show the planned education and course map, skills-gap analysis, private workflow, and end-to-end career discovery. This is not a live D1 deployment.
 
