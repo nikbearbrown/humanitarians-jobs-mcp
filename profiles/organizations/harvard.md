@@ -26,3 +26,13 @@ University research including HBS data science and applied-AI analysis.
 - [Predoctoral Researcher](../roles/predoctoral-researcher.md): [Employer source](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017316684-research-associate-data-science-and-ai-for-leaders-division-of-research-and-faculty-development) · adjacent employer role · checked 2026-12-10.
 
 A board route identifies where to look, not necessarily the legal employer. Recheck any individual listing at the source.
+
+## Entry relationships
+
+**Entry type:** organization. **Class:** university.
+
+**Related roles:** [Predoctoral Researcher](../roles/predoctoral-researcher.md), [Research Software Engineer](../roles/research-software-engineer.md).
+
+No workforce-wide capability or AI exposure profile is established here.
+
+An organization is not a type of role. Use a documented work, recruiting, or affiliation link rather than a hypernym or an unverified legal-employer match.

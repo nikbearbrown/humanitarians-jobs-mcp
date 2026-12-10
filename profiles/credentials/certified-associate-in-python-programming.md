@@ -17,3 +17,9 @@ Check the issuer’s exam scope; distinguish an actual award from study or cours
 - [Irreducibly Human Work Lexicon entry](https://github.com/nikbearbrown/irreducibly-human-work-lexicon/blob/main/entries/certified-associate-in-python-programming.json) · key \`certified-associate-in-python-programming\` · Lexicon status: **machine-drafted**.
 - The source Lexicon uses “Certified Associate in Python Programming”; the issuer uses the name in this page heading.
 - [Official issuer](https://pythoninstitute.org/pcap) · checked December 10, 2026. Issuer scope is not an employer requirement or proof that any person earned it.
+
+## Lexical relationships and use
+
+**Classification:** Credential: an award or certification with a stated scope.
+
+**Assesses or teaches:** [Programming](../skills/programming.md). This is an exam-based certification, not a degree. See the issuer for assessment scope; no universal role requirement has been identified.

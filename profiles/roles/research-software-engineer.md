@@ -44,3 +44,15 @@ These are organization discovery leads, not verified vacancies, sponsorship evid
 **7 historical title candidates across 3 distinct board-company keys.** The November 22, 2026 snapshot was screened by title. This is not a current vacancy count, demand estimate, or required-skill count.
 
 Individual duties for those archived candidates have not been reviewed in this pilot.
+
+## Lexical and career relationships
+
+| Relationship | Entry or evidence |
+| --- | --- |
+| Broader occupation | [Software Developers](../occupations/15-1252.00.md) is the broader occupation in this defined sense. Other title usages must be checked by duties. |
+| Skill, knowledge, ability examples | [Programming](../skills/programming.md); [Statistics](../knowledge/statistics.md); [Problem Sensitivity](../abilities/problem-sensitivity.md). |
+| Observable use | Identify a reproducibility failure, write a test, and separate noise from a real result. |
+| Degrees and certifications | [Computer Science bachelor’s degree](https://github.com/nikbearbrown/irreducibly-human-work-lexicon/blob/main/entries/bachelor-s-in-computer-science.json) is a related training path. [BLS describes typical entry education for the broader Software Developers occupation](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm), not a requirement for this specialty or posting. [PCAP](../credentials/certified-associate-in-python-programming.md) illustrates one way to document Python knowledge; no employer in this entry is shown to require it. |
+| Shape of Work | See the occupation baseline already shown above. |
+
+The capabilities above are examples of how this specialty can use a concept, not a list of verified employer requirements. See the employer evidence separately. The dictionary sense and the employer's posting title are not interchangeable.

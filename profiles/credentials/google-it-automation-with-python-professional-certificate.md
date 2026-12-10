@@ -16,3 +16,9 @@ Check the issuer’s program and the holder’s completion evidence; do not trea
 
 - [Irreducibly Human Work Lexicon entry](https://github.com/nikbearbrown/irreducibly-human-work-lexicon/blob/main/entries/google-it-automation-with-python-professional-certificate.json) · key \`google-it-automation-with-python-professional-certificate\` · Lexicon status: **machine-drafted**.
 - [Official issuer](https://grow.google/certificates/it-automation-python/) · checked December 10, 2026. Issuer scope is not an employer requirement or proof that any person earned it.
+
+## Lexical relationships and use
+
+**Classification:** Credential: an award or certification with a stated scope.
+
+**Assesses or teaches:** [Programming](../skills/programming.md). This is a course-based professional certificate, not a degree or a professional license. See the issuer for completion scope.

@@ -24,3 +24,13 @@ No role-count match in this pilot. This is not evidence that the organization hi
 - [Predoctoral Researcher](../roles/predoctoral-researcher.md): [Employer source](https://job-boards.greenhouse.io/thealleninstitute/jobs/8054878) · direct role text · checked 2026-12-10.
 
 A board route identifies where to look, not necessarily the legal employer. Recheck any individual listing at the source.
+
+## Entry relationships
+
+**Entry type:** organization. **Class:** nonprofit research institute.
+
+**Related roles:** [Predoctoral Researcher](../roles/predoctoral-researcher.md).
+
+**Role-specific signals from the sources above:** collaborate on open language-model research. These are not requirements across the organization.
+
+An organization is not a type of role. Use a documented work, recruiting, or affiliation link rather than a hypernym or an unverified legal-employer match.

@@ -24,3 +24,13 @@ No role-count match in this pilot. This is not evidence that the organization hi
 - [Embedded Systems Research Technician](../roles/embedded-research-technician.md): [Employer source](https://jobs.tufts.edu/jobs/26831?lang=en-us) · indexed employer description · checked 2026-12-10.
 
 A board route identifies where to look, not necessarily the legal employer. Recheck any individual listing at the source.
+
+## Entry relationships
+
+**Entry type:** organization. **Class:** university lab. **Organizational parent/context:** Tufts University; this is not a verified employing legal entity.
+
+**Related roles:** [Embedded Systems Research Technician](../roles/embedded-research-technician.md).
+
+**Role-specific signals from the sources above:** PCB design; design and debug sensor electronics. These are not requirements across the organization.
+
+An organization is not a type of role. Use a documented work, recruiting, or affiliation link rather than a hypernym or an unverified legal-employer match.

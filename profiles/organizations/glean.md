@@ -24,3 +24,13 @@ No role-count match in this pilot. This is not evidence that the organization hi
 - [AI Evaluations Engineer](../roles/ai-evaluations-engineer.md): [Employer source](https://job-boards.greenhouse.io/gleanwork/jobs/4746908005) · direct role text · checked 2026-12-10.
 
 A board route identifies where to look, not necessarily the legal employer. Recheck any individual listing at the source.
+
+## Entry relationships
+
+**Entry type:** organization. **Class:** company.
+
+**Related roles:** [AI Evaluations Engineer](../roles/ai-evaluations-engineer.md).
+
+**Role-specific signals from the sources above:** build evaluation dashboards; build experiment pipelines; capture and replay traces. These are not requirements across the organization.
+
+An organization is not a type of role. Use a documented work, recruiting, or affiliation link rather than a hypernym or an unverified legal-employer match.

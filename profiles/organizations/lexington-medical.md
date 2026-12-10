@@ -24,3 +24,13 @@ No role-count match in this pilot. This is not evidence that the organization hi
 - [Embedded Software Engineer](../roles/embedded-software-engineer.md): [Employer source](https://job-boards.greenhouse.io/lexingtonmedical/jobs/5419363008) · partial form only · checked 2026-12-10.
 
 A board route identifies where to look, not necessarily the legal employer. Recheck any individual listing at the source.
+
+## Entry relationships
+
+**Entry type:** organization. **Class:** company.
+
+**Related roles:** [Embedded Software Engineer](../roles/embedded-software-engineer.md).
+
+No workforce-wide capability or AI exposure profile is established here.
+
+An organization is not a type of role. Use a documented work, recruiting, or affiliation link rather than a hypernym or an unverified legal-employer match.

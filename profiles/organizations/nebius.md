@@ -27,3 +27,13 @@ AI infrastructure; search-evaluation lead needs a current direct posting check.
 - [Evaluation Data Analyst, Agentic Search](../roles/evaluation-data-analyst.md): [Employer source](https://careers.nebius.com/job?gh_jid=5027589101) · search index and generic redirect · checked 2026-12-10.
 
 A board route identifies where to look, not necessarily the legal employer. Recheck any individual listing at the source.
+
+## Entry relationships
+
+**Entry type:** organization. **Class:** company.
+
+**Related roles:** [Embedded Software Engineer](../roles/embedded-software-engineer.md), [Evaluation Data Analyst, Agentic Search](../roles/evaluation-data-analyst.md).
+
+No workforce-wide capability or AI exposure profile is established here.
+
+An organization is not a type of role. Use a documented work, recruiting, or affiliation link rather than a hypernym or an unverified legal-employer match.

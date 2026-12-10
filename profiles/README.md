@@ -4,7 +4,7 @@ Review **19 organizations, 13 roles, 8 occupations, and 8 dictionary entries**. 
 
 Start with [Anthropic](organizations/anthropic.md), [AI Evaluations Engineer](roles/ai-evaluations-engineer.md), [Software Developers](occupations/15-1252.00.md), and [Critical Thinking](skills/critical-thinking.md). Compare them with the [editable Figma review file](https://www.figma.com/design/9cwX9uUS7ur1xoDAo6TKqY).
 
-[Design and evidence notes](design-notes.md) · [Source rights](../docs/data-rights.md)
+[Entry format](entry-format.md) · [Design and evidence notes](design-notes.md) · [Source rights](../docs/data-rights.md)
 
 ## Organizations
 
