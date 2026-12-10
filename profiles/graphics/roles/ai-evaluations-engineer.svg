@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 298" role="img" aria-labelledby="title description">
+<title id="title">Where these titles appeared</title><desc id="description">Selected matched organizations · Nov 22 archive · not the whole market; LangChain: 10; ServiceNow: 8; OpenAI: 3; Anthropic: 2</desc>
+<g font-family="Arial, sans-serif">
+<rect width="940" height="298" rx="18" fill="#eef5ef"/>
+<text x="28" y="36" font-size="23" fill="#203430" font-weight="700">Where these titles appeared</text>
+<text x="28" y="61" font-size="14" fill="#203430" font-weight="400">Selected matched organizations · Nov 22 archive · not the whole market</text>
+<text x="28" y="102" font-size="14" fill="#203430" font-weight="700">LangChain</text>
+<path d="M 356 97 H 793" stroke="#8aa69b" />
+<circle cx="793.00" cy="97" r="6" fill="#116658"/>
+<text x="825" y="102" font-size="16" fill="#203430" font-weight="700">10</text>
+<text x="28" y="147" font-size="14" fill="#203430" font-weight="700">ServiceNow</text>
+<path d="M 356 142 H 793" stroke="#8aa69b" />
+<circle cx="705.60" cy="142" r="6" fill="#116658"/>
+<text x="825" y="147" font-size="16" fill="#203430" font-weight="700">8</text>
+<text x="28" y="192" font-size="14" fill="#203430" font-weight="700">OpenAI</text>
+<path d="M 356 187 H 793" stroke="#8aa69b" />
+<circle cx="487.10" cy="187" r="6" fill="#116658"/>
+<text x="825" y="192" font-size="16" fill="#203430" font-weight="700">3</text>
+<text x="28" y="237" font-size="14" fill="#203430" font-weight="700">Anthropic</text>
+<path d="M 356 232 H 793" stroke="#8aa69b" />
+<circle cx="443.40" cy="232" r="6" fill="#116658"/>
+<text x="825" y="237" font-size="16" fill="#203430" font-weight="700">2</text>
+<text x="356" y="285" font-size="12" fill="#203430" font-weight="400">0</text>
+<text x="775" y="285" font-size="12" fill="#203430" font-weight="400">10</text>
+</g></svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 208" role="img" aria-labelledby="title description">
+<title id="title">What the concept covers</title><desc id="description">Definition and example are separate; neither is evidence of an individual’s proficiency.; Entry type: Knowledge; Reason from data: Describe uncertainty and what the sample supports</desc>
+<g font-family="Arial, sans-serif">
+<rect width="940" height="208" rx="18" fill="#eef5ef"/>
+<text x="28" y="36" font-size="23" fill="#203430" font-weight="700">What the concept covers</text>
+<text x="28" y="61" font-size="14" fill="#203430" font-weight="400">Definition and example are separate; neither is evidence of an individual’s proficiency.</text>
+<text x="28" y="102" font-size="14" fill="#203430" font-weight="700">Entry type</text>
+<text x="356" y="102" font-size="14" fill="#28564d" font-weight="400">Knowledge</text>
+<text x="28" y="147" font-size="14" fill="#203430" font-weight="700">Reason from data</text>
+<text x="356" y="147" font-size="14" fill="#28564d" font-weight="400">Describe uncertainty and what the sample supports</text>
+</g></svg>

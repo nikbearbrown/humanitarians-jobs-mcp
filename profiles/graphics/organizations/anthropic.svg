@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 253" role="img" aria-labelledby="title description">
+<title id="title">Role titles observed in the archive</title><desc id="description">Nov 22, 2026 · distinct IDs within each role rule · not current openings; AI Evaluations Engineer: 2; Interpretability Research Engineer: 2; AI Software Engineer: 1</desc>
+<g font-family="Arial, sans-serif">
+<rect width="940" height="253" rx="18" fill="#eef5ef"/>
+<text x="28" y="36" font-size="23" fill="#203430" font-weight="700">Role titles observed in the archive</text>
+<text x="28" y="61" font-size="14" fill="#203430" font-weight="400">Nov 22, 2026 · distinct IDs within each role rule · not current openings</text>
+<text x="28" y="102" font-size="14" fill="#203430" font-weight="700">AI Evaluations Engineer</text>
+<path d="M 356 97 H 793" stroke="#8aa69b" />
+<circle cx="530.80" cy="97" r="6" fill="#116658"/>
+<text x="825" y="102" font-size="16" fill="#203430" font-weight="700">2</text>
+<text x="28" y="147" font-size="14" fill="#203430" font-weight="700">Interpretability Research Engineer</text>
+<path d="M 356 142 H 793" stroke="#8aa69b" />
+<circle cx="530.80" cy="142" r="6" fill="#116658"/>
+<text x="825" y="147" font-size="16" fill="#203430" font-weight="700">2</text>
+<text x="28" y="192" font-size="14" fill="#203430" font-weight="700">AI Software Engineer</text>
+<path d="M 356 187 H 793" stroke="#8aa69b" />
+<circle cx="443.40" cy="187" r="6" fill="#116658"/>
+<text x="825" y="192" font-size="16" fill="#203430" font-weight="700">1</text>
+<text x="356" y="240" font-size="12" fill="#203430" font-weight="400">0</text>
+<text x="775" y="240" font-size="12" fill="#203430" font-weight="400">5</text>
+</g></svg>

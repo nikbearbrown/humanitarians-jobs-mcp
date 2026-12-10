@@ -1,5 +1,7 @@
 # Humanitarians Jobs MCP
 
+[Browse the Jobs Map profile atlas: organizations, roles, occupations, and dictionary](profiles/README.md)
+
 **[Read the complete documentation](docs/humanitarians-jobs-mcp.md)** for the architecture, datasets, diagrams, examples, and exact fields.
 
 ## Executive summary

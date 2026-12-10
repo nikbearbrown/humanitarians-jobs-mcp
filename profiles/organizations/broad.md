@@ -1,0 +1,22 @@
+# Broad Institute
+
+[Profile atlas](../README.md) · Organization
+
+![How to inspect this organization](../graphics/organizations/broad.svg)
+
+## What it does
+
+Biomedical discovery and scientific computing context.
+
+| Item | Evidence |
+| --- | --- |
+| Organization type | nonprofit research institute |
+| Primary evidence | [Source](https://www.broadinstitute.org/careers) · primary organizational/recruiting evidence · checked 2026-12-10 |
+| Recruiting route | [Official recruiting route](https://www.broadinstitute.org/careers) |
+| H-1B history | Not matched to a legal employer in this pilot. |
+
+## Coverage
+
+No role-count match in this pilot. This is not evidence that the organization hires for no relevant roles.
+
+A board route identifies where to look, not necessarily the legal employer. Recheck any individual listing at the source.
