@@ -11,6 +11,12 @@
 
 <a name="what-skills-abilities-knowledge-experience-and-degrees-mean"></a>
 
+### How to use it: résumé → targets → gap analysis
+
+![Three steps: reviewed résumé JSON, a separate target profile, and a private gap analysis that leads to an action plan.](images/career-workflow.svg)
+
+[Read the workflow and worked example](career-workflow.md). The MCP provides public reference evidence; the personal comparison happens outside the server.
+
 ### What knowledge, abilities, skills, experience, and credentials mean
 
 These answer different questions. Here's how they might show up for a **React Developer**:
@@ -134,6 +140,8 @@ The companion then uses the selected organization/board leads and chosen role/ti
 <!-- source: README.md -->
 ### Humanitarians Jobs MCP
 
+[Browse the Jobs Map profile atlas: organizations, roles, occupations, and dictionary](../profiles/README.md)
+
 **[Read the complete documentation](humanitarians-jobs-mcp.md)** for the architecture, datasets, diagrams, examples, and exact fields.
 
 #### Executive summary
@@ -153,6 +161,12 @@ See the [full executive summary, example, and current skill capabilities](humani
 - [Claude Code research prompt: what the MCP should return](prompts/claude-code-jobs-data-research.md)
 - [Cloudflare support after the MVP](cloudflare-funding.md): programs that could cover hosting, and what to have ready
 - [Jobs at Humanitarians AI](https://jobs.humanitarians.ai/) is the public front door. The interactive maps are for exploring the landscape; MCP is the main product for querying and taking data into your own workflow.
+
+#### How to use it: résumé → targets → gap analysis
+
+![Three steps: turn your résumé into reviewed JSON facts, choose target organizations, occupations and roles, and compare the two to decide what to document or develop.](images/career-workflow.svg)
+
+[Follow the three-step workflow and see a worked example](career-workflow.md).
 
 #### Jobs MCP supplies context; AI Jobs runs your search
 

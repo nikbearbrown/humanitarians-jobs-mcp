@@ -22,6 +22,12 @@ See the [full executive summary, example, and current skill capabilities](docs/h
 - [Cloudflare support after the MVP](docs/cloudflare-funding.md): programs that could cover hosting, and what to have ready
 - [Jobs at Humanitarians AI](https://jobs.humanitarians.ai/) is the public front door. The interactive maps are for exploring the landscape; MCP is the main product for querying and taking data into your own workflow.
 
+## How to use it: résumé → targets → gap analysis
+
+![Three steps: turn your résumé into reviewed JSON facts, choose target organizations, occupations and roles, and compare the two to decide what to document or develop.](docs/images/career-workflow.svg)
+
+[Follow the three-step workflow and see a worked example](docs/career-workflow.md).
+
 ## Jobs MCP supplies context; AI Jobs runs your search
 
 **Jobs MCP** supplies public discovery context. **[AI Jobs](https://github.com/nikbearbrown/ai-jobs)** uses your Claude, Codex or other setup and compute to collect fresh postings from the boards you choose, filter them, compare exact qualifications locally and optionally send a digest to Slack, Discord or email. Use AI Jobs with or without the MCP.

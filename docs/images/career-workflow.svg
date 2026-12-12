@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 498" width="440" height="498" role="img" aria-labelledby="title desc">
+<title id="title">From résumé to career action plan</title>
+<desc id="desc">First turn your résumé into reviewed JSON facts. Then choose target organizations, occupations and roles in a separate profile. Compare both against public evidence to decide what to document, learn or practice. Repeat as your evidence or targets change.</desc>
+<rect x="1" y="1" width="438" height="496" rx="22" fill="#f3f5f6" stroke="#bcc8cc"/>
+<g font-family="system-ui, sans-serif">
+<text x="24" y="29" fill="#35474e" font-size="12" font-weight="700" letter-spacing="1.2">YOUR CAREER WORKFLOW</text>
+<rect x="20" y="43" width="400" height="119" rx="12" fill="white" stroke="#afbec3"/>
+<rect x="34" y="57" width="40" height="30" rx="7" fill="#174e55"/>
+<text x="54" y="77" text-anchor="middle" fill="white" font-size="15" font-weight="700">01</text>
+<text x="85" y="77" fill="#172a30" font-size="22" font-weight="750">Résumé → reviewed JSON</text>
+<text x="85" y="103" fill="#174e55" font-size="16" font-weight="650">What have I already done?</text>
+<text x="85" y="127" fill="#364951" font-size="15">Skills, abilities, experience</text>
+<text x="85" y="147" fill="#364951" font-size="15">Education, credentials, and evidence</text>
+<path d="M220 165v15m-5 -5 5 5 5 -5" fill="none" stroke="#174e55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="186" width="400" height="119" rx="12" fill="white" stroke="#afbec3"/>
+<rect x="34" y="200" width="40" height="30" rx="7" fill="#174e55"/>
+<text x="54" y="220" text-anchor="middle" fill="white" font-size="15" font-weight="700">02</text>
+<text x="85" y="220" fill="#172a30" font-size="22" font-weight="750">Target profile</text>
+<text x="85" y="246" fill="#174e55" font-size="16" font-weight="650">Where do I want to go?</text>
+<text x="85" y="270" fill="#364951" font-size="15">Organizations, occupations,</text>
+<text x="85" y="290" fill="#364951" font-size="15">and specific roles</text>
+<path d="M220 308v15m-5 -5 5 5 5 -5" fill="none" stroke="#174e55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="329" width="400" height="119" rx="12" fill="white" stroke="#afbec3"/>
+<rect x="34" y="343" width="40" height="30" rx="7" fill="#174e55"/>
+<text x="54" y="363" text-anchor="middle" fill="white" font-size="15" font-weight="700">03</text>
+<text x="85" y="363" fill="#172a30" font-size="22" font-weight="750">Gap analysis → action plan</text>
+<text x="85" y="389" fill="#174e55" font-size="16" font-weight="650">What would get me there?</text>
+<text x="85" y="413" fill="#364951" font-size="15">Compare evidence with requirements.</text>
+<text x="85" y="433" fill="#364951" font-size="15">Document, practice, or gain experience.</text>
+<text x="34" y="475" fill="#35474e" font-size="13" font-weight="650">↻  Repeat as your targets or evidence change.</text>
+</g></svg>

@@ -9,6 +9,12 @@
 
 <a name="what-skills-abilities-knowledge-experience-and-degrees-mean"></a>
 
+### How to use it: résumé → targets → gap analysis
+
+![Three steps: reviewed résumé JSON, a separate target profile, and a private gap analysis that leads to an action plan.](images/career-workflow.svg)
+
+[Read the workflow and worked example](career-workflow.md). The MCP provides public reference evidence; the personal comparison happens outside the server.
+
 ### What knowledge, abilities, skills, experience, and credentials mean
 
 These answer different questions. Here's how they might show up for a **React Developer**:
