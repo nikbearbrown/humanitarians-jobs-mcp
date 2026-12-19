@@ -4,15 +4,32 @@
 
 **[Read the complete documentation](docs/humanitarians-jobs-mcp.md)** for the architecture, datasets, diagrams, examples, and exact fields.
 
+## Live pilot and dataset coverage
+
+Verified December 19, 2026 · snapshot `jobs-mcp-pilot-2026-12-18-v3` · [MCP endpoint](https://jobs-mcp-pilot.humanitarians-jobs-worker.workers.dev/mcp) · [health](https://jobs-mcp-pilot.humanitarians-jobs-worker.workers.dev/health)
+
+| Measure | Count |
+| --- | ---: |
+| Organizations served by the pilot | 1,066 |
+| Organizations with searchable, source-checked descriptions | 888 |
+| Organizations with recorded locations | 598 |
+| Organizations with a recruiting route | 230 |
+| Organizations with a verified focus tag | 2 |
+| Accepted records across all entity types in the [pinned dataset](https://github.com/nikbearbrown/jobs-mcp-dataset/blob/8b9b1aba3ef9ed963147ef97769ce37dddd2df6c/dataset/manifest.json) | 3,420 |
+
+**What changed in v3:** The same 1,066 organizations are easier to search: queries can match the 888 checked descriptions, and results return compact pointers with evidence links. Call `describe_coverage` for the current snapshot and filters. Recruiting routes are places to look, not live vacancies. The pilot does not serve current openings, sponsorship eligibility, or role and occupation details.
+
+**December 19 overnight review:** [28 proposals and four recruiting leads](https://github.com/nikbearbrown/jobs-mcp-dataset/tree/dataset/claude-2026-12-19/review/to-review/2026-12-19) were staged for review. None were promoted into the accepted dataset or deployed.
+
 ## Executive summary
 
-The **Jobs MCP hands your AI vetted discovery data** about organizations, occupations and roles, courses, and capabilities you can check against your own experience. The **AI Jobs skill uses that context on your side** to run a personal search: fetch fresh postings from the boards you choose, narrow the results, prepare application materials from your own evidence, and send the updates you opt into.
+The **live Jobs MCP gives your AI vetted organization data**, including employers and labs. Occupation, role, and learning data are in the broader dataset or planned for future releases. The **AI Jobs skill uses that context on your side** to run a personal search: fetch fresh postings from the boards you choose, narrow the results, prepare application materials from your own evidence, and send the updates you opt into.
 
-**Occupation → role → job listing:** Software Developer is an occupation. React Developer is a role. One employer’s advertised React Developer opening is a job listing. **Jobs MCP helps you discover occupations and roles. AI Jobs Skills searches live boards for actual listings that match those targets.** The MCP does not list current openings.
+**Occupation → role → job listing:** Software Developer is an occupation. React Developer is a role. One employer’s advertised React Developer opening is a job listing. **The live Jobs MCP helps you discover organizations. AI Jobs Skills searches live boards for actual listings that match your targets.** The MCP does not list current openings.
 
 ![Jobs MCP helps you discover occupations and roles. Your AI Jobs skill checks live boards for specific openings.](docs/images/discovery-and-personal-search.svg)
 
-See the [full executive summary, example, and current skill capabilities](docs/humanitarians-jobs-mcp.md#executive-summary). The organization-first MCP is proposed, not deployed; the companion works with manually chosen board leads today.
+See the [full executive summary, example, and current skill capabilities](docs/humanitarians-jobs-mcp.md#executive-summary). The organization-first pilot is live. See the verified coverage below.
 
 - [Build plan: first vetted release](docs/build-plan.md)
 - [Data rights and attribution](docs/data-rights.md)
