@@ -4,6 +4,8 @@
 
 **[Read the complete documentation](docs/humanitarians-jobs-mcp.md)** for the architecture, datasets, diagrams, examples, and exact fields.
 
+**[Install the Jobs MCP beta plugin](plugins/jobs-mcp/README.md)** for Claude Code or Codex. It bundles the public connection and a discovery skill.
+
 ## Live pilot and dataset coverage
 
 Verified December 19, 2026 · snapshot `jobs-mcp-pilot-2026-12-18-v3` · [MCP endpoint](https://jobs-mcp-pilot.humanitarians-jobs-worker.workers.dev/mcp) · [health](https://jobs-mcp-pilot.humanitarians-jobs-worker.workers.dev/health)

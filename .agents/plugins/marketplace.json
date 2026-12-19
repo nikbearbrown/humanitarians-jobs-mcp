@@ -1,0 +1,20 @@
+{
+  "name": "humanitarians-jobs",
+  "interface": {
+    "displayName": "Humanitarians AI Jobs"
+  },
+  "plugins": [
+    {
+      "name": "jobs-mcp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/jobs-mcp"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

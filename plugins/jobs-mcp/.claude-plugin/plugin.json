@@ -1,0 +1,8 @@
+{
+  "name": "jobs-mcp",
+  "version": "0.1.0",
+  "description": "Find vetted employers and labs, then check current listings separately with AI Jobs.",
+  "author": {
+    "name": "Humanitarians AI"
+  }
+}

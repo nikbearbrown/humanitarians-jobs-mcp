@@ -1,0 +1,16 @@
+{
+  "name": "humanitarians-jobs",
+  "owner": {
+    "name": "Humanitarians AI"
+  },
+  "plugins": [
+    {
+      "name": "jobs-mcp",
+      "source": "./plugins/jobs-mcp",
+      "description": "Find vetted employers and labs, then check current listings separately with AI Jobs."
+    }
+  ],
+  "metadata": {
+    "description": "Public Jobs MCP beta plugins from Humanitarians AI."
+  }
+}

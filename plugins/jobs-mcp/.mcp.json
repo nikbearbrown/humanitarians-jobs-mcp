@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "humanitarians-jobs": {
+      "type": "http",
+      "url": "https://jobs-mcp-pilot.humanitarians-jobs-worker.workers.dev/mcp"
+    }
+  }
+}
