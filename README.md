@@ -6,16 +6,18 @@
 
 ## Live pilot and dataset coverage
 
-Verified December 19, 2026 · snapshot `jobs-mcp-pilot-2026-12-18-v3` · [MCP endpoint](https://jobs-mcp-pilot.humanitarians-jobs-worker.workers.dev/mcp) · [health](https://jobs-mcp-pilot.humanitarians-jobs-worker.workers.dev/health)
+Verified December 20, 2026 · snapshot `jobs-mcp-pilot-2026-12-20-v4` · [MCP endpoint](https://jobs-mcp-pilot.humanitarians-jobs-worker.workers.dev/mcp) · [health](https://jobs-mcp-pilot.humanitarians-jobs-worker.workers.dev/health)
 
 | Measure | Count |
 | --- | ---: |
 | Organizations served by the pilot | 1,066 |
 | Organizations with searchable, source-checked descriptions | 888 |
-| Organizations with recorded locations | 598 |
+| Organizations with recorded locations | 645 |
 | Organizations with a recruiting route | 230 |
 | Organizations with a verified focus tag | 2 |
-| Accepted records across all entity types in the [pinned dataset](https://github.com/nikbearbrown/jobs-mcp-dataset/blob/8b9b1aba3ef9ed963147ef97769ce37dddd2df6c/dataset/manifest.json) | 3,420 |
+| Accepted records across all entity types in the [pinned dataset](https://github.com/nikbearbrown/jobs-mcp-dataset/blob/088f51f87241ea76c0d3d93e52452fb4e0b4eaf0/dataset/manifest.json) | 3,420 |
+
+**What changed in v4:** The same 1,066 organizations, rebuilt from the current dataset. 47 more organizations (25 labs and 22 academic units) now have a source-checked city from reviewed headquarters batches.
 
 **What changed in v3:** The same 1,066 organizations are easier to search: queries can match the 888 checked descriptions, and results return compact pointers with evidence links. Call `describe_coverage` for the current snapshot and filters. Recruiting routes are places to look, not live vacancies. The pilot does not serve current openings, sponsorship eligibility, or role and occupation details.
 
