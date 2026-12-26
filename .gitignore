@@ -1,0 +1,18 @@
+# Secrets and local Cloudflare state: never commit
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+.wrangler/
+wrangler.local.jsonc
+
+# Build and dependency output
+node_modules/
+dist/
+coverage/
+
+# Pinned dataset checkout used by scripts/build_slice.py
+.cache/
+
+__pycache__/
+.DS_Store
