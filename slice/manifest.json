@@ -1,0 +1,236 @@
+{
+  "snapshot_id": "pilot-slice-boston-robotics-ai-2026-12-18-v1",
+  "scope": "Greater Boston robotics and applied AI organizations (build plan Release 0)",
+  "source": {
+    "dataset": "https://github.com/nikbearbrown/jobs-mcp-dataset",
+    "commit": "088f51f87241ea76c0d3d93e52452fb4e0b4eaf0",
+    "dataset_snapshot_date": "2026-12-18"
+  },
+  "seed_sha256": "0e5b28291b0fc458064e61f4e5d1585302cd3b407ad80234aaeafa800a650f64",
+  "selection_rule": {
+    "organization_types": [
+      "company",
+      "lab",
+      "research_institute",
+      "nonprofit"
+    ],
+    "greater_boston_cities": [
+      "bedford",
+      "boston",
+      "brookline",
+      "burlington",
+      "cambridge",
+      "framingham",
+      "lexington",
+      "medford",
+      "newton",
+      "north reading",
+      "somerville",
+      "waltham",
+      "watertown",
+      "westford",
+      "weston",
+      "woburn"
+    ],
+    "robotics_terms": "\\b(robot\\w*|autonomous)\\b",
+    "applied_ai_terms": "\\b(artificial intelligence|machine learning|AI|computer vision|deep learning)\\b",
+    "required_source_checked": [
+      "display_name",
+      "website_url",
+      "description",
+      "Greater Boston location"
+    ],
+    "every_source_has": [
+      "url",
+      "checked_on"
+    ],
+    "max_organizations": 25,
+    "order": "careers route first, then robotics match, then id",
+    "excluded_record_types": [
+      "occupation",
+      "role",
+      "skill",
+      "knowledge",
+      "ability",
+      "course"
+    ]
+  },
+  "selection_stats": {
+    "organization_records": 1077,
+    "rejected": {
+      "type_out_of_scope": 221,
+      "no_source_checked_greater_boston_location": 296,
+      "name_website_or_description_not_source_checked": 158,
+      "description_not_robotics_or_applied_ai": 376
+    },
+    "eligible": 26,
+    "dropped_by_cap": [
+      "northeastern-university-the-northeastern-university-systems-security-lab"
+    ]
+  },
+  "counts": {
+    "organizations": 25,
+    "by_type": {
+      "company": 13,
+      "lab": 10,
+      "nonprofit": 1,
+      "research_institute": 1
+    },
+    "with_verified_careers_route": 11,
+    "careers_route_status": {
+      "not_researched": 11,
+      "not_verified": 2,
+      "official_careers_page": 8,
+      "shared_or_parent_route": 1,
+      "unknown": 3
+    },
+    "with_verified_focus_tag": 2,
+    "with_parent_institution": 10,
+    "topic_match": {
+      "robotics": 13,
+      "applied_ai": 13
+    }
+  },
+  "allowlisted_fields": [
+    "id",
+    "type",
+    "record_source",
+    "name",
+    "website",
+    "description",
+    "locations",
+    "focus",
+    "part_of",
+    "careers",
+    "internship_program",
+    "not_served"
+  ],
+  "organizations": [
+    {
+      "id": "acumino",
+      "type": "company",
+      "record_source": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/088f51f87241ea76c0d3d93e52452fb4e0b4eaf0/dataset/records/organizations/companies/acumino/record.json"
+    },
+    {
+      "id": "axoft",
+      "type": "company",
+      "record_source": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/088f51f87241ea76c0d3d93e52452fb4e0b4eaf0/dataset/records/organizations/companies/axoft/record.json"
+    },
+    {
+      "id": "boston-dynamics",
+      "type": "company",
+      "record_source": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/088f51f87241ea76c0d3d93e52452fb4e0b4eaf0/dataset/records/organizations/companies/boston-dynamics/record.json"
+    },
+    {
+      "id": "code-metal",
+      "type": "company",
+      "record_source": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/088f51f87241ea76c0d3d93e52452fb4e0b4eaf0/dataset/records/organizations/companies/code-metal/record.json"
+    },
+    {
+      "id": "dana-farber-cancer-institute-andrew-hantel-lab",
+      "type": "lab",
+      "record_source": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/088f51f87241ea76c0d3d93e52452fb4e0b4eaf0/dataset/records/organizations/labs/dana-farber-cancer-institute-andrew-hantel-lab/record.json"
+    },
+    {
+      "id": "dana-farber-cancer-institute-william-m-shih-lab",
+      "type": "lab",
+      "record_source": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/088f51f87241ea76c0d3d93e52452fb4e0b4eaf0/dataset/records/organizations/labs/dana-farber-cancer-institute-william-m-shih-lab/record.json"
+    },
+    {
+      "id": "greensight",
+      "type": "company",
+      "record_source": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/088f51f87241ea76c0d3d93e52452fb4e0b4eaf0/dataset/records/organizations/companies/greensight/record.json"
+    },
+    {
+      "id": "harvard-child-centered-ai-lab",
+      "type": "lab",
+      "record_source": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/088f51f87241ea76c0d3d93e52452fb4e0b4eaf0/dataset/records/organizations/labs/harvard-child-centered-ai-lab/record.json"
+    },
+    {
+      "id": "hyperlight",
+      "type": "company",
+      "record_source": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/088f51f87241ea76c0d3d93e52452fb4e0b4eaf0/dataset/records/organizations/companies/hyperlight/record.json"
+    },
+    {
+      "id": "isee",
+      "type": "company",
+      "record_source": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/088f51f87241ea76c0d3d93e52452fb4e0b4eaf0/dataset/records/organizations/companies/isee/record.json"
+    },
+    {
+      "id": "luminous",
+      "type": "company",
+      "record_source": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/088f51f87241ea76c0d3d93e52452fb4e0b4eaf0/dataset/records/organizations/companies/luminous/record.json"
+    },
+    {
+      "id": "magnendo",
+      "type": "company",
+      "record_source": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/088f51f87241ea76c0d3d93e52452fb4e0b4eaf0/dataset/records/organizations/companies/magnendo/record.json"
+    },
+    {
+      "id": "mass-general-brigham-mahmood-lab",
+      "type": "lab",
+      "record_source": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/088f51f87241ea76c0d3d93e52452fb4e0b4eaf0/dataset/records/organizations/labs/mass-general-brigham-mahmood-lab/record.json"
+    },
+    {
+      "id": "mass-general-brigham-tokuda-laboratory",
+      "type": "lab",
+      "record_source": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/088f51f87241ea76c0d3d93e52452fb4e0b4eaf0/dataset/records/organizations/labs/mass-general-brigham-tokuda-laboratory/record.json"
+    },
+    {
+      "id": "mass-general-brigham-vesela-kovacheva-lab",
+      "type": "lab",
+      "record_source": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/088f51f87241ea76c0d3d93e52452fb4e0b4eaf0/dataset/records/organizations/labs/mass-general-brigham-vesela-kovacheva-lab/record.json"
+    },
+    {
+      "id": "massrobotics",
+      "type": "nonprofit",
+      "record_source": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/088f51f87241ea76c0d3d93e52452fb4e0b4eaf0/dataset/records/organizations/nonprofits/massrobotics/record.json"
+    },
+    {
+      "id": "mit-csail",
+      "type": "lab",
+      "record_source": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/088f51f87241ea76c0d3d93e52452fb4e0b4eaf0/dataset/records/organizations/labs/mit-csail/record.json"
+    },
+    {
+      "id": "mit-ibm-lab",
+      "type": "lab",
+      "record_source": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/088f51f87241ea76c0d3d93e52452fb4e0b4eaf0/dataset/records/organizations/labs/mit-ibm-lab/record.json"
+    },
+    {
+      "id": "mit-orc",
+      "type": "research_institute",
+      "record_source": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/088f51f87241ea76c0d3d93e52452fb4e0b4eaf0/dataset/records/organizations/research-institutes/mit-orc/record.json"
+    },
+    {
+      "id": "northeastern-university-mhealth-research-group",
+      "type": "lab",
+      "record_source": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/088f51f87241ea76c0d3d93e52452fb4e0b4eaf0/dataset/records/organizations/labs/northeastern-university-mhealth-research-group/record.json"
+    },
+    {
+      "id": "northeastern-university-synergetic-media-learning-lab",
+      "type": "lab",
+      "record_source": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/088f51f87241ea76c0d3d93e52452fb4e0b4eaf0/dataset/records/organizations/labs/northeastern-university-synergetic-media-learning-lab/record.json"
+    },
+    {
+      "id": "realtime-robotics",
+      "type": "company",
+      "record_source": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/088f51f87241ea76c0d3d93e52452fb4e0b4eaf0/dataset/records/organizations/companies/realtime-robotics/record.json"
+    },
+    {
+      "id": "synthium",
+      "type": "company",
+      "record_source": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/088f51f87241ea76c0d3d93e52452fb4e0b4eaf0/dataset/records/organizations/companies/synthium/record.json"
+    },
+    {
+      "id": "tutor-intelligence",
+      "type": "company",
+      "record_source": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/088f51f87241ea76c0d3d93e52452fb4e0b4eaf0/dataset/records/organizations/companies/tutor-intelligence/record.json"
+    },
+    {
+      "id": "ubiros",
+      "type": "company",
+      "record_source": "https://github.com/nikbearbrown/jobs-mcp-dataset/blob/088f51f87241ea76c0d3d93e52452fb4e0b4eaf0/dataset/records/organizations/companies/ubiros/record.json"
+    }
+  ],
+  "review_status": "pending human review"
+}

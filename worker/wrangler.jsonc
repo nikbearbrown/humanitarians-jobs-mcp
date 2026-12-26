@@ -1,0 +1,40 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // No account_id here: each deployer's wrangler login (or CLOUDFLARE_ACCOUNT_ID) supplies it.
+  // Humanitarians AI deploys the official pilot; these settings are for local dev and review.
+  "name": "jobs-mcp-pilot-slice",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "jobs-mcp-pilot-slice",
+      // Placeholder: local dev ignores it. Replace with the id from `wrangler d1 create` before deploying.
+      "database_id": "00000000-0000-0000-0000-000000000000"
+    }
+  ],
+  // Per-IP limit on /mcp, checked in src/guard.ts. Keep RATE_LIMIT_PERIOD_SECONDS in step with period.
+  "ratelimits": [
+    { "name": "MCP_RATE_LIMITER", "namespace_id": "1001", "simple": { "limit": 300, "period": 60 } }
+  ],
+  "env": {
+    // Optional personal test preview on the deployer's own Free account (workers.dev only).
+    // Bindings are not inherited by environments, so they are repeated here.
+    "preview": {
+      "name": "jobs-mcp-pilot-slice-preview",
+      "workers_dev": true,
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "jobs-mcp-pilot-slice-preview",
+          "database_id": "00000000-0000-0000-0000-000000000000"
+        }
+      ],
+      "ratelimits": [
+        { "name": "MCP_RATE_LIMITER", "namespace_id": "1001", "simple": { "limit": 300, "period": 60 } }
+      ]
+    }
+  }
+}
